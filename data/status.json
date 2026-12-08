@@ -3,11 +3,11 @@
   "modos": {
     "arg": {
       "estado": "error",
-      "intento_api": true
+     "intento_api": false
     },
     "intl": {
       "estado": "error",
-      "intento_api": true
+     "intento_api": false
     }
   }
 }
