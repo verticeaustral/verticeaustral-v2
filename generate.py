@@ -4,7 +4,7 @@ import os
 import sys
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
-from engine import MODEL, collect, choose_topic, analyze, AnalysisError
+from engine import MODEL, collect, candidate_pool, analyze, AnalysisError
 from render import DATA, build
 
 
@@ -26,28 +26,35 @@ def main():
     if status.get('fecha')!=day: status={'fecha':day,'modos':{}}
     errors=False
     for mode in ('arg','intl'):
-        ident=f'{day}-{mode}'
+        ident=f'{day}-{mode}-v21'
         path=DATA/f'report-{ident}.json'
         if path.exists():
             status['modos'][mode]={'estado':'publicado'}
             continue
         if status['modos'].get(mode,{}).get('intento_api'):
             print(f'{mode}: intento de API ya registrado hoy; no se repite.')
-            errors=True
+            if status['modos'][mode].get('estado') not in ('sin_muestra','publicado'): errors=True
             continue
         try:
             items, successful, feed_errors=collect(mode,now)
             for error in feed_errors: print('RSS:',error)
-            topic, selected=choose_topic(mode,items)
-            if not topic:
+            candidates=candidate_pool(mode,items)
+            if not candidates:
                 status['modos'][mode]={'estado':'sin_muestra','intento_api':False}
                 print(f'{mode}: muestra insuficiente; no se consume API.')
                 continue
             status['modos'][mode]={'estado':'pendiente','intento_api':True}
             save(status_path,status)
-            result,usage=analyze(topic,selected)
+            result,usage=analyze(mode,candidates)
+            if result is None:
+                status['modos'][mode]={'estado':'sin_muestra','intento_api':True}
+                print(f'{mode}: no hay un acontecimiento común; no se publica. Tokens {usage}')
+                continue
+            topic=result.pop('acontecimiento')
+            ids=set(result.pop('seleccion'))
+            selected=[a for a in candidates if a['id'] in ids]
             from config import FEEDS
-            report={'id':ident,'fecha':day,'modo':mode,'tema':topic,'generado':now.isoformat(),'modelo':MODEL,
+            report={'id':ident,'fecha':day,'modo':mode,'tema':topic,'acontecimiento':topic,'version_editorial':2,'generado':now.isoformat(),'modelo':MODEL,
                     'analisis':result,'fuentes':[{k:v for k,v in a.items() if k!='resumen'} for a in selected],
                     'sin_muestra':[p for p in FEEDS[mode] if p not in {a['portal'] for a in selected}], 'uso_tokens':usage}
             save(path,report)
