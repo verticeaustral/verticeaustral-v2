@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-08-arg",
+  "fecha": "2026-12-08",
+  "modo": "arg",
+  "tema": "Política económica",
+  "generado": "2026-12-08T20:04:25.427869+00:00",
+  "modelo": "claude-haiku-4-5",
+  "analisis": {
+    "titulo": "Política económica regional: campañas electorales, tipos de cambio y medidas fiscales",
+    "sintesis": "El corpus presenta tres líneas temáticas desconectadas: cobertura de actividades electorales del Presidente Milei (F1), seguimiento de cotizaciones de dólar y jubilaciones en Argentina (F2, F3) y volatilidad cambiaria en México y Brasil ante anuncios fiscales (F4, F5). No conforman un acontecimiento único sino tres registros paralelos de política económica con énfasis y audiencias distintas. Clarín destaca el modo campaña; La Nación cubre cotizaciones y poder adquisitivo; Infobae reporta efectos de anuncios fiscales regionales en mercados.",
+    "medios": [
+      {
+        "encuadre": "Enfatiza la dimensión electoral y de movilización política del Presidente y su hermana. Subraya la preparación de impugnación contra un gobernador y la coordinación de actos públicos simultáneos.",
+        "tono": "Descriptivo, fáctico, orientado a seguimiento de agenda de campaña sin valoración explícita de medidas económicas.",
+        "limites": "No aborda impacto económico de políticas ni cotizaciones; se centra en agenda de comunicación política.",
+        "fuentes": [
+          "F1"
+        ],
+        "portal": "Clarín"
+      },
+      {
+        "encuadre": "Bifurca cobertura entre seguimiento cotidiano de tipos de cambio (con aclaración sobre feriado) y análisis de poder de compra de jubilados, mostrando desaceleración real de ingresos bajos respecto a inflación. Prioriza datos sobre movilidad previsional.",
+        "tono": "Informativo, con énfasis en datos numéricos y comparativas interanuales; tono técnico en contexto de feriado que limita operaciones.",
+        "limites": "La cobertura de dólar es rutinaria sin análisis de causas; la de jubilaciones no contextualiza decisiones de política fiscal.",
+        "fuentes": [
+          "F2",
+          "F3"
+        ],
+        "portal": "La Nación"
+      },
+      {
+        "encuadre": "Reporta volatilidad cambiaria regional como efecto directo de anuncios de política fiscal. Enfatiza depreciación en México y caída bursátil en Brasil vinculadas a recortes anunciados por autoridades.",
+        "tono": "Correlacional, economicista; vincula anuncios de gasto público con reacciones de mercado e inversores; lenguaje de volatilidad y riesgo.",
+        "limites": "Información puntual sobre reacciones de mercado sin análisis de fundamentos macroeconómicos ni contexto político más amplio de Brasil o México.",
+        "fuentes": [
+          "F4",
+          "F5"
+        ],
+        "portal": "Infobae"
+      }
+    ],
+    "convergencias": "Ausencia de convergencia temática: el corpus no cubre un evento común sino registros paralelos. La Nación y Clarín atienden audiencia argentina con énfasis distintos (cotidiano-electoral vs. seguimiento bursátil-electoral). Infobae cubre mercados regionales sin conexión con agenda argentina explícita. Todos evitan diagnóstico ideológico sobre políticas. Divergencia notable: Clarín reporta campañismo sin mencionar efectos económicos; La Nación documenta erosión de poder de compra de jubilados sin contextualizar con debates de gasto; Infobae conecta anuncios fiscales con reacciones bursátiles sin profundizar en fundamentos.",
+    "escenarios": [
+      {
+        "titulo": "Continuidad de erosión de poder de compra sin reacción política electoral",
+        "descripcion": "Si los ingresos bajos siguen retrasándose frente a inflación pese a movilidad del 33,1% anual, y la cobertura política se mantiene en modo campaña sin abordar medidas compensatorias, la desconexión entre agenda electoral y problemas de consumo se profundiza.",
+        "indicador": "Nuevas medidas previsionales anunciadas; reportes de volatilidad de poder de compra trimestral; cambios en narrativa de Clarín sobre impacto económico de campañas.",
+        "fuentes": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "titulo": "Volatilidad regional ante anuncios de ajuste fiscal sin consenso inversor",
+        "descripcion": "Reacciones como las de Brasil (caída bursátil tras anuncio de recortes) pueden reproducirse si gobiernos regionales anuncian medidas sin credibilidad ante mercados, generando ciclos de depreciación y retracción de inversión.",
+        "indicador": "Nuevos anuncios de ajuste en la región; seguimiento de cotizaciones post-anuncio; composición de sectores con mayor volatilidad (constructoras, bancos).",
+        "fuentes": [
+          "F4",
+          "F5"
+        ]
+      }
+    ],
+    "limitaciones": "El corpus no permite análisis de un acontecimiento único; combina cobertura rutinaria (cotizaciones), electoral (campañismo) y de mercados regionales sin conexión explícita. No se pueden inferir omisiones editoriales: la ausencia de cobertura integrada puede reflejar segmentación de públicos y redacciones, no censura. Infobae cubre mercados no-argentinos sin perspectiva de política fiscal argentina. No se dispone de reportajes de análisis que contextualicen decisiones de gasto o impacto distributivo."
+  },
+  "fuentes": [
+    {
+      "portal": "Clarín",
+      "titulo": "Pilar, Mar del Plata y Córdoba: Javier y Karina Milei aceleran el \"modo campaña\" antes de viajar a Estados Unidos",
+      "link": "https://www.clarin.com/politica/pilar-mar-plata-cordoba-javier-karina-milei-aceleran-modo-campana-viajar-eeuu_0_e29w8TWq0I.html",
+      "fecha": "2026-12-08T17:08:14+00:00",
+      "id": "F1"
+    },
+    {
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 8 de diciembre, minuto a minuto",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid08122026/",
+      "fecha": "2026-12-08T19:20:00+00:00",
+      "id": "F2"
+    },
+    {
+      "portal": "La Nación",
+      "titulo": "Jubilaciones de Anses: cuánto y cuándo se cobrará este mes, con aguinaldo, y qué pasó este año con el poder de compra",
+      "link": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-y-cuando-se-cobrara-este-mes-con-aguinaldo-y-que-paso-este-ano-con-el-nid08122026/",
+      "fecha": "2026-12-08T19:31:24+00:00",
+      "id": "F3"
+    },
+    {
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy martes 8 de diciembre en México: peso mexicano pierde terreno",
+      "link": "https://www.infobae.com/mexico/2026/12/08/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-8-de-diciembre/",
+      "fecha": "2026-12-08T19:43:33+00:00",
+      "id": "F4"
+    },
+    {
+      "portal": "Infobae",
+      "titulo": "Caen el real y la Bolsa de San Pablo tras anuncios recorte fiscal de Lula que no conformaron a los inversores",
+      "link": "https://www.infobae.com/economia/2026/12/08/caen-el-real-y-la-bolsa-de-san-pablo-tras-anuncios-recorte-fiscal-de-lula-que-no-conformaron-a-los-inversores/",
+      "fecha": "2026-12-08T19:49:59+00:00",
+      "id": "F5"
+    }
+  ],
+  "sin_muestra": [],
+  "uso_tokens": {
+    "entrada": 2610,
+    "salida": 1292
+  }
+}
