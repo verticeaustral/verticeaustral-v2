@@ -1,0 +1,13 @@
+# ── Vértice Austral — Dependencias v4.0 ─────────────────────────────────────
+
+# Interfaz visual
+streamlit>=1.35.0
+
+# Cliente oficial Anthropic SDK
+anthropic>=0.28.0
+
+# Parser de RSS/Atom
+feedparser>=6.0.11
+
+# Cookies persistentes en el navegador (rate limit anti-F5)
+streamlit-cookies-controller>=0.0.4
