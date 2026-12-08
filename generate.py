@@ -4,7 +4,7 @@ import os
 import sys
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
-from engine import MODEL, collect, choose_topic, analyze
+from engine import MODEL, collect, choose_topic, analyze, AnalysisError
 from render import DATA, build
 
 
@@ -56,7 +56,10 @@ def main():
         except Exception as exc:
             attempted=status['modos'].get(mode,{}).get('intento_api',False)
             status['modos'][mode]={'estado':'error','intento_api':attempted}
-            print(f'{mode}: {type(exc).__name__}; se conserva el último informe.',file=sys.stderr)
+            detail = str(exc) if isinstance(exc, AnalysisError) else ''
+            if isinstance(getattr(exc, 'status_code', None), int):
+                detail = f'HTTP {exc.status_code}'
+            print(f'{mode}: {type(exc).__name__}: {detail}; se conserva el último informe.',file=sys.stderr, flush=True)
             errors=True
         finally: save(status_path,status)
     build()

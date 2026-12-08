@@ -3,9 +3,7 @@ RSS_FEEDS_ARG = {'Clarín': ['https://www.clarin.com/rss/lo-ultimo/',
             'https://www.clarin.com/rss/economia/',
             'https://www.clarin.com/rss/sociedad/'],
  'La Nación': ['https://www.lanacion.com.ar/arc/outboundfeeds/rss/'],
- 'Infobae': ['https://www.infobae.com/feeds/rss/politica/',
-             'https://www.infobae.com/feeds/rss/economia/',
-             'https://www.infobae.com/feeds/rss/america/']}
+ 'Infobae': ['https://www.infobae.com/arc/outboundfeeds/rss/']}
 
 RSS_FEEDS_INTL = {'New York Times': ['https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml',
                     'https://rss.nytimes.com/services/xml/rss/nyt/World.xml',

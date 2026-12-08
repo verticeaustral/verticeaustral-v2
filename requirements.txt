@@ -1,2 +1,2 @@
 feedparser>=6.0.11,<7
-anthropic>=0.49,<1
+anthropic>=0.125,<1
