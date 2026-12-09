@@ -10,11 +10,12 @@ from html import unescape
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from config import FEEDS, TOPICS
+from pathlib import Path
 
 MODEL = os.getenv('ANTHROPIC_MODEL', 'claude-haiku-4-5')
 MAX_PER_PORTAL = 5
 WINDOW = 24
-MAX_OUTPUT = 4000
+MAX_OUTPUT = 2400
 
 
 def plain(value):
@@ -172,18 +173,24 @@ def validate_event(response, articles):
     if not isinstance(event,str) or not event.strip() or len(event)>240:
         raise AnalysisError('Acontecimiento inválido')
     valid={a['id']:a for a in articles}
-    if not isinstance(ids,list) or not 2<=len(ids)<=9 or any(not isinstance(i,str) or i not in valid for i in ids) or len(set(ids))!=len(ids):
+    if not isinstance(ids,list) or not 2<=len(ids)<=3 or any(not isinstance(i,str) or i not in valid for i in ids) or len(set(ids))!=len(ids):
         raise AnalysisError('Selección de fuentes inválida')
     selected=[valid[i] for i in ids]
     if len({a['portal'] for a in selected})<2:
         raise AnalysisError('El acontecimiento requiere al menos dos medios')
-    if any(sum(a['portal']==p for a in selected)>3 for p in {a['portal'] for a in selected}):
+    if any(sum(a['portal']==p for a in selected)>1 for p in {a['portal'] for a in selected}):
         raise AnalysisError('Demasiadas fuentes por medio')
     result=response.get('analisis')
     if not isinstance(result,dict): raise AnalysisError('Informe inválido')
     validate(result, selected)
     referenced={i for m in result['medios'] for i in m['fuentes']}
     if referenced != set(ids): raise AnalysisError('Hay fuentes seleccionadas sin referencia por medio')
+    def words(x):
+        if isinstance(x,str): return len(x.split())
+        if isinstance(x,list): return sum(words(v) for v in x)
+        if isinstance(x,dict): return sum(words(v) for k,v in x.items() if k not in ("fuentes","portal"))
+        return 0
+    if words(result)>350: raise AnalysisError("Informe demasiado extenso")
     return dict(result, acontecimiento=event.strip(), seleccion=ids), selected
 
 
@@ -198,13 +205,13 @@ def analyze(mode, articles):
               'Debe coincidir el hecho (acción, decisión o incidente específico), sus protagonistas y contexto temporal; el idioma puede variar. '
               'Compartir país, persona, guerra, tema o sector NO basta. No mezcles anuncios, reacciones o hechos diferentes sin evidencia de que describen el mismo episodio. '
               'Si hay incertidumbre sobre la identidad del hecho, descartalo. Priorizá relevancia y diversidad de medios. '
-              'Elegí 1 a 3 artículos por medio, máximo 9 en total, todos sobre ese acontecimiento. '
+              'Elegí exactamente un artículo por medio, máximo 3 en total, todos sobre ese acontecimiento. '
               'Si no existe una coincidencia suficiente: comparable=false, acontecimiento vacío, seleccion vacía, analisis=null. '
               'Si existe: comparable=true, acontecimiento factual en español, seleccion con los IDs elegidos; analizá SOLO esas fuentes. '
               'Un apartado por medio seleccionado, referenciando todos sus IDs, no los de otros medios; un máximo de dos escenarios y al menos uno. '
-              'En cada encuadre identificá palabras o expresiones concretas del titular o extracto que sustenten la lectura. En convergencias explicá qué cambia entre los enfoques y por qué podría importar para el seguimiento de agenda, separando evidencia e hipótesis. No repitas el titular como análisis. No hagas afirmaciones que excedan titulares y extractos. Informe de hasta 550 palabras. Corpus:\n'+json.dumps(data,ensure_ascii=False))
+              'En cada encuadre identificá palabras o expresiones concretas del titular o extracto que sustenten la lectura. En convergencias explicá qué cambia entre los enfoques y por qué podría importar para el seguimiento de agenda, separando evidencia e hipótesis. No repitas el titular como análisis. No hagas afirmaciones que excedan titulares y extractos. Redactá 250 a 350 palabras de prosa total, máximo 350. Título propio breve; síntesis factual de 45 a 65 palabras; encuadre de 25 a 40 palabras por medio con evidencia literal; tono y límites en frases mínimas. En convergencias desarrollá una tesis estratégica de 65 a 90 palabras, con mecanismo causal e incertidumbre. Uno o dos escenarios breves con señales observables. Corpus:\n'+json.dumps(data,ensure_ascii=False))
     client = anthropic.Anthropic(api_key=key, timeout=180, max_retries=0)
-    msg = client.messages.create(model=MODEL, max_tokens=MAX_OUTPUT, system=SYSTEM,
+    msg = client.messages.create(model=MODEL, max_tokens=MAX_OUTPUT, system=SYSTEM+"\n"+(Path(__file__).with_name("doctrina_editorial.md").read_text(encoding="utf-8")),
         messages=[{'role':'user','content':prompt}], output_config={'format':{'type':'json_schema','schema':schema}})
     print(f'Claude: stop_reason={msg.stop_reason}; entrada={msg.usage.input_tokens}; salida={msg.usage.output_tokens}', flush=True)
     if msg.stop_reason != 'end_turn': raise AnalysisError(f'Respuesta no completada: {msg.stop_reason}')

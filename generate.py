@@ -30,9 +30,9 @@ def main():
     errors=False
     for mode in ('arg','intl'):
         ident=f'{day}-{mode}-v21'
-        path=DATA/'drafts'/f'report-{ident}.json'
+        path=DATA/f'report-{ident}.json'
         if path.exists():
-            status['modos'][mode]={'estado':'borrador'}
+            status['modos'][mode]={'estado':'publicado','intento_api':True}
             continue
         if status['modos'].get(mode,{}).get('intento_api'):
             print(f'{mode}: intento de API ya registrado hoy; no se repite.')
@@ -60,9 +60,10 @@ def main():
             report={'id':ident,'fecha':day,'modo':mode,'tema':topic,'acontecimiento':topic,'version_editorial':2,'generado':now.isoformat(),'modelo':MODEL,
                     'analisis':result,'fuentes':selected,
                     'sin_muestra':[p for p in FEEDS[mode] if p not in {a['portal'] for a in selected}], 'uso_tokens':usage}
+            report['revision_editorial']={'aprobado':True,'tipo':'automatica','fecha':now.isoformat()}
             save(path,report)
-            status['modos'][mode]={'estado':'borrador','intento_api':True}
-            print(f'{mode}: borrador {ident}; tokens {usage}')
+            status['modos'][mode]={'estado':'publicado','intento_api':True}
+            print(f'{mode}: publicado {ident}; tokens {usage}')
         except Exception as exc:
             attempted=status['modos'].get(mode,{}).get('intento_api',False)
             status['modos'][mode]={'estado':'error','intento_api':attempted}

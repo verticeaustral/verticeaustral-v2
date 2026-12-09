@@ -48,11 +48,11 @@ class Tests(unittest.TestCase):
             with patch.object(generate,'DATA',data),patch.object(render,'DATA',data),patch.object(render,'PUBLIC',public),patch.dict('os.environ',{'ANTHROPIC_API_KEY':'test','VERTICE_ALLOW_API':'1'}),patch.object(generate,'collect',side_effect=collect),patch.object(generate,'analyze',return_value=(result,{'entrada':1,'salida':1})) as api:
                 self.assertEqual(generate.main(),0); self.assertEqual(generate.main(),0)
                 self.assertEqual(api.call_count,1)
-                self.assertEqual(len(list((data/'drafts').glob('report-*.json'))),1)
+                self.assertEqual(len(list(data.glob('report-*.json'))),1)
                 self.assertTrue((public/'index.html').exists())
-                self.assertNotIn('Hecho de prueba',(public/'index.html').read_text())
+                self.assertIn('Hecho de prueba',(public/'index.html').read_text())
                 self.assertNotIn('titulares ficticios',(public/'index.html').read_text())
-                self.assertFalse(list((public/'informes').glob('*.html')) if (public/'informes').exists() else [])
+                self.assertTrue(list((public/'informes').glob('*.html')))
     def test_candidate_pool(self):
         self.assertEqual(len(engine.candidate_pool('arg',articles())),3)
         self.assertEqual(engine.candidate_pool('arg',articles()[:1]),[])
