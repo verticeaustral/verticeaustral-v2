@@ -53,7 +53,7 @@ def read_feed(portal, url, now):
     articles = []
     for entry in parsed.entries:
         date = entry_date(entry)
-        title = plain(entry.get('title'))[:300]
+        title = plain(entry.get('title'))
         link = entry.get('link', '')
         if not date or not now-timedelta(hours=WINDOW) <= date <= now+timedelta(minutes=10):
             continue
@@ -202,7 +202,7 @@ def analyze(mode, articles):
               'Si no existe una coincidencia suficiente: comparable=false, acontecimiento vacío, seleccion vacía, analisis=null. '
               'Si existe: comparable=true, acontecimiento factual en español, seleccion con los IDs elegidos; analizá SOLO esas fuentes. '
               'Un apartado por medio seleccionado, referenciando todos sus IDs, no los de otros medios; un máximo de dos escenarios y al menos uno. '
-              'No hagas afirmaciones que excedan titulares y extractos. Informe de hasta 550 palabras. Corpus:\n'+json.dumps(data,ensure_ascii=False))
+              'En cada encuadre identificá palabras o expresiones concretas del titular o extracto que sustenten la lectura. En convergencias explicá qué cambia entre los enfoques y por qué podría importar para el seguimiento de agenda, separando evidencia e hipótesis. No repitas el titular como análisis. No hagas afirmaciones que excedan titulares y extractos. Informe de hasta 550 palabras. Corpus:\n'+json.dumps(data,ensure_ascii=False))
     client = anthropic.Anthropic(api_key=key, timeout=180, max_retries=0)
     msg = client.messages.create(model=MODEL, max_tokens=MAX_OUTPUT, system=SYSTEM,
         messages=[{'role':'user','content':prompt}], output_config={'format':{'type':'json_schema','schema':schema}})

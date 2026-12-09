@@ -16,6 +16,9 @@ def save(path,obj):
 
 
 def main():
+    if os.getenv('VERTICE_ALLOW_API') != '1':
+        print('Generación bloqueada: requiere autorización explícita.',file=sys.stderr)
+        return 1
     if not os.getenv('ANTHROPIC_API_KEY'):
         print('Falta ANTHROPIC_API_KEY. No se harán consultas.',file=sys.stderr)
         return 1
@@ -27,13 +30,13 @@ def main():
     errors=False
     for mode in ('arg','intl'):
         ident=f'{day}-{mode}-v21'
-        path=DATA/f'report-{ident}.json'
+        path=DATA/'drafts'/f'report-{ident}.json'
         if path.exists():
-            status['modos'][mode]={'estado':'publicado'}
+            status['modos'][mode]={'estado':'borrador'}
             continue
         if status['modos'].get(mode,{}).get('intento_api'):
             print(f'{mode}: intento de API ya registrado hoy; no se repite.')
-            if status['modos'][mode].get('estado') not in ('sin_muestra','publicado'): errors=True
+            if status['modos'][mode].get('estado') not in ('sin_muestra','publicado','borrador'): errors=True
             continue
         try:
             items, successful, feed_errors=collect(mode,now)
@@ -55,11 +58,11 @@ def main():
             selected=[a for a in candidates if a['id'] in ids]
             from config import FEEDS
             report={'id':ident,'fecha':day,'modo':mode,'tema':topic,'acontecimiento':topic,'version_editorial':2,'generado':now.isoformat(),'modelo':MODEL,
-                    'analisis':result,'fuentes':[{k:v for k,v in a.items() if k!='resumen'} for a in selected],
+                    'analisis':result,'fuentes':selected,
                     'sin_muestra':[p for p in FEEDS[mode] if p not in {a['portal'] for a in selected}], 'uso_tokens':usage}
             save(path,report)
-            status['modos'][mode]={'estado':'publicado','intento_api':True}
-            print(f'{mode}: publicado {ident}; tokens {usage}')
+            status['modos'][mode]={'estado':'borrador','intento_api':True}
+            print(f'{mode}: borrador {ident}; tokens {usage}')
         except Exception as exc:
             attempted=status['modos'].get(mode,{}).get('intento_api',False)
             status['modos'][mode]={'estado':'error','intento_api':attempted}
