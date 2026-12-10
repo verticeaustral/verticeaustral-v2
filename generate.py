@@ -28,7 +28,7 @@ def _paid_stage(stage, mode, day, guard, client, model, system, user, schema, ma
     """Devuelve la respuesta cruda: la guardada si existe (gratis) o una consulta nueva (paga, con guardas)."""
     p = raw_path(day, mode, stage)
     saved = read_json(p)
-    if saved:
+    if saved and saved.get('stop_reason') == 'end_turn':      # una respuesta cortada no sirve: se vuelve a pedir
         _log(f'{mode}/{stage}: se reutiliza la respuesta guardada; sin costo.')
         return saved
     if client is None:

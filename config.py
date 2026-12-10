@@ -50,14 +50,14 @@ PRICES = {
 PRICES_VERIFIED = '2026-12-10'
 MODEL_SELECT = os.getenv('VERTICE_MODEL_SELECT', 'claude-haiku-5-5')   # etapa 1: elegir el hecho (barata)
 MODEL_WRITE = os.getenv('VERTICE_MODEL_WRITE', 'claude-sonnet-5-5')    # etapa 2: redactar (calidad de prosa)
-MAX_TOKENS_SELECT = 600
-MAX_TOKENS_WRITE = 2200
+MAX_TOKENS_SELECT = 4000    # incluye el razonamiento interno del modelo; el gasto real es mucho menor
+MAX_TOKENS_WRITE = 6000
 
 # --- Límites de gasto -------------------------------------------------------------------------
 BUDGET_TOTAL_USD = 10.00      # tope del proyecto incluyendo lo ya consumido
 BUDGET_RESERVE_USD = 1.50     # colchón: se bloquea al llegar a TOTAL - RESERVA
 MAX_CALLS_PER_RUN = 4         # 2 etapas x 2 informes
-MAX_CALLS_PER_DAY = 4
+MAX_CALLS_PER_DAY = 8
 MAX_INPUT_TOKENS_PER_CALL = 20_000   # tope de entrada (estimada); más allá se recorta el corpus o se bloquea
 
 # --- Validación editorial ---------------------------------------------------------------------
