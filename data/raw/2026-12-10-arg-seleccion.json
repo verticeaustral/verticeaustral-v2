@@ -1,0 +1,407 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "max_tokens",
+  "texto": "",
+  "uso": {
+    "entrada": 7054,
+    "salida": 600
+  },
+  "dia": "2026-12-10",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.001005,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "El oficialismo consiguió dictamen del Presupuesto 2027 pero el financiamiento universitario quedó con final abierto",
+      "link": "https://www.clarin.com/politica/oficialismo-consiguio-dictamen-presupuesto-2027-financiamiento-universitario-quedo-final-abierto_0_6shP3D0sFh.html",
+      "fecha": "2026-12-10T20:58:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Récord de renuncias y vacantes cubiertas en la Justicia, 124 DNU, 6 provincias sin pisar y alertas en la imagen y la economía: Javier Milei inicia su cuarto año de gestión",
+      "link": "https://www.clarin.com/politica/record-renuncias-vacantes-cubiertas-justicia-124-dnu-6-provincias-pisar-alertas-imagen-economia-javier-milei-inicia-cuarto-ano-gestion_0_h4UtHkJIzf.html",
+      "fecha": "2026-12-10T19:28:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Karina Milei fue a la jura de los nuevos consejeros de la Magistratura y le envió un gesto a la Justicia",
+      "link": "https://www.clarin.com/politica/karina-milei-jura-nuevos-consejeros-magistratura-envio-gesto-justicia_0_M8FlhJhl8C.html",
+      "fecha": "2026-12-10T18:06:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "El dólar toma calor al final del año: sube por tercer día consecutivo y el riesgo país sigue con altibajos",
+      "link": "https://www.clarin.com/economia/dolar-toma-calor-final-ano-sube-tercer-dia-consecutivo-retrocede-riesgo-pais_0_CFV5hD8jEX.html",
+      "fecha": "2026-12-10T16:45:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Una inversión de US$1.800 millones que integra Vaca Muerta con el campo fue presentada en el RIGI",
+      "link": "https://www.clarin.com/rural/inversion-us1800-millones-integra-vaca-muerta-campo-presentada-rigi_0_412Ypkrw92.html",
+      "fecha": "2026-12-10T16:24:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "El FMI advirtió que la economía argentina “se ha debilitado un poco” y que hay que trabajar en el empleo y el crecimiento",
+      "link": "https://www.clarin.com/economia/fmi-advirtio-economia-argentina-debilitado-trabajar-empleo-crecimiento_0_olddNe9NoN.html",
+      "fecha": "2026-12-10T16:20:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "Cae la inflación porteña: en noviembre fue del 1,6% por precios más bajos en verduras, ropa y turismo",
+      "link": "https://www.clarin.com/economia/cae-inflacion-portena-noviembre-16-precios-bajos-verduras-ropa-turismo_0_q1UwAT110k.html",
+      "fecha": "2026-12-10T14:06:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "El Gobierno permitirá publicar los resultados de las pruebas Aprender identificando a cada escuela",
+      "link": "https://www.clarin.com/sociedad/gobierno-permitira-publicar-resultados-pruebas-aprender-identificando-escuela_0_6BcdqNqfhJ.html",
+      "fecha": "2026-12-10T04:52:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Polémica por el proyecto bonaerense para prohibir las franquicias inmobiliarias: ya tiene media sanción, pero advierten de graves consecuencias",
+      "link": "https://www.clarin.com/economia/polemica-proyecto-bonaerense-prohibir-franquicias-inmobiliarias-media-sancion-advierten-graves-consecuencias_0_6dvpAmGWN5.html",
+      "fecha": "2026-12-10T15:50:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "\"Las denuncias falsas matan\": el mensaje del diputado libertario investigado en la misma causa que el funcionario de PAMI que apareció muerto tras un allanamiento",
+      "link": "https://www.clarin.com/politica/denuncias-falsas-matan-mensaje-diputado-libertario-investigado-misma-causa-funcionario-pami-aparecio-muerto-allanamiento_0_Aj8kfpf4ZS.html",
+      "fecha": "2026-12-10T20:59:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "US$ 10.000 millones a la IA: Mindlin y Kaszek construirán un data center en la Patagonia con financiamiento de EE.UU.",
+      "link": "https://www.clarin.com/economia/us-10000-millones-ia-mindlin-kaszek-construiran-data-center-patagonia-financiamiento-eeuu_0_18Z9MGZ2ns.html",
+      "fecha": "2026-12-10T19:53:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Polémica por el buque chileno que viajará a Malvinas: demoran la salida, pero advierten que no pedirán permiso a la Argentina",
+      "link": "https://www.clarin.com/politica/polemica-buque-chileno-viajara-malvinas-demoran-salida-advierten-pediran-permiso-argentina_0_LvG7oLYydS.html",
+      "fecha": "2026-12-10T19:33:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "EE.UU. retira la protección humanitaria del TPS a los ciudadanos del Líbano",
+      "link": "https://www.clarin.com/estados-unidos/ee-uu-retira-la-proteccion-humanitaria-del-tps-a-los-ciudadanos-del-libano_0_koLyBhtEMl.html",
+      "fecha": "2026-12-10T21:40:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "Quiniela de la Provincia: resultado del sorteo de la Vespertina de hoy, jueves 10 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-vespertina-hoy-jueves-10-diciembre_0_6bbIDLqXiR.html",
+      "fecha": "2026-12-10T21:38:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "Quiniela de Santa Fe: resultado del sorteo de la Vespertina de hoy, jueves 10 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-santa-fe-resultado-sorteo-vespertina-hoy-jueves-10-diciembre_0_KZDzFisZjJ.html",
+      "fecha": "2026-12-10T21:38:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "Clarín",
+      "titulo": "Quiniela Nacional: resultado del sorteo de la Vespertina de hoy, jueves 10 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-vespertina-hoy-jueves-10-diciembre_0_zqNvAGIxjr.html",
+      "fecha": "2026-12-10T21:38:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "Clarín",
+      "titulo": "Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, jueves 10 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-vespertina-hoy-jueves-10-diciembre_0_OeWKkLKnn2.html",
+      "fecha": "2026-12-10T21:38:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "El Gobierno logró dictaminar el presupuesto en el Senado tras llegar a un acuerdo con las universidades",
+      "link": "https://www.lanacion.com.ar/politica/patricia-bullrich-convoco-a-los-rectores-antes-del-tratamiento-en-comision-del-presupuesto-nid10122026/",
+      "fecha": "2026-12-10T20:31:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "La Corte Suprema dejó firme el decreto de Milei que le quitó el estatus de refugiado al terrorista italiano que se fugó antes de su extradición",
+      "link": "https://www.lanacion.com.ar/seguridad/la-corte-suprema-dejo-firme-el-decreto-de-milei-que-le-quito-el-estatus-de-refugiado-al-terrorista-nid10122026/",
+      "fecha": "2026-12-10T21:40:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "Javier Milei y sus medidas, en vivo: el Presidente encabeza en Pilar el congreso de La Libertad Avanza bonaerense",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-le-ponemos-un-cepo-a-la-decadencia-dijo-el-mandatario-durante-el-nid10122026/",
+      "fecha": "2026-12-10T21:40:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Villarruel se desmarcó del Gobierno y habilitó dos bonos de fin de año para los empleados del Senado",
+      "link": "https://www.lanacion.com.ar/politica/villarruel-se-desmarco-del-gobierno-y-habilito-dos-bonos-de-fin-de-ano-a-los-empleados-del-senado-nid10122026/",
+      "fecha": "2026-12-10T21:16:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Por qué una bandera de Milei desató una guerra impensada",
+      "link": "https://www.lanacion.com.ar/economia/la-trama-detras-de-una-guerra-por-ponerle-el-acento-a-una-realidad-mas-hostil-nid10122026/",
+      "fecha": "2026-12-10T21:08:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "Quién es quién en el nuevo gobierno de Israel: un exjefe del Shin Bet, figuras de la oposición y la primera mujer en Finanzas",
+      "link": "https://www.lanacion.com.ar/el-mundo/quien-es-quien-en-el-nuevo-gobierno-de-israel-un-exjefe-del-shin-bet-figuras-de-la-oposicion-y-la-nid10122026/",
+      "fecha": "2026-12-10T20:41:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Noticias del DHS: si la Corte Suprema frena el fallo del TPS venezolano, no habrá protección contra la deportación ni permisos de trabajo EAD",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/noticias-del-dhs-si-la-corte-suprema-frena-el-fallo-del-tps-venezolano-no-habra-proteccion-contra-la-nid10122026/",
+      "fecha": "2026-12-10T20:14:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 10 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid10122026/",
+      "fecha": "2026-12-10T20:03:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "El dólar bajo presión: volvió a tener una leve suba hasta nuevos máximos del año",
+      "link": "https://www.lanacion.com.ar/economia/el-dolar-bajo-presion-volvio-a-tener-una-leve-suba-hasta-nuevos-maximos-del-ano-nid10122026/",
+      "fecha": "2026-12-10T21:35:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "El Gobierno denunciará penalmente a directivos de cinco petroleras por la explotación de hidrocarburos en Malvinas",
+      "link": "https://www.lanacion.com.ar/politica/el-gobierno-denunciara-penalmente-a-directivos-de-cinco-petroleras-por-la-explotacion-de-nid10122026/",
+      "fecha": "2026-12-10T21:29:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "Vista inauguró en Vaca Muerta el primer campus petrolero de alto rendimiento inspirado en el deporte de élite",
+      "link": "https://www.lanacion.com.ar/economia/vista-inauguro-en-vaca-muerta-el-primer-campus-petrolero-de-alto-rendimiento-inspirado-en-el-deporte-nid10122026/",
+      "fecha": "2026-12-10T21:24:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "El Gobierno buscará refinanciar mañana una deuda de casi $15 billones",
+      "link": "https://www.lanacion.com.ar/economia/el-gobierno-buscara-refinanciar-manana-una-deuda-de-casi-15-billones-nid10122026/",
+      "fecha": "2026-12-10T19:54:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "La Nación",
+      "titulo": "Los 8 jugadores que no seguirán en Boca: las decisiones de Arruabarrena antes de irse de vacaciones",
+      "link": "https://www.lanacion.com.ar/deportes/futbol/los-8-jugadores-que-no-seguiran-en-boca-las-decisiones-de-arruabarrena-antes-de-irse-de-vacaciones-nid10122026/",
+      "fecha": "2026-12-10T22:01:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "La Nación",
+      "titulo": "Pilar Sordo reflexiona sobre cómo tomar conciencia de la muerte cambia nuestra forma de vivir",
+      "link": "https://www.lanacion.com.ar/sociedad/pilar-sordo-reflexiona-sobre-como-tomar-conciencia-de-la-muerte-cambia-nuestra-forma-de-vivir-nid10122026/",
+      "fecha": "2026-12-10T22:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "La Nación",
+      "titulo": "57 árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA",
+      "link": "https://www.lanacion.com.ar/sociedad/arboles-caidos-y-destrozos-en-la-ciudad-tras-las-fuertes-tormentas-que-afectaron-al-amba-nid10122026/",
+      "fecha": "2026-12-10T21:58:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "La Nación",
+      "titulo": "Murieron una monja y una niña de 9 años que habían salido de excursión al río con un grupo en Córdoba",
+      "link": "https://www.lanacion.com.ar/sociedad/murio-una-monja-que-habia-salido-de-excursion-al-rio-con-un-grupo-de-ninas-en-cordoba-buscan-a-una-nid10122026/",
+      "fecha": "2026-12-10T21:58:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "La Nación",
+      "titulo": "Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: investigado por presunta corrupción",
+      "link": "https://www.lanacion.com.ar/politica/murio-maximiliano-kruger-funcionario-del-pami-de-santa-cruz-estaba-investigado-por-corrupcion-nid10122026/",
+      "fecha": "2026-12-10T21:58:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "El Gobierno dictaminó el Presupuesto 2027 en el Senado y logró un acuerdo por los fondos con las universidades",
+      "link": "https://www.infobae.com/politica/2026/12/10/se-dictamino-el-presupuesto-2027-en-el-senado-y-se-aproxima-un-acuerdo-con-las-universidades/",
+      "fecha": "2026-12-10T22:09:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Diputados avalan reforma para regular aseguradoras pese a trabas del Senado: dictamen fue enviado con modificaciones",
+      "link": "https://www.infobae.com/mexico/2026/12/10/diputados-avalan-reforma-para-regular-aseguradoras-pese-a-trabas-del-senado-dictamen-fue-enviado-con-modificaciones/",
+      "fecha": "2026-12-10T21:28:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "Embalses de Colombia están al 74,69% y deberán resistir hasta mayo de 2027: el Gobierno De la Espriella pide mantener el ahorro de agua y energía",
+      "link": "https://www.infobae.com/colombia/2026/12/10/embalses-de-colombia-estan-al-7469-y-deberan-resistir-hasta-mayo-de-2027-el-gobierno-de-la-espriella-pide-mantener-el-ahorro-de-agua-y-energia/",
+      "fecha": "2026-12-10T22:04:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "El acuerdo comercial con EEUU se dictaminó en el Senado, pero faltan blindar los votos de cara al recinto",
+      "link": "https://www.infobae.com/politica/2026/12/10/el-acuerdo-comercial-con-eeuu-se-dictamino-en-el-senado-pero-faltan-blindar-los-votos-de-cara-al-recinto/",
+      "fecha": "2026-12-10T21:56:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Más de 10 mil mineros artesanales protestan en Cusco por cierre del Reinfo mientras dictamen avanza en el Congreso",
+      "link": "https://www.infobae.com/peru/2026/12/10/mas-de-10-mil-mineros-artesanales-protestan-en-cusco-por-cierre-del-reinfo-mientras-dictamen-avanza-en-el-congreso/",
+      "fecha": "2026-12-10T21:39:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "Comisión del Senado ratifica cierre del Reinfo para fin de año, pero extiende plazo de adecuación por todo 2027",
+      "link": "https://www.infobae.com/peru/2026/12/10/comision-del-senado-ratifica-cierre-del-reinfo-para-fin-de-ano-pero-extiende-plazo-de-adecuacion-por-todo-2027/",
+      "fecha": "2026-12-10T21:38:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "Diputados suspende por 120 días a Julián Pérez Mallqui por violencia: diputado de Juntos por el Perú se ríe tras sanción",
+      "link": "https://www.infobae.com/peru/2026/12/10/diputados-suspende-por-120-dias-a-julian-perez-mallqui-por-violencia-diputado-de-juntos-por-el-peru-se-rie-tras-sancion/",
+      "fecha": "2026-12-10T22:11:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "Infobae",
+      "titulo": "El PP recuerda al Gobierno que la tutela de menores no exime de tramitar la repatriación",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/10/el-pp-recuerda-al-gobierno-que-la-tutela-de-menores-no-exime-de-tramitar-la-repatriacion/",
+      "fecha": "2026-12-10T21:32:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "Infobae",
+      "titulo": "Sobreseyeron a 12 activistas de Greenpeace que se treparon a las rejas del Congreso para protestar con inodoros contra la ley de Glaciares",
+      "link": "https://www.infobae.com/judiciales/2026/12/10/sobreseyeron-a-12-activistas-de-greenpeace-que-se-treparon-a-las-rejas-del-congreso-para-protestar-con-inodoros-contra-la-ley-de-glaciares/",
+      "fecha": "2026-12-10T21:31:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "Infobae",
+      "titulo": "Likud tras la derrota: \"Vergüenza para quienes tendieron la mano a un gobierno de engaño\"",
+      "link": "https://www.infobae.com/america/agencias/2026/12/10/likud-tras-la-derrota-verguenza-para-quienes-tendieron-la-mano-a-un-gobierno-de-engano/",
+      "fecha": "2026-12-10T21:31:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "Infobae",
+      "titulo": "Eisenkot cierra el tercer capítulo de Netanyahu gracias a un gobierno en minoría con apoyo árabe",
+      "link": "https://www.infobae.com/america/agencias/2026/12/10/eisenkot-cierra-el-tercer-capitulo-de-netanyahu-gracias-a-un-gobierno-en-minoria-con-apoyo-arabe/",
+      "fecha": "2026-12-10T21:30:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "Infobae",
+      "titulo": "Cuánto cuesta un seguro médico privado en México y cuáles son sus beneficios sobre el IMSS o ISSSTE",
+      "link": "https://www.infobae.com/mexico/2026/12/10/cuanto-cuesta-un-seguro-medico-privado-en-mexico-y-cuales-son-sus-beneficios-sobre-el-imss-o-issste/",
+      "fecha": "2026-12-10T21:32:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F47",
+      "portal": "Infobae",
+      "titulo": "WhatsApp prepara cifrado poscuántico en Android para proteger chats y llamadas",
+      "link": "https://www.infobae.com/tecno/2026/12/10/whatsapp-prepara-cifrado-poscuantico-en-android-para-proteger-chats-y-llamadas/",
+      "fecha": "2026-12-10T22:11:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F48",
+      "portal": "Infobae",
+      "titulo": "Colombia lidera la brecha de desempleo entre hombres y mujeres en la Ocde: la diferencia llegó a 4,2 puntos porcentuales",
+      "link": "https://www.infobae.com/colombia/2026/12/10/colombia-lidera-la-brecha-de-desempleo-entre-hombres-y-mujeres-en-la-ocde-la-diferencia-llego-a-42-puntos-porcentuales/",
+      "fecha": "2026-12-10T22:10:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F49",
+      "portal": "Infobae",
+      "titulo": "Oleaje anómalo pondrá bajo alerta a toda la costa peruana hasta el 16 de diciembre, advierte la Marina de Guerra",
+      "link": "https://www.infobae.com/peru/2026/12/10/oleaje-anomalo-pondra-bajo-alerta-a-toda-la-costa-peruana-hasta-el-16-de-diciembre-advierte-la-marina-de-guerra/",
+      "fecha": "2026-12-10T22:09:33+00:00",
+      "resumen": ""
+    }
+  ]
+}

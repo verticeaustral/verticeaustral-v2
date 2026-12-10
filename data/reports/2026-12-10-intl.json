@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-10-intl",
+  "fecha": "2026-12-10",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "El Knesset votó la investidura de Gadi Eisenkot como primer ministro de Israel, quien desplazó a Benjamin Netanyahu y gobernará en minoría.",
+  "generado": "2026-12-10T22:14:04.508197+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Eisenkot desplaza a Netanyahu con una coalición minoritaria y heterogénea que deberá probar su capacidad de gobernar",
+    "bajada": "El Knesset aprobó la investidura de Gadi Eisenkot por 58 votos contra 50; el nuevo primer ministro promete cerrar una etapa de división, pero parte sin mayoría propia.",
+    "reconstruccion": "Según el material, el Knesset votó la confianza al gobierno de Gadi Eisenkot, exjefe del Estado Mayor y líder opositor de centroderecha, que reemplaza a Benjamin Netanyahu. El Parlamento lo respaldó con 58 votos a favor y 50 en contra, y gobernará en minoría. El Guardian informa que juró el cargo y habla de cuatro años de gobierno de extrema derecha.",
+    "lectura_estrategica": "Interpretación: una investidura con 58 votos y sin mayoría propia sugiere que el gobierno depende de apoyos externos o de abstenciones, algo que el material no detalla. Hipótesis: esa fragilidad concentraría el poder de veto en los socios menores y haría costosas las decisiones controvertidas. El discurso de unidad y de recomposición internacional ofrece a Eisenkot un capital simbólico, pero su sostenibilidad depende de cuánto aguante una coalición descrita como \"unwieldy\". Lectura alternativa: el éxito inicial podría ordenar a los socios en torno a un objetivo común, al menos en el corto plazo.",
+    "limites": "La muestra son cuatro textos de tres medios, con titulares y extractos solamente, sin detalle de la coalición, de sus apoyos ni de la agenda de gobierno.",
+    "medios": [
+      {
+        "id": "F12",
+        "encuadre": "Titula el reemplazo como un hecho y define al nuevo premier como líder opositor de centroderecha. Califica la coalición de \"unwieldy\" y a Netanyahu como jefe de un gobierno de extrema derecha al que se le negó otro mandato."
+      },
+      {
+        "id": "F16",
+        "encuadre": "Formato de seguimiento en vivo con verbo fuerte (\"topples\") y la palabra \"landmark\" para el voto. El extracto subraya el pasado militar de Eisenkot y que logró formar un gobierno minoritario."
+      },
+      {
+        "id": "F24",
+        "encuadre": "Describe el período previo como cuatro años de gobierno de extrema derecha."
+      },
+      {
+        "id": "F32",
+        "encuadre": "Lenguaje institucional: investidura, voto de confianza y desbancamiento. Es el único que consigna el resultado, 58 votos a favor y 50 en contra, y lo acompaña de la condición de gobierno en minoría."
+      }
+    ],
+    "variables": [
+      "Votos en el Knesset sobre el presupuesto y primeras leyes clave, como prueba de la mayoría efectiva",
+      "Composición y reparto de ministerios entre los socios de la coalición",
+      "Reacciones de gobiernos aliados y organismos internacionales ante el cambio de gobierno"
+    ],
+    "palabras": 381
+  },
+  "fuentes": [
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+      "fecha": "2026-12-10T22:09:25+00:00"
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+      "fecha": "2026-12-10T22:03:48+00:00"
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+      "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+      "fecha": "2026-12-10T20:28:53+00:00"
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
+      "link": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
+      "fecha": "2026-12-10T20:32:16+00:00"
+    }
+  ],
+  "avisos": [
+    "extensión 381 palabras (objetivo 350); se publica igual"
+  ],
+  "reparaciones": [
+    "reconstruccion: oración eliminada por cita sin respaldo en el material",
+    "encuadre F24: oración eliminada por cita sin respaldo en el material"
+  ],
+  "uso": {
+    "usd": 0.017254,
+    "tokens": {
+      "entrada": 8478,
+      "salida": 1416
+    }
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"El Knesset votó la investidura de Gadi Eisenkot como primer ministro de Israel, quien desplazó a Benjamin Netanyahu y gobernará en minoría.\",\"ids\":[\"F12\",\"F16\",\"F24\",\"F32\"]}",
+  "uso": {
+    "entrada": 5931,
+    "salida": 273
+  },
+  "dia": "2026-12-10",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.00073,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+      "fecha": "2026-12-10T19:22:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Before Iran War, Top Commander Pushed for More Planning in Secret Message",
+      "link": "https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html",
+      "fecha": "2026-12-09T23:04:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
+      "link": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
+      "fecha": "2026-12-10T12:35:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Rubio and Vance Diverge on Nvidia, Iran and the Future of ‘America First’",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html",
+      "fecha": "2026-12-10T21:33:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+      "fecha": "2026-12-10T20:40:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "Senators Vent Frustration With the Iran War and Those Running It",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html",
+      "fecha": "2026-12-10T19:40:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+      "fecha": "2026-12-10T21:54:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Netanyahu’s Ouster as Israel’s Prime Minister Gives Democrats Hope, and Some Caution",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html",
+      "fecha": "2026-12-10T21:35:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "Special Agent Trump: At F.B.I., a President Eager for Titles Gains Another",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html",
+      "fecha": "2026-12-10T21:17:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
+      "link": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
+      "fecha": "2026-12-10T19:32:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+      "fecha": "2026-12-10T16:58:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+      "fecha": "2026-12-10T22:09:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+      "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+      "fecha": "2026-12-10T22:11:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
+      "link": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
+      "fecha": "2026-12-10T22:08:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "Israel’s ‘Evil Government’ Is Gone",
+      "link": "https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html",
+      "fecha": "2026-12-10T22:04:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+      "fecha": "2026-12-10T22:03:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+      "link": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+      "fecha": "2026-12-10T16:23:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+      "link": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
+      "fecha": "2026-12-10T01:08:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Trump seeks harsher sentences for minors after New York subway killing",
+      "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-federal-crime-taskforce-us-cities",
+      "fecha": "2026-12-10T19:03:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+      "link": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+      "fecha": "2026-12-10T01:56:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb",
+      "fecha": "2026-12-10T14:00:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+      "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "fecha": "2026-12-10T21:57:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "More than a dozen House Republicans sink key procedural vote on defense policy bill – US politics live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+      "fecha": "2026-12-10T21:53:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+      "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+      "fecha": "2026-12-10T20:28:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "link": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+      "fecha": "2026-12-10T20:24:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "Chileans turn on far-right president who took power after election landslide",
+      "link": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+      "fecha": "2026-12-10T11:00:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+      "link": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+      "fecha": "2026-12-09T22:49:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+      "fecha": "2026-12-10T22:02:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings",
+      "link": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+      "fecha": "2026-12-10T21:39:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "The Guardian",
+      "titulo": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+      "link": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+      "fecha": "2026-12-10T21:33:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "El País",
+      "titulo": "Putin agita la retórica nuclear y presume de tener más armas “que todos los países de la OTAN juntos”",
+      "link": "https://elpais.com/internacional/2026-12-10/putin-ordena-el-refuerzo-militar-de-kaliningrado-para-que-nadie-se-plantee-su-anexion.html",
+      "fecha": "2026-12-10T15:52:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
+      "link": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
+      "fecha": "2026-12-10T20:32:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "Gadi Eisenkot, un general pragmático para reconducir Israel",
+      "link": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
+      "fecha": "2026-12-10T20:20:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Muere un recién nacido de hipotermia por las lluvias torrenciales en Gaza",
+      "link": "https://elpais.com/internacional/2026-12-10/muere-un-recien-nacido-de-hipotermia-por-las-lluvias-torrenciales-en-gaza.html",
+      "fecha": "2026-12-10T16:38:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Al menos 51 ultraderechistas españoles se han instruido militarmente o combatido en Ucrania",
+      "link": "https://elpais.com/espana/2026-12-10/al-menos-51-ultraderechistas-espanoles-se-han-instruido-militarmente-o-combatido-en-ucrania.html",
+      "fecha": "2026-12-10T10:22:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "Kaliningrado, la fortaleza rusa en el centro de la trama de Putin contra Europa",
+      "link": "https://elpais.com/internacional/2026-12-10/kaliningrado-la-fortaleza-rusa-en-el-centro-de-la-trama-de-putin-contra-europa.html",
+      "fecha": "2026-12-10T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "China aplica técnicas de la industria automovilística para fabricar drones militares en 15 minutos",
+      "link": "https://elpais.com/internacional/2026-12-10/china-aplica-tecnicas-de-la-industria-automovilistica-para-fabricar-drones-militares-en-15-minutos.html",
+      "fecha": "2026-12-10T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "¿Por qué sigue existiendo trabajo esclavo en Brasil?: “Comencé a trabajar a los ocho años limpiando y criando niños. Nunca he cobrado nada”",
+      "link": "https://elpais.com/planeta-futuro/2026-12-10/por-que-sigue-existiendo-trabajo-esclavo-en-brasil-comence-a-trabajar-a-los-ocho-anos-limpiando-y-criando-ninos-nunca-he-cobrado-nada.html",
+      "fecha": "2026-12-10T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "La caída de Netanyahu",
+      "link": "https://elpais.com/opinion/2026-12-10/la-caida-de-netanyahu.html",
+      "fecha": "2026-12-10T21:15:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "Movistar emitirá íntegramente el Mundial femenino de 2027",
+      "link": "https://elpais.com/deportes/futbol/2026-12-10/movistar-emitira-integramente-el-mundial-femenino-de-2027.html",
+      "fecha": "2026-12-10T16:00:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "Navi Pillay, al recibir el Nobel de la Paz: “Somos testigos de crímenes de guerra y genocidios cometidos con impunidad”",
+      "link": "https://elpais.com/internacional/2026-12-10/navi-pillay-al-recibir-el-nobel-de-la-paz-somos-testigos-de-crimenes-de-guerra-y-genocidios-cometidos-con-impunidad.html",
+      "fecha": "2026-12-10T14:59:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "El gasóleo encadena su décima semana de bajada de precio, pero sigue por encima de la gasolina",
+      "link": "https://elpais.com/economia/2026-12-10/el-gasoleo-encadena-su-decima-semana-de-bajada-de-precio-pero-sigue-por-encima-de-la-gasolina.html",
+      "fecha": "2026-12-10T07:58:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "Muere Don McLean, el cantante y compositor de ‘American Pie’",
+      "link": "https://elpais.com/us/entretenimiento/2026-12-10/muere-don-mclean-el-cantante-y-compositor-de-american-pie.html",
+      "fecha": "2026-12-10T22:11:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "Las acciones de Nvidia aceleran su caída tras los resultados y ya pierden un 48% desde máximos",
+      "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/las-acciones-de-nvidia-reaccionan-tras-un-informe-de-resultados-que-deja-a-los-inversores-entre-el-temor-y-el-alivio.html",
+      "fecha": "2026-12-10T21:08:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "El Celta se marcha de Marsella aún con vida en la Europa League",
+      "link": "https://elpais.com/deportes/futbol/2026-12-10/el-celta-se-marcha-de-marsella-aun-con-vida-en-la-europa-league.html",
+      "fecha": "2026-12-10T21:04:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "El País",
+      "titulo": "Las mejores ofertas en hoteles para viajar esta Navidad sin gastar de más",
+      "link": "https://elpais.com/escaparate/ofertas-y-descuentos/ofertas-de-hoteles-para-nochebuena-y-navidad-2026.html",
+      "fecha": "2026-12-10T21:00:00+00:00",
+      "resumen": ""
+    }
+  ]
+}
