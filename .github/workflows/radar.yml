@@ -1,9 +1,15 @@
-name: Actualizar radar Vértice Austral
+name: Radar diario Vértice Austral
 
 "on":
   schedule:
     - cron: '17 11 * * *'
   workflow_dispatch:
+    inputs:
+      accion:
+        description: 'normal = generar (paga); reprocesar = revalidar gratis'
+        type: choice
+        default: normal
+        options: [normal, reprocesar]
 
 permissions:
   contents: write
@@ -15,35 +21,41 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: pip
 
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt pyyaml
 
-      - run: python -m unittest discover -s tests -v
+      - name: Pruebas (sin red, sin créditos)
+        run: python -m unittest discover -s tests -v
 
-      - name: Generar radar
+      - name: Generar informes
         id: radar
         continue-on-error: true
         env:
-          VERTICE_ALLOW_API: '1'
+          VERTICE_ALLOW_API: ${{ vars.RADAR_ACTIVO == 'true' && inputs.accion != 'reprocesar' && '1' || '0' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python generate.py
 
-      - name: Guardar informes y sitio
+      - name: Guardar datos y sitio
+        if: always()
         run: |
           git config user.name "vertice-radar[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data public
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Actualizar radar diario"
+          git commit -m "Radar diario"
+          git pull --rebase --autostash
           git push
 
-      - name: Señalar problemas de generación
+      - name: Señalar errores de generación
         if: steps.radar.outcome == 'failure'
-        run: exit 1
+        run: |
+          echo "La generación terminó con errores. Ver el log y data/raw."
+          exit 1
