@@ -1,15 +1,15 @@
 {
   "modelo": "claude-haiku-5-5",
-  "stop_reason": "max_tokens",
-  "texto": "",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"El oficialismo consiguió el dictamen del Presupuesto 2027 en el Senado, con el financiamiento universitario como punto de negociación.\",\"ids\":[\"F1\",\"F18\",\"F35\"]}",
   "uso": {
-    "entrada": 7054,
-    "salida": 600
+    "entrada": 4017,
+    "salida": 488
   },
   "dia": "2026-12-10",
   "modo": "arg",
   "etapa": "seleccion",
-  "costo_usd": 0.001005,
+  "costo_usd": 0.000646,
   "corpus": [
     {
       "id": "F1",
