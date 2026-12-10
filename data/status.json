@@ -1,4 +1,13 @@
 {
   "fecha": "2026-12-10",
-  "modos": {}
+  "modos": {
+    "arg": {
+      "estado": "error",
+      "intento_api": true
+    },
+    "intl": {
+      "estado": "error",
+      "intento_api": true
+    }
+  }
 }
