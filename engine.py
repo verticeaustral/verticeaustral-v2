@@ -178,8 +178,6 @@ def validate_event(response, articles):
     selected=[valid[i] for i in ids]
     if len({a['portal'] for a in selected})<2:
         raise AnalysisError('El acontecimiento requiere al menos dos medios')
-    if any(sum(a['portal']==p for a in selected)>1 for p in {a['portal'] for a in selected}):
-        raise AnalysisError('Demasiadas fuentes por medio')
     result=response.get('analisis')
     if not isinstance(result,dict): raise AnalysisError('Informe inválido')
     validate(result, selected)
@@ -205,7 +203,7 @@ def analyze(mode, articles):
               'Debe coincidir el hecho (acción, decisión o incidente específico), sus protagonistas y contexto temporal; el idioma puede variar. '
               'Compartir país, persona, guerra, tema o sector NO basta. No mezcles anuncios, reacciones o hechos diferentes sin evidencia de que describen el mismo episodio. '
               'Si hay incertidumbre sobre la identidad del hecho, descartalo. Priorizá relevancia y diversidad de medios. '
-              'Elegí exactamente un artículo por medio, máximo 3 en total, todos sobre ese acontecimiento. '
+              'Elegí 2 o 3 artículos en total de al menos dos medios distintos, todos sobre ese acontecimiento. Preferí un artículo por medio; admití dos del mismo medio si aportan evidencia complementaria. '
               'Si no existe una coincidencia suficiente: comparable=false, acontecimiento vacío, seleccion vacía, analisis=null. '
               'Si existe: comparable=true, acontecimiento factual en español, seleccion con los IDs elegidos; analizá SOLO esas fuentes. '
               'Un apartado por medio seleccionado, referenciando todos sus IDs, no los de otros medios; un máximo de dos escenarios y al menos uno. '

@@ -64,6 +64,18 @@ class Tests(unittest.TestCase):
         self.assertEqual(result['acontecimiento'],'Hecho de prueba')
         r['seleccion']=['F1']; self.assertRaises(engine.AnalysisError,engine.validate_event,r,a)
 
+    def test_two_articles_same_portal(self):
+        a=articles(); a[2]['portal']=a[0]['portal']
+        report=analysis(a[:2]); report['medios'][0]['fuentes'].append('F3')
+        response={'comparable':True,'acontecimiento':'Hecho de prueba','seleccion':['F1','F2','F3'],'analisis':report}
+        result, selected=engine.validate_event(response,a)
+        self.assertEqual(len(selected),3)
+        self.assertEqual(len(result['medios']),2)
+        report['medios'][0]['fuentes'].remove('F3')
+        with self.assertRaises(engine.AnalysisError): engine.validate_event(response,a)
+        response['seleccion']=['F1','F3']
+        with self.assertRaises(engine.AnalysisError): engine.validate_event(response,a)
+
     def test_no_common_event(self):
         self.assertEqual(engine.validate_event({'comparable':False,'acontecimiento':'','seleccion':[],'analisis':None},articles()),(None,[]))
         with self.assertRaises(engine.AnalysisError):
