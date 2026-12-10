@@ -8,3 +8,4 @@
 @media(max-width:720px){.hero-21{padding:22px 0 18px}.hero-21 h1{font-size:clamp(32px,8vw,46px)}.anatomy-grid,.anatomy-grid[data-count="2"]{grid-template-columns:1fr}.anatomy-medium,.anatomy-medium:first-child,.anatomy-medium:last-child{padding:16px 0}.anatomy-medium+.anatomy-medium{border-left:0;border-top:1px solid var(--rule)}.anatomy-reading{grid-template-columns:1fr;gap:12px}.anatomy-reading .button{justify-self:start}.radar-top{align-items:start}.edition .section-head h2{font-size:28px}}
 
 @media(max-width:720px){.hero-21 h1{font-size:32px}.hero-21 .lede{font-size:17px}.article p,.anatomy-angle{font-size:17px;line-height:1.55}.anatomy-headline{font-size:21px}.article h1{font-size:32px}.anatomy-medium a{overflow-wrap:anywhere}.edition{margin-bottom:22px}.article .columns{grid-template-columns:1fr}}
+.vars{padding-left:1.2em;margin:0 0 1em}.vars li{margin-bottom:.4em}

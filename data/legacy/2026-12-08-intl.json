@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-08-intl",
+  "fecha": "2026-12-08",
+  "modo": "intl",
+  "tema": "Estados Unidos y China",
+  "generado": "2026-12-08T20:04:25.427869+00:00",
+  "modelo": "claude-haiku-4-5",
+  "analisis": {
+    "titulo": "Espionaje tecnológico y competencia espacial en la cobertura de relaciones EE.UU.-China",
+    "sintesis": "Los tres medios documentan conflictos superpuestos entre Estados Unidos y China: competencia militar-espacial, desvío de tecnología semiconductora y actividades de inteligencia. El New York Times enfatiza el avance tecnológico chino y redes de espionaje corporativo; The Guardian subraya acusaciones penales y operaciones de inteligencia civil; El País reproduce el enfoque de justicia penal estadounidense. Ningún artículo cubre el mismo acontecimiento de forma idéntica, fragmentando la cobertura en múltiples frentes de tensión bilateral.",
+    "medios": [
+      {
+        "encuadre": "Presenta la competencia tecnológica como fenómeno multidimensional: capacidades militares espaciales chinas en aceleración, penetración de agencias chinas en empresas estadounidenses, y diplomacia china para influir posiciones europeas. Destaca simultáneamente iniciativas internas chinas (educación con IA) como indicador de modernización estratégica.",
+        "tono": "Informativo con énfasis factual en hallazgos de inteligencia estadounidense. Lenguaje técnico-militar sin carga valorativa explícita, aunque la selección de historias construye un patrón acumulativo de amenaza.",
+        "limites": "La muestra no establece conexiones causales entre los cinco temas ni evalúa contextos históricos de la competencia tecnológica.",
+        "fuentes": [
+          "F1",
+          "F2",
+          "F4",
+          "F5"
+        ],
+        "portal": "New York Times"
+      },
+      {
+        "encuadre": "Enfoca acciones penales concretas contra individuos y corporaciones acusados de transferencia ilegal de tecnología. Amplía el marco a operaciones de inteligencia civil china en territorio aliado (Australia), sugiriendo una estrategia de recolección de información sobre liderazgo político.",
+        "tono": "Lenguaje de denuncia penal y acusación directa. Usa etiquetas como 'conspirando' y 'acusado de diverting', acentuando la ilegalidad sin desarrollar contexto técnico.",
+        "limites": "No especifica mecanismos operacionales ni alcance real del daño tecnológico alegado; la cobertura se restringe a desarrollo de casos judiciales.",
+        "fuentes": [
+          "F6",
+          "F7"
+        ],
+        "portal": "The Guardian"
+      },
+      {
+        "encuadre": "Reproduce la acusación penal estadounidense contra ejecutivo de Megaspeed sin análisis adicional. Vincula brevemente el caso a 'escándalo de infidelidades y espionaje de Nvidia', insertando el acontecimiento en narrativa previa pero sin desarrollarla.",
+        "tono": "Reporte de acción administrativa (anuncio del Departamento de Justicia). Tono neutral y convencional en traducción de contenido informativo anglófono.",
+        "limites": "La muestra constituye un único artículo que parafrasea fuentes estadounidenses sin investigación independiente o perspectiva española ampliada.",
+        "fuentes": [
+          "F8"
+        ],
+        "portal": "El País"
+      }
+    ],
+    "convergencias": "Convergencia explícita: los tres medios cubren acusaciones contra Megaspeed/Shuwei Shao sobre desvío de chips Nvidia (F2, F6, F8). Divergencia substantiva: New York Times y The Guardian enfatizan dimensiones distintas del mismo caso (redes de contacto vs. acusación penal), mientras El País reproduce síntesis mínima. Ausencia de conexión observada: ningún medio vincula competencia espacial militar (F1) con espionaje corporativo tecnológico, aunque ambos constituyen frentes de rivalidad bilateral. Los hechos reportados no permiten evaluar si se trata de estrategia coordinada o fenómenos paralelos.",
+    "escenarios": [
+      {
+        "titulo": "Profundización de restricciones estadounidenses a transferencia tecnológica",
+        "descripcion": "Si las acusaciones penales impulsan regulaciones más estrictas sobre exportación de semiconductores y software, podría acelerar el desacoplamiento tecnológico bilateral y limitar la capacidad de empresas estadounidenses de operar en mercados chinos.",
+        "indicador": "Nuevas medidas legislativas estadounidenses sobre controles de exportación o restricciones a operaciones de empresas tecnológicas con presencia china; respuestas comerciales retaliatorias de Beijing.",
+        "fuentes": [
+          "F2",
+          "F6",
+          "F8"
+        ]
+      },
+      {
+        "titulo": "Expansión de capacidades militares chinas sin respuesta simétrica documentada",
+        "descripcion": "Los avances espaciales reportados (F1) sugieren que China desarrolla sistemas de defensa antisatélite mientras espionaje corporativo (F2, F6) facilita acceso a tecnología avanzada. Si esta asimetría persiste en cobertura pública, podría reflejar lagunas en transparencia sobre contramedidas estadounidenses.",
+        "indicador": "Anuncios de programas de defensa espacial estadounidenses o revelaciones sobre capacidades antisatélite aliadas; cambios en tono de reportes sobre ventaja tecnológica relativa.",
+        "fuentes": [
+          "F1",
+          "F2",
+          "F6"
+        ]
+      }
+    ],
+    "limitaciones": "La muestra de ocho artículos cubre seis acontecimientos distintos sin solapamiento temático equivalente. Ningún medio proporciona análisis de fondo sobre contexto histórico de relaciones tecnológicas bilaterales o marcos regulatorios comparados. El corpus está sesgado hacia casos penales estadounidenses (5 de 8 artículos refieren acusaciones del DOJ). Ausencia de fuentes chinas directas o respuestas oficiales de Beijing, limitando capacidad de análisis equilibrado. No es posible estimar magnitud real del espionaje o impacto técnico alegado."
+  },
+  "fuentes": [
+    {
+      "portal": "New York Times",
+      "titulo": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
+      "fecha": "2026-12-08T14:59:05+00:00",
+      "id": "F1"
+    },
+    {
+      "portal": "New York Times",
+      "titulo": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+      "fecha": "2026-12-08T20:01:34+00:00",
+      "id": "F2"
+    },
+    {
+      "portal": "New York Times",
+      "titulo": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+      "fecha": "2026-12-08T19:36:06+00:00",
+      "id": "F3"
+    },
+    {
+      "portal": "New York Times",
+      "titulo": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+      "link": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+      "fecha": "2026-12-08T17:23:03+00:00",
+      "id": "F4"
+    },
+    {
+      "portal": "New York Times",
+      "titulo": "How A.I. Is Transforming Schools in China",
+      "link": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+      "fecha": "2026-12-08T11:26:16+00:00",
+      "id": "F5"
+    },
+    {
+      "portal": "The Guardian",
+      "titulo": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+      "fecha": "2026-12-08T18:22:05+00:00",
+      "id": "F6"
+    },
+    {
+      "portal": "The Guardian",
+      "titulo": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "fecha": "2026-12-08T12:06:25+00:00",
+      "id": "F7"
+    },
+    {
+      "portal": "El País",
+      "titulo": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China",
+      "link": "https://elpais.com/us/2026-12-08/el-departamento-de-justicia-acusa-a-un-ejecutivo-de-megaspeed-y-a-otros-dos-ciudadanos-chinos-de-desviar-chips-de-nvidia-a-china.html",
+      "fecha": "2026-12-08T18:34:27+00:00",
+      "id": "F8"
+    }
+  ],
+  "sin_muestra": [],
+  "uso_tokens": {
+    "entrada": 2684,
+    "salida": 1399
+  }
+}

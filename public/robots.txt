@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://verticeaustral.pages.dev/sitemap.xml

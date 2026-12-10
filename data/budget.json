@@ -1,0 +1,10 @@
+{
+  "gastado_usd": 0.25,
+  "ajuste_manual_usd": 0.0,
+  "llamadas_total": 0,
+  "tokens_entrada": 0,
+  "tokens_salida": 0,
+  "dias": {},
+  "historial": [],
+  "nota": "gastado_usd arranca en 0.25 como estimación de las 4 consultas previas. Si la consola de Anthropic muestra otro total, sumá la diferencia en ajuste_manual_usd."
+}
