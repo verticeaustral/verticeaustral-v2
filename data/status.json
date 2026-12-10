@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-10",
   "modos": {
     "arg": {
-      "estado": "publicado",
+      "estado": "error",
       "intento_api": true
     },
     "intl": {
-      "estado": "publicado",
+      "estado": "error",
       "intento_api": true
     }
   }
