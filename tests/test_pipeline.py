@@ -99,7 +99,11 @@ class TestHappyPath(Base):
         self.assertIn('ANATOMÍA DE UNA NOTICIA', index)
         self.assertIn(f'{DAY}-intl.html', (self.public / 'archivo.html').read_text())
         sm = (self.public / 'sitemap.xml').read_text()
-        self.assertIn(f'informes/{DAY}-arg.html', sm)
+        report_url = f'{config.SITE_URL}/informes/{DAY}-arg'
+        self.assertIn(f'<loc>{report_url}</loc>', sm)
+        self.assertIn(f'rel="canonical" href="{report_url}"', html)
+        self.assertIn(f'"mainEntityOfPage": "{report_url}"', html)
+        self.assertNotIn('.html</loc>', sm)
         self.assertIn('Sitemap:', (self.public / 'robots.txt').read_text())
 
     def test_budget_ledger_and_duplicate_run_protection(self):
