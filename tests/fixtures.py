@@ -27,8 +27,12 @@ INTL = {
 
 
 def rss(items):
+    # Fechas RELATIVAS a la hora real: así las pruebas no dependen del día en que corren.
+    from datetime import datetime, timedelta, timezone
+    from email.utils import format_datetime
+    now = datetime.now(timezone.utc)
     rows = ''.join(f'<item><title>{t}</title><link>https://ex.com/{abs(hash(t)) % 10**8}</link><description>{d}</description>'
-                   f'<pubDate>Thu, 10 Dec 2026 0{9 + i % 2}:00:00 GMT</pubDate></item>' for i, (t, d) in enumerate(items))
+                   f'<pubDate>{format_datetime(now - timedelta(hours=2 + i % 2))}</pubDate></item>' for i, (t, d) in enumerate(items))
     return f'<?xml version="1.0"?><rss version="2.0"><channel><title>x</title>{rows}</channel></rss>'.encode()
 
 
