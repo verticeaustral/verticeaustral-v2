@@ -1,0 +1,383 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Trump y Putin anuncian una tregua temporal por las fiestas navideñas en la guerra de Ucrania.\",\"ids\":[\"F1\",\"F30\"]}",
+  "uso": {
+    "entrada": 5816,
+    "salida": 513
+  },
+  "dia": "2026-12-12",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.000838,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "fecha": "2026-12-11T21:05:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Iran War Could Usher in a New Energy World Order",
+      "link": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "fecha": "2026-12-12T10:01:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
+      "link": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+      "fecha": "2026-12-11T18:29:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "The Trump Ally Who Helped Bring MAGA to Latin America",
+      "link": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
+      "fecha": "2026-12-11T15:51:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "Here’s How the United States Is Ruling Venezuela",
+      "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
+      "fecha": "2026-12-11T23:54:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+      "fecha": "2026-12-11T18:52:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Trump Expands Use of Political Appointees Across Federal Government",
+      "link": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+      "fecha": "2026-12-12T10:00:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+      "fecha": "2026-12-12T05:55:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China",
+      "link": "https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html",
+      "fecha": "2026-12-11T20:55:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Trump Inaugural Fund Moved Nearly $170 Million to His Library",
+      "link": "https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html",
+      "fecha": "2026-12-11T18:43:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
+      "link": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
+      "fecha": "2026-12-11T14:32:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+      "link": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+      "fecha": "2026-12-12T02:18:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "Live Updates: At Least 7 Killed in Blasts at Serbian Explosives Plant",
+      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
+      "fecha": "2026-12-12T13:43:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+      "fecha": "2026-12-12T13:38:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+      "link": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+      "fecha": "2026-12-12T13:25:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "Is This Woman UK TikTok’s New Queen of Food?",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
+      "fecha": "2026-12-12T13:13:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "New York Times",
+      "titulo": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+      "fecha": "2026-12-12T13:07:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+      "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+      "fecha": "2026-12-12T11:50:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "US’s Haitian churches fall quiet for Christmas as families flee Trump crackdown",
+      "link": "https://www.theguardian.com/us-news/2026/dec/12/haitian-churches-christmas-trump-crackdown",
+      "fecha": "2026-12-12T13:00:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
+      "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "fecha": "2026-12-12T13:34:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "£90bn of water firms’ debts could be reclassified as UK government’s",
+      "link": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+      "fecha": "2026-12-12T13:30:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "US psychiatric group makes radical change to how personality disorders are diagnosed",
+      "link": "https://www.theguardian.com/us-news/2026/dec/12/american-psychiatric-association-dsm-5-personality-disorder",
+      "fecha": "2026-12-12T13:00:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
+      "link": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
+      "fecha": "2026-12-12T13:00:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "Huge blast at Serbian explosives factory kills seven people",
+      "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+      "fecha": "2026-12-12T12:59:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "A 116-year-old American woman is now the world’s oldest person",
+      "link": "https://www.theguardian.com/us-news/2026/dec/12/naomi-whitehead-oldest-person",
+      "fecha": "2026-12-12T12:00:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "Mohsen Mahdawi, Palestinian activist, appeals deportation ruling from obscure DoJ agency",
+      "link": "https://www.theguardian.com/us-news/2026/dec/12/mohsen-mahdawi-palestinian-activist-deportation",
+      "fecha": "2026-12-12T12:00:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "‘Run for the hills’: New York City braces for another year of SantaCon",
+      "link": "https://www.theguardian.com/us-news/2026/dec/12/new-york-city-santacon",
+      "fecha": "2026-12-12T12:00:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "Zarah Sultana quits Your Party after accusing its leaders of ‘bullying’",
+      "link": "https://www.theguardian.com/politics/2026/dec/12/zarah-sultana-quits-your-party-after-accusing-its-leaders-of-bullying",
+      "fecha": "2026-12-12T11:43:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "fecha": "2026-12-12T11:22:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "El País",
+      "titulo": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
+      "link": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
+      "fecha": "2026-12-11T20:22:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "El País",
+      "titulo": "Israel reinstaurará los arrestos administrativos de judíos para combatir la violencia de los colonos en Cisjordania",
+      "link": "https://elpais.com/internacional/2026-12-11/israel-reinstaurara-los-arrestos-administrativos-de-judios-para-combatir-la-violencia-de-los-colonos-en-cisjordania.html",
+      "fecha": "2026-12-11T17:16:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Los hoteles donde se decide el futuro de Venezuela vuelven a colgar el cartel de completo",
+      "link": "https://elpais.com/america/2026-12-12/los-hoteles-donde-se-decide-el-futuro-de-venezuela.html",
+      "fecha": "2026-12-12T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "Ignorar el cesarismo de Trump",
+      "link": "https://elpais.com/opinion/2026-12-12/ignorar-el-cesarismo-de-trump.html",
+      "fecha": "2026-12-12T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Clashes between ICE agents and the police forces who refuse to be part of Trump’s deportation machine",
+      "link": "https://english.elpais.com/usa/2026-12-12/clashes-between-ice-agents-and-the-police-forces-who-refuse-to-be-part-of-trumps-deportation-machine.html",
+      "fecha": "2026-12-12T04:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Diez pescadores brasileños rescatados y 15 desaparecidos al naufragar un pesquero en el sur de Brasil",
+      "link": "https://elpais.com/america/2026-12-11/diez-pescadores-brasilenos-rescatados-y-15-desaparecidos-al-naufragar-un-pesquero-en-el-sur-de-brasil.html",
+      "fecha": "2026-12-11T22:08:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "La justicia de Venezuela condena a 30 años al último preso político argentino en el país",
+      "link": "https://elpais.com/argentina/2026-12-11/la-justicia-de-venezuela-condena-a-30-anos-al-ultimo-preso-politico-argentino-en-el-pais.html",
+      "fecha": "2026-12-11T20:36:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "España comenzará en Brasil 2027 la defensa de su título mundial ante Australia, Argentina y Malawi",
+      "link": "https://elpais.com/deportes/futbol/2026-12-11/espana-comenzara-en-brasil-2027-la-defensa-de-su-titulo-mundial-ante-australia-argentina-y-malawi.html",
+      "fecha": "2026-12-11T17:37:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "Europa celebra la salida de Netanyahu y aspira a relanzar sus relaciones con Israel",
+      "link": "https://elpais.com/internacional/2026-12-11/europa-celebra-la-salida-de-netanyahu-y-aspira-a-relanzar-sus-relaciones-con-israel.html",
+      "fecha": "2026-12-11T15:48:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "La industria automotriz mexicana espera un salvavidas en Mar-a-Lago",
+      "link": "https://elpais.com/mexico/economia/2026-12-12/la-industria-automotriz-mexicana-espera-un-salvavidas-en-mar-a-lago.html",
+      "fecha": "2026-12-12T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "La industria química reclama al nuevo Gobierno aplazar el fin de las nucleares para abaratar el precio de la energía",
+      "link": "https://cincodias.elpais.com/companias/2026-12-12/la-industria-quimica-reclama-al-nuevo-gobierno-aplazar-el-fin-de-las-nucleares-para-abaratar-el-precio-de-la-energia.html",
+      "fecha": "2026-12-12T04:45:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "Estonia convive con la creciente amenaza rusa en dos frentes: la escalada militar y la estrategia híbrida de sabotajes y espionajes",
+      "link": "https://elpais.com/internacional/2026-12-12/estonia-convive-con-la-creciente-amenaza-rusa-en-dos-frentes-la-escalada-militar-y-la-estrategia-hibrida-de-sabotajes-y-espionajes.html",
+      "fecha": "2026-12-12T04:40:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "La Junta Electoral Central rechaza todos los recursos de Vox por los resultados del voto exterior en 35 provincias",
+      "link": "https://elpais.com/espana/2026-12-12/la-junta-electoral-central-rechaza-todos-los-recursos-de-vox-por-los-resultados-del-voto-exterior-en-35-provincias.html",
+      "fecha": "2026-12-12T13:44:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "Más de 1.600 heridos y varios muertos por varias detonaciones en una fábrica de explosivos en Serbia",
+      "link": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
+      "fecha": "2026-12-12T13:23:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "El expresidente de la Generalitat Pasqual Maragall, en estado grave",
+      "link": "https://elpais.com/espana/catalunya/2026-12-12/el-expresidente-de-la-generalitat-pasqual-maragall-en-estado-grave.html",
+      "fecha": "2026-12-12T13:19:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "El primer ministro de Bélgica anuncia su dimisión tras otro fracaso en la negociación presupuestaria",
+      "link": "https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html",
+      "fecha": "2026-12-12T13:16:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "El País",
+      "titulo": "Gukesh, subcampeón del mundo: “Necesito algo fuera del ajedrez que me haga sentir humano”",
+      "link": "https://elpais.com/ajedrez/actualidad/2026-12-12/gukesh-subcampeon-del-mundo-necesito-algo-fuera-del-ajedrez-que-me-haga-sentir-humano.html",
+      "fecha": "2026-12-12T12:36:12+00:00",
+      "resumen": ""
+    }
+  ]
+}

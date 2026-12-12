@@ -1,0 +1,31 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Lijo resta valor a los audios de Spagnuolo pero mantiene en pie la investigación ANDIS\",\"bajada\":\"El juez rechazó anular la causa y sobreseer a Spagnuolo, aunque admitió que las grabaciones atribuidas al extitular de Discapacidad no tienen relevancia jurídica.\",\"reconstruccion\":\"Según los dos medios, el juez Ariel Lijo rechazó el planteo de Spagnuolo, extitular de Discapacidad, para anular la causa ANDIS. La defensa se apoyaba en supuestas adulteraciones de unos audios que aludían a coimas y señalaban a Karina Milei. Lijo sostuvo que las grabaciones carecen de relevancia jurídica y que nunca se usaron como prueba de cargo. Clarín agrega que un peritaje de Gendarmería detectó indicios de edición y que el juez rechazó el sobreseimiento.\",\"medios\":[{\"id\":\"F10\",\"encuadre\":\"El titular pone primero la falta de valor jurídico de los audios y después el rechazo a anular. El extracto suma el peritaje de Gendarmería con indicios de edición y menciona sospechas sobre Karina Milei y Lule Menem.\"},{\"id\":\"F26\",\"encuadre\":\"El titular es escueto y centra la noticia en el rechazo del pedido de Spagnuolo. El extracto describe los audios como atribuidos, con alusión a coimas, y cita la expresión “relevancia jurídica” del magistrado.\"}],\"lectura_estrategica\":\"Interpretación: la decisión separa el destino de los audios del destino de la causa. Si nunca fueron prueba de cargo, su posible adulteración no contamina el expediente, y la investigación puede seguir apoyada en otros elementos que el material no detalla. Eso le quita a la defensa su principal vía de nulidad. Hipótesis: el episodio puede reducir el costo político de los audios sin cerrar el frente judicial. La incertidumbre central es qué pruebas sostienen hoy la imputación y si la defensa apelará.\",\"variables\":[\"Apelación de Spagnuolo ante la Cámara contra el rechazo de la nulidad y del sobreseimiento\",\"Pruebas de cargo que la causa incorpore o que Lijo identifique públicamente\",\"Nuevas citaciones o imputaciones en la causa que alcancen a otros funcionarios\"],\"limites\":\"El análisis se apoya solo en dos titulares con sus extractos, sin el texto de la resolución ni detalle de las pruebas de la causa.\"}",
+  "uso": {
+    "entrada": 2369,
+    "salida": 896
+  },
+  "dia": "2026-12-12",
+  "modo": "arg",
+  "etapa": "informe",
+  "costo_usd": 0.013698,
+  "corpus": [
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "ANDIS: el juez Lijo determinó que los audios atribuidos a Spagnuolo carecen de valor jurídico, pero rechazó anular la investigación",
+      "link": "https://www.clarin.com/politica/andis-juez-lijo-determino-audios-atribuidos-spagnuolo-carecen-valor-juridico-rechazo-anular-investigacion_0_FKhzJa0HeE.html",
+      "fecha": "2026-12-11T21:35:39+00:00",
+      "resumen": "El juez sostuvo que nunca fueron utilizadas como prueba de cargo y rechazó el pedido de sobreseimiento del ex funcionario mileísta. Un peritaje de Gendarmería había detectado indicios de edición en la"
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "Lijo rechazó el pedido de Spagnuolo para anular la causa Andis",
+      "link": "https://www.lanacion.com.ar/politica/lijo-rechazo-el-pedido-de-spagnuolo-para-anular-la-causa-andis-nid11122026/",
+      "fecha": "2026-12-12T06:41:34+00:00",
+      "resumen": "El juez desestimó un planteo basado en supuestas adulteraciones en los audios atribuidos al extitular de Discapacidad que aludían a coimas y señalaban a Karina Milei; el magistrado dijo que las grabac"
+    }
+  ]
+}

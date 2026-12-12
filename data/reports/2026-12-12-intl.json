@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-12-intl",
+  "fecha": "2026-12-12",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "Trump y Putin anuncian una tregua temporal por las fiestas navideñas en la guerra de Ucrania.",
+  "generado": "2026-12-12T13:53:34.551490+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Una tregua navideña acotada en Ucrania: alcance limitado y un canje de prisioneros como contrapartida",
+    "bajada": "Trump y Putin anunciaron un alto el fuego por las fiestas, con Kiev y Moscú alineados, mientras los detalles del canje de prisioneros pasan a primer plano.",
+    "reconstruccion": "Según los dos medios, Trump y el Kremlin anunciaron un alto el fuego temporal por las fiestas en la guerra de Ucrania. El New York Times agrega que se informaron detalles de un amplio canje de prisioneros y que Zelensky dijo apoyar la pausa. El País precisa que Moscú y Kiev confirman la tregua, que iría del 31 de diciembre al 2 de enero y del 6 al 8 de enero. El material no informa condiciones de verificación ni el contenido del canje.",
+    "lectura_estrategica": "Interpretación: las ventanas son breves y el anuncio coexiste con un canje, un gesto de bajo costo que permite a cada parte mostrar disposición sin comprometer posiciones de fondo. Que Trump aparezca como anunciante sugiere un interés en capitalizar el rol de mediador. Hipótesis: la pausa funciona como prueba de confianza para negociaciones más amplias, aunque también puede servir para reagrupar fuerzas. La señal decisiva será si se respeta el cese en ambas ventanas y si el canje se ejecuta tal como se describió.",
+    "limites": "Solo se cuenta con un titular y un extracto por medio, sin texto completo, sin condiciones de verificación ni mención de otras fuentes, de modo que las fechas del cese y el alcance del canje no pueden contrastarse.",
+    "medios": [
+      {
+        "id": "F1",
+        "encuadre": "El titular pone a Trump y Putin como anunciantes conjuntos. El extracto suma un canje de prisioneros calificado como grande y el apoyo de Zelensky, con lenguaje de acuerdo y pausa, sin mención de fechas."
+      },
+      {
+        "id": "F30",
+        "encuadre": "El titular atribuye el anuncio a Trump y habla de tregua por Navidad. El extracto destaca la confirmación de Moscú y Kiev y fija dos ventanas de fechas, con verbo en condicional (\"se extendería\")."
+      }
+    ],
+    "variables": [
+      "Ejecución del canje de prisioneros: cantidades, fechas y verificación por ambas partes",
+      "Anuncio de negociaciones formales o prórroga después del 8 de enero"
+    ],
+    "palabras": 339
+  },
+  "fuentes": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "fecha": "2026-12-11T21:05:26+00:00"
+    },
+    {
+      "id": "F30",
+      "portal": "El País",
+      "titulo": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
+      "link": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
+      "fecha": "2026-12-11T20:22:33+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [
+    "variable: oración eliminada por cifra sin respaldo en el material"
+  ],
+  "uso": {
+    "usd": 0.014514,
+    "tokens": {
+      "entrada": 8039,
+      "salida": 1436
+    }
+  }
+}

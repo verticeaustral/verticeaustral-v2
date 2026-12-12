@@ -1,0 +1,343 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"El juez Ariel Lijo rechazó el pedido de Spagnuolo para anular la causa ANDIS, aunque sostuvo que los audios atribuidos al extitular de Discapacidad carecen de valor jurídico.\",\"ids\":[\"F10\",\"F26\"]}",
+  "uso": {
+    "entrada": 5805,
+    "salida": 671
+  },
+  "dia": "2026-12-12",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.000916,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "La llamativa explicación de Karina sobre por qué Milei no pone candidato a gobernador en Neuquén",
+      "link": "https://www.clarin.com/politica/llamativa-explicacion-karina-milei-pone-candidato-gobernador-neuquen_0_kXGlNy8lSZ.html",
+      "fecha": "2026-12-11T21:55:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Javier Milei, EN VIVO: Karina Milei desembarca en Córdoba para respaldar a Bornoroni, que busca la gobernación en 2027",
+      "link": "https://www.clarin.com/politica/javier-milei-vivo-karina-milei-desembarca-cordoba-respaldar-bornoroni-busca-gobernacion-2027_0_xJtrmvUPyP.html",
+      "fecha": "2026-12-12T11:49:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Envuelto en la polémica y tras el freno del Gobierno, se realizó el homenaje a Santucho",
+      "link": "https://www.clarin.com/politica/envuelto-polemica-freno-gobierno-realizo-homenaje-santucho_0_qJbKPXpQ8X.html",
+      "fecha": "2026-12-11T23:34:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "La relación con Chile: Kast redobla la apuesta contra Argentina y Milei cambia el embajador",
+      "link": "https://www.clarin.com/politica/relacion-chile-kast-redobla-apuesta-argentina-milei-cambia-embajador_0_XZStmFJiuF.html",
+      "fecha": "2026-12-11T22:23:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Milei y la moneda en el aire",
+      "link": "https://www.clarin.com/politica/milei-moneda-aire_0_6Ps5WuyBp8.html",
+      "fecha": "2026-12-11T22:07:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Emiliano Yacobitti con Clarín: \"Las universidades públicas son los lugares más auditados del Estado nacional, y en el caso de la UBA un poco más\"",
+      "link": "https://www.clarin.com/sociedad/emiliano-yacobitti-clarin-universidades-publicas-lugares-auditados-estado-nacional-caso-uba_0_iQW5e6siYf.html",
+      "fecha": "2026-12-11T19:03:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "Cómo funcionan los grupos de Telegram que intercambian imágenes de mujeres desnudas creadas con IA",
+      "link": "https://www.clarin.com/sociedad/funcionan-grupos-telegram-intercambian-imagenes-mujeres-desnudas-creadas-ia_0_GM6mnY64UB.html",
+      "fecha": "2026-12-12T09:02:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "Emiliano Yacobitti, el socio de Lousteau que copó Franja Morada, disputa la UCR y ahora tiene la UBA",
+      "link": "https://www.clarin.com/sociedad/emiliano-yacobitti-socio-lousteau-copo-franja-morada-disputa-ucr-ahora-uba_0_UK8IEG9OgS.html",
+      "fecha": "2026-12-12T09:02:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Feroz interna libertaria: el diputado Jairo Guzmán apuntó contra Santiago Caputo tras la muerte de un funcionario del PAMI en Santa Cruz",
+      "link": "https://www.clarin.com/politica/feroz-interna-libertaria-diputado-jairo-guzman-apunto-santiago-caputo-muerte-funcionario-pami-santa-cruz_0_INrV0Lxnww.html",
+      "fecha": "2026-12-12T02:01:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "ANDIS: el juez Lijo determinó que los audios atribuidos a Spagnuolo carecen de valor jurídico, pero rechazó anular la investigación",
+      "link": "https://www.clarin.com/politica/andis-juez-lijo-determino-audios-atribuidos-spagnuolo-carecen-valor-juridico-rechazo-anular-investigacion_0_FKhzJa0HeE.html",
+      "fecha": "2026-12-11T21:35:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "Seguro Social en 2026: los ocho estados que cobran impuestos sobre las jubilaciones y cuánto deben pagar los beneficiarios",
+      "link": "https://www.clarin.com/estados-unidos/seguro-social-2026-estados-cobran-impuestos-jubilaciones-deben-pagar-beneficiarios_0_LISXVhf1KK.html",
+      "fecha": "2026-12-12T12:36:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Yellowstone estudia reducir su población de bisontes: qué plantea el manejo de la especie en el parque nacional estaodunidense",
+      "link": "https://www.clarin.com/estados-unidos/yellowstone-estudia-reducir-poblacion-bisontes-plantea-manejo-especie-parque-nacional-estaodunidense_0_D3abLF6uoy.html",
+      "fecha": "2026-12-12T12:12:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Diego Simeone descartó a Julián Alvarez para enfrentar a Valencia: \"No va a poder acompañarnos\"",
+      "link": "https://www.clarin.com/deportes/diego-simeone-descarto-julian-alvarez-enfrentar-valencia-va-poder-acompanarnos_0_i7gsdIGND5.html",
+      "fecha": "2026-12-12T12:06:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "Quiniela de Córdoba: resultado del sorteo de la Primera de hoy, sábado 12 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-primera-hoy-sabado-12-diciembre_0_c4eEY6VWad.html",
+      "fecha": "2026-12-12T12:01:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "Tokáyev manifiesta su apoyo a esfuerzos de Trump para poner fin al conflicto en Ucrania",
+      "link": "https://www.clarin.com/estados-unidos/tokayev-manifiesta-su-apoyo-a-esfuerzos-de-trump-para-poner-fin-al-conflicto-en-ucrania_0_f5pIF2XkZW.html",
+      "fecha": "2026-12-12T12:00:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "La Nación",
+      "titulo": "Noticias del DHS: si la Corte Suprema frena el fallo del TPS venezolano, no habrá protección contra la deportación ni permisos de trabajo EAD",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/noticias-del-dhs-si-la-corte-suprema-frena-el-fallo-del-tps-venezolano-no-habra-proteccion-contra-la-nid10122026/",
+      "fecha": "2026-12-12T04:21:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "El procurador le recomendó a la Corte Suprema fallar en contra de los jubilados en reclamos sobre reajustes de haberes",
+      "link": "https://www.lanacion.com.ar/economia/el-procurador-le-recomendo-a-la-corte-suprema-fallar-en-contra-de-los-jubilados-en-reclamos-sobre-nid12122026/",
+      "fecha": "2026-12-12T13:47:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "El Banco Central no compró reservas en siete de las últimas trece ruedas",
+      "link": "https://www.lanacion.com.ar/economia/el-banco-central-no-compro-reservas-en-7-de-las-ultimas-13-ruedas-nid11122026/",
+      "fecha": "2026-12-12T13:31:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 12 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-sabado-12-de-diciembre-nid12122026/",
+      "fecha": "2026-12-12T10:46:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "La agroindustria argentina, en la encrucijada del Mercosur",
+      "link": "https://www.lanacion.com.ar/economia/campo/la-agroindustria-argentina-en-la-encrucijada-del-mercosur-nid12122026/",
+      "fecha": "2026-12-12T08:59:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "La Cámara de Casación rechazó el pedido de los damnificados por $LIBRA para ser querellantes contra Milei",
+      "link": "https://www.lanacion.com.ar/politica/la-camara-de-casacion-rechazo-el-pedido-de-los-damnificados-por-libra-para-ser-querellantes-contra-nid11122026/",
+      "fecha": "2026-12-12T06:43:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "El oficialismo convocó a una megasesión el miércoles para tratar la suspensión de la PASO e incluyó la ley Malvinas",
+      "link": "https://www.lanacion.com.ar/politica/el-oficialismo-convoco-a-una-megasesion-el-miercoles-para-tratar-la-suspension-de-la-paso-e-incluyo-nid11122026/",
+      "fecha": "2026-12-12T07:06:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "Nuevo mensaje del diputado español Enrique Santiago tras haber sido deportado de la Argentina",
+      "link": "https://www.lanacion.com.ar/el-mundo/nuevo-mensaje-del-diputado-espanol-enrique-santiago-tras-haber-sido-deportado-de-la-argentina-nid12122026/",
+      "fecha": "2026-12-12T12:57:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Comparativo de precios entre Punta del Este, Pinamar, Mar del Plata, Brasil y Chile para estas vacaciones",
+      "link": "https://www.lanacion.com.ar/sociedad/comparativo-de-precios-entre-punta-del-este-pinamar-mar-del-plata-brasil-y-chile-para-estas-nid04122026/",
+      "fecha": "2026-12-12T10:32:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Opinión. Retenciones: un candado legal en la Organización Mundial del Comercio",
+      "link": "https://www.lanacion.com.ar/economia/campo/opinion-retenciones-un-candado-legal-en-la-organizacion-mundial-del-comercio-nid12122026/",
+      "fecha": "2026-12-12T08:15:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "Lijo rechazó el pedido de Spagnuolo para anular la causa Andis",
+      "link": "https://www.lanacion.com.ar/politica/lijo-rechazo-el-pedido-de-spagnuolo-para-anular-la-causa-andis-nid11122026/",
+      "fecha": "2026-12-12T06:41:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Alan Faena: los secretos del “antilocation” que se convirtió en una marca global",
+      "link": "https://www.lanacion.com.ar/economia/negocios/alan-faena-los-secretos-del-antilocation-que-se-convirtio-en-una-marca-global-nid12122026/",
+      "fecha": "2026-12-12T13:46:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "El secreto mejor guardado de Ethel Caterham, la mujer que murió a los 117 años",
+      "link": "https://www.lanacion.com.ar/lifestyle/el-secreto-mejor-guardado-de-ethel-caterham-la-mujer-que-murio-a-los-117-anos-nid12122026/",
+      "fecha": "2026-12-12T13:43:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "Preocupación por la salud de Coca Calabró: “Se cayó y está internada”",
+      "link": "https://www.lanacion.com.ar/espectaculos/preocupacion-por-la-salud-de-coca-calabro-se-cayo-y-esta-internada-nid12122026/",
+      "fecha": "2026-12-12T13:35:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "Infobae",
+      "titulo": "Por informe de Fitch Ratings, Gobierno De la Espriella pidió al Congreso aprobar la ley de rescate fiscal: “Para dar tranquilidad a los mercados financieros”",
+      "link": "https://www.infobae.com/colombia/2026/12/12/por-informe-de-fitch-ratings-gobierno-de-la-espriella-pidio-al-congreso-aprobar-la-ley-de-rescate-fiscal-para-dar-tranquilidad-a-los-mercados-financieros/",
+      "fecha": "2026-12-12T13:32:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "Infobae",
+      "titulo": "El Gobierno de Ayuso culpa a Sánchez de que un \"golpista\" como Puigdemont vuelva a España gracias a una \"ley corrupta\"",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/12/el-gobierno-de-ayuso-culpa-a-sanchez-de-que-un-golpista-como-puigdemont-vuelva-a-espana-gracias-a-una-ley-corrupta/",
+      "fecha": "2026-12-12T13:46:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "Bendodo (PP) dice que el Gobierno de Sánchez está siendo desleal \"hasta el último minuto\"",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/12/bendodo-pp-dice-que-el-gobierno-de-sanchez-esta-siendo-desleal-hasta-el-ultimo-minuto/",
+      "fecha": "2026-12-12T13:18:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "El PP ve el regreso de Puigdemont como \"el último ejemplo de degradación\" del Gobierno de Sánchez",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/12/el-pp-ve-el-regreso-de-puigdemont-como-el-ultimo-ejemplo-de-degradacion-del-gobierno-de-sanchez/",
+      "fecha": "2026-12-12T13:01:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "¿Por qué las billeteras digitales pueden fallar durante una emergencia por el Fenómeno El Niño?",
+      "link": "https://www.infobae.com/peru/2026/12/12/por-que-las-billeteras-digitales-pueden-fallar-durante-una-emergencia-por-el-fenomeno-el-nino/",
+      "fecha": "2026-12-12T13:43:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Explosión en un complejo industrial en Serbia EN VIVO | Al menos 11 personas murieron y 1.642 resultaron heridas",
+      "link": "https://www.infobae.com/america/mundo/2026/12/12/en-vivo-explosiones-en-serbia/",
+      "fecha": "2026-12-12T13:20:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "La Junta Electoral Central rechaza una treintena de recursos de Vox sobre el voto exterior",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/12/la-junta-electoral-central-rechaza-una-treintena-de-recursos-de-vox-sobre-el-voto-exterior/",
+      "fecha": "2026-12-12T13:48:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "Miguel Garcés, premiado en Aguilar Film Festival: En el corto se descubren nuevas miradas",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/12/miguel-garces-premiado-en-aguilar-film-festival-en-el-corto-se-descubren-nuevas-miradas/",
+      "fecha": "2026-12-12T13:47:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "La bienvenida a Puigdemont reúne a Pujol, Mas, Junqueras y otros protagonistas del procés",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/12/la-bienvenida-a-puigdemont-reune-a-pujol-mas-junqueras-y-otros-protagonistas-del-proces/",
+      "fecha": "2026-12-12T13:47:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "\"Escalofriante: Jorge Fernández Díaz dio detalles de la intrusión en su departamento y denunció el hackeo de su celular",
+      "link": "https://www.infobae.com/sociedad/policiales/2026/12/12/escalofriante-jorge-fernandez-diaz-dio-detalles-de-la-intrusion-en-su-departamento-y-denuncio-el-hackeo-de-su-celular/",
+      "fecha": "2026-12-12T13:47:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "Puigdemont llama al independentismo a dejar atrás \"la queja\" y a \"rehacer mayorías\"",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/12/puigdemont-llama-al-independentismo-a-dejar-atras-la-queja-y-a-rehacer-mayorias/",
+      "fecha": "2026-12-12T13:47:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "Atleta, tímido y neonazi: quién era Kaiden Fitterer, el tirador de 19 años que abrió fuego en la mezquita de Milwaukee",
+      "link": "https://www.infobae.com/estados-unidos/2026/12/12/atleta-timido-y-neonazi-quien-era-kaiden-fitterer-el-tirador-de-19-anos-de-la-mezquita-de-milwaukee/",
+      "fecha": "2026-12-12T13:47:16+00:00",
+      "resumen": ""
+    }
+  ]
+}
