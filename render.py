@@ -21,15 +21,23 @@ def date_display(s): return datetime.strptime(s, '%Y-%m-%d').strftime('%d/%m/%Y'
 def is_event(r): return not r.get('legacy')
 
 
+def page_url(path):
+    route = '' if path == 'index.html' else path.removesuffix('.html')
+    return f'{config.SITE_URL}/{route}'
+
+
 def layout(title, content, prefix='', description='Observatorio independiente de inteligencia mediática y agenda pública.',
            path='index.html', kind='website', jsonld=None):
-    url = f'{config.SITE_URL}/{path}' if path != 'index.html' else config.SITE_URL + '/'
+    url = page_url(path)
+    verification = ''
+    if path == 'index.html':
+        verification = '<meta name="google-site-verification" content="VnD5B7ooQACDedr4dNR4iAdRyaJcFRAEhxHCvAS8blU">'
     ld = ''
     if jsonld:
         safe = json.dumps(jsonld, ensure_ascii=False).replace('<', '\\u003c')
         ld = f'<script type="application/ld+json">{safe}</script>'
     return f'''<!doctype html>
-<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(title)}</title><meta name="description" content="{e(description[:160])}"><link rel="canonical" href="{e(url)}"><meta property="og:type" content="{kind}"><meta property="og:site_name" content="Vértice Austral"><meta property="og:locale" content="es_AR"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description[:160])}"><meta property="og:url" content="{e(url)}"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#20201e"><link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{prefix}assets/style.css"><link rel="stylesheet" href="{prefix}assets/editorial-21.css"><script defer src="{prefix}assets/site.js"></script>{ld}</head>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(title)}</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{e(url)}"><meta property="og:type" content="{kind}"><meta property="og:site_name" content="Vértice Austral"><meta property="og:locale" content="es_AR"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description)}"><meta property="og:url" content="{e(url)}"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#20201e"><link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{prefix}assets/style.css"><link rel="stylesheet" href="{prefix}assets/editorial-21.css"><script defer src="{prefix}assets/site.js"></script>{verification}{ld}</head>
 <body><a class="skip" href="#contenido">Ir al contenido</a><header class="wrap"><div class="topline"><span>OBSERVATORIO INDEPENDIENTE</span><span>BUENOS AIRES · ARGENTINA</span></div><a class="masthead" href="{prefix}index.html"><span class="brand"><span class="diamond">◈</span> Vértice Austral</span><span class="tagline">Comparación de coberturas periodísticas</span></a><nav aria-label="Navegación"><a href="{prefix}index.html">Portada</a><a href="{prefix}index.html#arg">Argentina</a><a href="{prefix}index.html#intl">Internacional</a><a href="{prefix}archivo.html">Archivo</a><a href="{prefix}metodologia.html">Metodología</a><a href="{prefix}servicios.html">Servicios</a><a class="nav-contact" href="{mail('Consulta — Vértice Austral')}">Contacto ↗</a></nav></header><main id="contenido" class="wrap">{content}</main><footer class="wrap"><div><strong>◈ Vértice Austral</strong><p>Proyecto independiente dirigido por Joaquín Destéfano.</p></div><div><a href="{prefix}metodologia.html">Metodología y correcciones</a><br><a href="mailto:{EMAIL}">{EMAIL}</a></div></footer></body></html>'''
 
 
@@ -113,10 +121,12 @@ def report_page(r):
             f'{body}<h2 class="section-title">Fuentes originales</h2><ol class="sources">{sources_list(r)}</ol>'
             f'<p class="muted">Titulares, medios, fechas y enlaces provienen de los feeds originales. Análisis generado con ayuda de un modelo de lenguaje y publicado tras controles automáticos. '
             f'Generado: {e(r.get("generado", r["fecha"])[:16].replace("T", " "))} UTC.</p></article>{cta("../")}')
-    ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': headline(r), 'description': lede(r)[:300],
+    path = f'informes/{r["id"]}.html'
+    ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': headline(r), 'description': lede(r),
           'datePublished': r['fecha'], 'inLanguage': 'es-AR', 'author': {'@type': 'Person', 'name': 'Joaquín Destéfano'},
-          'publisher': {'@type': 'Organization', 'name': 'Vértice Austral'}, 'mainEntityOfPage': f'{config.SITE_URL}/informes/{r["id"]}.html'}
-    write(f'informes/{r["id"]}.html', layout(headline(r) + ' | Vértice Austral', html, '../', lede(r), f'informes/{r["id"]}.html', 'article', ld))
+          'publisher': {'@type': 'Organization', 'name': 'Vértice Austral', '@id': page_url('index.html') + '#organizacion'},
+          'mainEntityOfPage': page_url(path)}
+    write(path, layout(headline(r) + ' | Vértice Austral', html, '../', lede(r), path, 'article', ld))
 
 
 def edition(r, mode, today):
@@ -147,7 +157,16 @@ def build(today=None):
             f'<section id="radar" aria-label="Comparaciones de cobertura"><div class="radar-top"><p class="status">{e(note)}</p><a href="archivo.html">Ver archivo →</a></div>'
             f'{"".join(edition(r, m, today) for r, m in zip(latest, NAMES))}</section>{cta()}'
             f'<section class="about"><div><div class="meta">TRANSPARENCIA EDITORIAL</div><h2>Un observatorio independiente.</h2></div><p>Vértice Austral es un observatorio independiente bajo la dirección editorial de Joaquín Destéfano. Utilizamos herramientas de análisis para comparar titulares y extractos de noticias. <a href="metodologia.html">Conocé nuestra metodología.</a></p></section>')
-    write('index.html', layout('Vértice Austral | Comparación de coberturas periodísticas', home, '', 'Una misma noticia, distintas formas de contarla: comparación diaria de cómo los medios argentinos e internacionales cubren un mismo hecho.'))
+    root = page_url('index.html')
+    organization = {'@type': 'Organization', '@id': root + '#organizacion', 'name': 'Vértice Austral', 'url': root}
+    home_schema = {'@context': 'https://schema.org', '@graph': [
+        organization,
+        {'@type': 'WebSite', '@id': root + '#sitio', 'name': 'Vértice Austral', 'url': root,
+         'inLanguage': 'es-AR', 'publisher': {'@id': organization['@id']}},
+    ]}
+    write('index.html', layout('Vértice Austral | Análisis comparado de medios', home,
+                              description='Observatorio independiente de Buenos Aires. Comparamos a diario cómo los medios argentinos e internacionales cubren una misma noticia.',
+                              jsonld=home_schema))
     archive = (f'<div class="page-intro"><div class="meta">RADAR / HISTÓRICO</div><h1>Archivo de análisis</h1><p class="lede">Consultá los informes publicados por fecha, tema o región.</p></div>'
                f'<div class="filters"><label>Buscar <input id="search" type="search" placeholder="Tema, medio o palabra clave"></label><label>Región <select id="region"><option value="all">Todas</option><option value="arg">Argentina</option><option value="intl">Internacional</option></select></label></div>'
                f'<p id="result-count" class="muted" aria-live="polite">{len(reports)} informes publicados</p><div id="archive" class="columns">{"".join(card(r) for r in reports)}</div><p id="empty" {"hidden" if reports else ""}>Todavía no hay informes publicados.</p>')
@@ -159,9 +178,16 @@ def build(today=None):
            f'<section class="about"><div><div class="meta">CONTACTO</div><h2>Joaquín Destéfano</h2></div><p>Director de Vértice Austral. Proyecto independiente, sin representación de ninguna institución pública o diplomática.<br><a href="mailto:{EMAIL}">{EMAIL}</a><br><a href="https://www.linkedin.com/in/jrdestefano/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a></p></section>')
     write('servicios.html', layout('Servicios | Vértice Austral', svc, '', 'Informes de situación y monitoreo personalizado de agenda mediática.', 'servicios.html'))
     write('404.html', layout('Página no encontrada | Vértice Austral', '<div class="page-intro"><h1>Página no encontrada</h1><p>El recurso no está disponible.</p><a class="button" href="/index.html">Volver al radar</a></div>', '/', path='404.html'))
-    urls = [(f'{config.SITE_URL}/', today)] + [(f'{config.SITE_URL}/{p}', today) for p in ('archivo.html', 'metodologia.html', 'servicios.html')]
-    urls += [(f'{config.SITE_URL}/informes/{r["id"]}.html', r['fecha']) for r in reports]
-    write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{e(u)}</loc><lastmod>{d}</lastmod></url>\n' for u, d in urls) + '</urlset>\n')
+    urls = [(root, today), (page_url('archivo.html'), reports[0]['fecha'] if reports else None),
+            (page_url('metodologia.html'), None), (page_url('servicios.html'), None)]
+    urls += [(page_url(f'informes/{r["id"]}.html'), r['fecha']) for r in reports]
+    entries = []
+    for url, modified in urls:
+        lastmod = f'<lastmod>{modified}</lastmod>' if modified else ''
+        entries.append(f'<url><loc>{e(url)}</loc>{lastmod}</url>\n')
+    write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n'
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+          + ''.join(entries) + '</urlset>\n')
     write('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {config.SITE_URL}/sitemap.xml\n')
 
 
