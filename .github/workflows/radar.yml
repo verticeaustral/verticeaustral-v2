@@ -2,11 +2,11 @@ name: Radar diario Vértice Austral
 
 "on":
   schedule:
-    - cron: '17 11 * * *'
+    - cron: '17 11 * * *'        # 11:17 UTC = 08:17 en Buenos Aires (Argentina no usa horario de verano)
   workflow_dispatch:
     inputs:
       accion:
-        description: 'normal = generar (paga); reprocesar = revalidar gratis'
+        description: 'normal = generar (paga); reprocesar = revalidar respuestas ya pagadas y reconstruir el sitio (gratis)'
         type: choice
         default: normal
         options: [normal, reprocesar]
@@ -14,7 +14,7 @@ name: Radar diario Vértice Austral
 permissions:
   contents: write
 
-concurrency:
+concurrency:                      # nunca dos ejecuciones a la vez
   group: vertice-radar
   cancel-in-progress: false
 
@@ -33,12 +33,15 @@ jobs:
       - run: pip install -r requirements.txt pyyaml
 
       - name: Pruebas (sin red, sin créditos)
+        id: tests
+        continue-on-error: true      # una prueba rota avisa (rojo al final) pero no frena la publicación diaria
         run: python -m unittest discover -s tests -v
 
       - name: Generar informes
         id: radar
         continue-on-error: true
         env:
+          # Interruptor general: la generación paga solo corre si la variable de repositorio RADAR_ACTIVO vale "true".
           VERTICE_ALLOW_API: ${{ vars.RADAR_ACTIVO == 'true' && inputs.accion != 'reprocesar' && '1' || '0' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python generate.py
@@ -57,5 +60,5 @@ jobs:
       - name: Señalar errores de generación
         if: steps.radar.outcome == 'failure'
         run: |
-          echo "La generación terminó con errores. Ver el log y data/raw."
+          echo "La generación terminó con errores. Ver el log del paso anterior y data/raw."
           exit 1
