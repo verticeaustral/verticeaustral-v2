@@ -1,0 +1,39 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Trump y Xi se reúnen en Doral con tres temas abiertos y poca coincidencia\",\"bajada\":\"El encuentro en el G20 de Miami combina armas nucleares, académicos detenidos y el escándalo de Nvidia, con coberturas que lo leen como tensión más que como acuerdo.\",\"reconstruccion\":\"Según los titulares, Donald Trump y Xi Jinping se reúnen el lunes en la cumbre del G20 en Miami, que se celebra en el club de golf del presidente estadounidense en Doral. La agenda incluye el control de armas nucleares, con nueva evidencia de que China acelera su acumulación atómica; la situación de académicos detenidos, con arrestos en ambos países; y el futuro de la relación bilateral, en medio de un escándalo vinculado a Nvidia.\",\"medios\":[{\"id\":\"F1\",\"encuadre\":\"Subraya el desacuerdo (\\\"at odds\\\") sobre control nuclear y cita nueva evidencia de que China acelera su arsenal. El lenguaje es de amenaza creciente; el objetivo atribuido a Trump es frenar ese crecimiento.\"},{\"id\":\"F10\",\"encuadre\":\"Pone el foco en los académicos detenidos y señala arrestos recíprocos, algunos con cargos \\\"aparentemente fabricados\\\". Presenta el problema como práctica compartida, aunque ambos países buscan atraer a los científicos del otro.\"},{\"id\":\"F34\",\"encuadre\":\"Encuadra la cita desde la política interna estadounidense: un Trump \\\"debilitado\\\" que busca \\\"sacar músculo\\\", con un escándalo de Nvidia de fondo. El eje es la relación bilateral, no un tema puntual.\"}],\"lectura_estrategica\":\"Interpretación: los tres temas funcionan como palancas cruzadas en una misma negociación. Si Washington quiere limitar el arsenal chino mientras la evidencia muestra aceleración, tiene poco que ofrecer en ese capítulo salvo avances en otros, como los científicos o la tecnología. Hipótesis: la debilidad doméstica que marca El País puede empujar a Trump a buscar un resultado visible, y eso favorecería un acuerdo acotado sobre detenidos antes que uno nuclear. Pekín, con su acumulación en marcha, tendría menos incentivos para ceder en el tema nuclear.\",\"variables\":[\"Comunicados oficiales posteriores sobre si se acordó algún mecanismo de diálogo nuclear\",\"Liberación o nuevas detenciones de académicos estadounidenses o chinos tras la reunión\",\"Medidas o declaraciones sobre Nvidia y el comercio tecnológico entre ambos países\"],\"limites\":\"El análisis se apoya en tres titulares y extractos de dos medios, sin el contenido completo de los artículos ni el resultado de la reunión.\"}",
+  "uso": {
+    "entrada": 2404,
+    "salida": 2426
+  },
+  "dia": "2026-12-13",
+  "modo": "intl",
+  "etapa": "informe",
+  "costo_usd": 0.029068,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20",
+      "link": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+      "fecha": "2026-12-14T00:44:36+00:00",
+      "resumen": "As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup."
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+      "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+      "fecha": "2026-12-13T10:01:00+00:00",
+      "resumen": "The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charg"
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Un Trump debilitado trata de sacar músculo internacional en el G-20 de Florida",
+      "link": "https://elpais.com/internacional/2026-12-13/un-trump-mas-debil-en-ee-uu-trata-de-sacar-musculo-internacional-en-un-g-20-en-casa.html",
+      "fecha": "2026-12-13T19:24:28+00:00",
+      "resumen": "El presidente estadounidense se reunirá en la cumbre en su club de golf en Doral con Xi Jinping para abordar el futuro de la relación bilateral, en pleno escándalo de Nvidia"
+    }
+  ]
+}

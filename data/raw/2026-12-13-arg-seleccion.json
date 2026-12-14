@@ -1,0 +1,351 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Javier Milei llegó a Miami para participar de la cumbre del G20 y se aloja en el club de golf de Trump en Doral, en medio de un amplio operativo de seguridad.\",\"ids\":[\"F5\",\"F17\"]}",
+  "uso": {
+    "entrada": 6302,
+    "salida": 569
+  },
+  "dia": "2026-12-13",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.000915,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "Tras el acuerdo con las universidades, el Senado va por el Presupuesto 2027 y dos proyectos clave para el Gobierno",
+      "link": "https://www.clarin.com/politica/acuerdo-universidades-senado-va-presupuesto-2027-proyectos-clave-gobierno_0_3Z0aj2wZ67.html",
+      "fecha": "2026-12-13T19:13:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Promesa de Milei con el amigo americano, vuelve el dedazo al PJ y Alberto otra vez de anfitrión",
+      "link": "https://www.clarin.com/politica/promesa-milei-amigo-americano-vuelve-dedazo-pj-alberto-vez-anfitrion_0_c9gnNn9W0X.html",
+      "fecha": "2026-12-13T21:58:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Cómo es el exclusivo resort de Trump en Miami el que se alojará Milei y será sede del G20",
+      "link": "https://www.clarin.com/politica/exclusivo-resort-trump-miami-alojara-milei-sede-g20_0_S73q3shuGt.html",
+      "fecha": "2026-12-13T22:31:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Mauricio Macri mantiene abierta la negociación con Milei, pero deja jugar a Lacunza y dilata un acuerdo para marzo",
+      "link": "https://www.clarin.com/politica/mauricio-macri-mantiene-abierta-negociacion-milei-deja-jugar-lacunza-dilata-acuerdo-marzo_0_S0sEu8uouy.html",
+      "fecha": "2026-12-13T19:49:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Con uno de los mayores operativos de seguridad de la historia, Miami espera la llegada de Milei y todos los líderes del G20",
+      "link": "https://www.clarin.com/politica/mayores-operativos-seguridad-historia-miami-espera-llegada-milei-lideres-g20_0_LnTChcJDGo.html",
+      "fecha": "2026-12-13T16:52:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Javier Milei volvió a la carga contra la UCA, tras el respaldo a Salvia: “No mide la pobreza, analiza la situación de los pobres”",
+      "link": "https://www.clarin.com/politica/javier-milei-volvio-carga-uca-respaldo-salvia-mide-pobreza-analiza-situacion-pobres_0_ECIkXz1Hwo.html",
+      "fecha": "2026-12-13T13:33:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "Caputo viajó al G20 y hay expectativas de un encuentro con Bessent",
+      "link": "https://www.clarin.com/economia/caputo-viajo-g20-expectativas-encuentro-bessent_0_4vEu5ZhNPI.html",
+      "fecha": "2026-12-13T22:08:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "El gobernador de Chubut llamó por altavoz a Diego Santilli en medio de un evento para pedirle \"acelerar el RIGI\"",
+      "link": "https://www.clarin.com/politica/gobernador-chubut-llamo-altavoz-diego-santilli-medio-evento-pedirle-acelerar-rigi_0_wlkuQVj1uF.html",
+      "fecha": "2026-12-13T21:03:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Tolosa Paz pidió una primaria para \"dirimir las diferencias\" del peronismo y aseguró que \"no hay riesgo de ruptura\"",
+      "link": "https://www.clarin.com/politica/tolosa-paz-pidio-primaria-dirimir-diferencias-peronismo-aseguro-riesgo-ruptura_0_IEJ3TqwFCj.html",
+      "fecha": "2026-12-13T16:57:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Galperin y los bancos: una pelea de reglas, de plata y de poder",
+      "link": "https://www.clarin.com/economia/galperin-bancos-pelea-reglas-plata-poder_0_9LCo5541hy.html",
+      "fecha": "2026-12-13T12:43:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "La trama detrás del descontrol policial y el papelón en el ingreso al estadio de La Plata: ¿de quién fue la culpa?",
+      "link": "https://www.clarin.com/deportes/trama-detras-descontrol-policial-papelon-ingreso-estadio-plata-culpa_0_4vnFqetN0q.html",
+      "fecha": "2026-12-14T01:35:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Zubac anota 28 y los Pacers vencen 122-108 a los Pistons",
+      "link": "https://www.clarin.com/estados-unidos/zubac-anota-28-y-los-pacers-vencen-122-108-a-los-pistons_0_I8hMqPWfVc.html",
+      "fecha": "2026-12-14T01:20:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Horóscopo de hoy, lunes 14 de diciembre: las predicciones para la salud, el amor y el dinero",
+      "link": "https://www.clarin.com/astrologia/horoscopo-hoy-lunes-14-diciembre-predicciones-salud-amor-dinero_0_HL7eGhkq5r.html",
+      "fecha": "2026-12-14T01:05:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "Las Vegas: cómo funciona el programa Welcome Home de terreno comunitario para acceder a una vivienda",
+      "link": "https://www.clarin.com/estados-unidos/vegas-funciona-programa-welcome-home-terreno-comunitario-acceder-vivienda_0_Nf7GOVmJjW.html",
+      "fecha": "2026-12-14T01:04:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "Júpiter comienza a retrogradar en Leo: qué cambios propone para cada signo del zodiaco",
+      "link": "https://www.clarin.com/astrologia/jupiter-comienza-retrogradar-leo-cambios-propone-signo-zodiaco_0_6OOLA6DoXj.html",
+      "fecha": "2026-12-14T01:00:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "La Nación",
+      "titulo": "La foto con Donald Trump, prioridad para el presidente Javier Milei en su paso por el G20",
+      "link": "https://www.lanacion.com.ar/politica/la-foto-con-donald-trump-prioridad-para-el-presidente-javier-milei-en-su-paso-por-el-g20-nid13122026/",
+      "fecha": "2026-12-13T16:46:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "Milei llegó a Miami para participar del G20 y reforzar su alineamiento con Trump",
+      "link": "https://www.lanacion.com.ar/politica/milei-llego-a-miami-para-participar-del-g20-y-reforzar-su-alineamiento-con-trump-nid13122026/",
+      "fecha": "2026-12-14T00:08:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "El desafío oculto en Vaca Muerta que puede afectar el boom del sector",
+      "link": "https://www.lanacion.com.ar/economia/el-desafio-oculto-en-vaca-muerta-que-puede-afectar-el-boom-del-sector-nid13122026/",
+      "fecha": "2026-12-13T21:51:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "La sede del G20: cómo es el exclusivo club de golf de Trump en Miami en el que se alojará Milei",
+      "link": "https://www.lanacion.com.ar/politica/la-sede-del-g20-como-es-el-exclusivo-club-de-golf-de-trump-en-miami-en-el-que-se-alojara-milei-nid13122026/",
+      "fecha": "2026-12-13T18:45:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "Patricia Bullrich advirtió: “Hay que atender mucho el metro cuadrado”",
+      "link": "https://www.lanacion.com.ar/politica/patricia-bullrich-advirtio-hay-que-atender-mucho-el-metro-cuadrado-nid13122026/",
+      "fecha": "2026-12-14T02:24:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Filtran un informe que revela lo que la CIA ocultó del asesinato de John F. Kennedy: “Lo tenían bajo vigilancia”",
+      "link": "https://www.lanacion.com.ar/estados-unidos/washington/filtran-un-informe-que-revela-lo-que-la-cia-oculto-del-asesinato-de-john-f-kennedy-lo-tenian-bajo-nid13122026/",
+      "fecha": "2026-12-14T02:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Días de frenesí oficialista para cerrar mejor el año",
+      "link": "https://www.lanacion.com.ar/politica/dias-de-frenesi-oficialista-para-cerrar-mejor-el-ano-nid13122026/",
+      "fecha": "2026-12-14T00:21:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "Netanyahu alienta nuevas protestas contra Eisenkot y advierte que “esto es solo el comienzo”",
+      "link": "https://www.lanacion.com.ar/el-mundo/netanyahu-alienta-nuevas-protestas-contra-eisenkot-y-advierte-que-esto-es-solo-el-comienzo-nid13122026/",
+      "fecha": "2026-12-13T23:23:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "La puja con Petri: Cornejo busca dar marcha atrás con las PASO en Mendoza y avanzar con un “candidato único”",
+      "link": "https://www.lanacion.com.ar/politica/la-puja-con-petri-cornejo-busca-dar-marcha-atras-con-las-paso-en-mendoza-y-avanzar-con-un-candidato-nid13122026/",
+      "fecha": "2026-12-13T20:56:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Se frenó una fuente clave de dólares y el BCRA apuesta a la cosecha fina",
+      "link": "https://www.lanacion.com.ar/economia/se-freno-una-fuente-clave-de-dolares-y-el-bcra-apuesta-a-la-cosecha-fina-nid13122026/",
+      "fecha": "2026-12-13T20:51:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "Kicillof y el kirchnerismo cuentan con pocos aliados opositores dispuestos a darles los votos para las reelecciones indefinidas",
+      "link": "https://www.lanacion.com.ar/politica/kicillof-y-el-kirchnerismo-cuentan-con-pocos-aliados-opositores-dispuestos-a-darles-los-votos-para-nid13122026/",
+      "fecha": "2026-12-13T20:15:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "“No era ni un mono ni un maniquí”: nuevos documentos desclasificados del Pentágono revelan un supuesto encuentro con extraterrestres",
+      "link": "https://www.lanacion.com.ar/el-mundo/no-era-ni-un-mono-ni-un-maniqui-nuevos-documentos-desclasificados-del-pentagono-revelan-un-supuesto-nid13122026/",
+      "fecha": "2026-12-13T19:43:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "Las Leonas vencieron a Gran Bretaña y ganaron los cuatro partidos de la primera ventana de la Pro League",
+      "link": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-vencieron-a-gran-bretana-y-ganaron-los-cuatro-partidos-de-la-primera-ventana-de-la-pro-nid13122026/",
+      "fecha": "2026-12-14T02:25:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "Claudio Tapia felicitó a Luciano Nakis por su triunfo en las elecciones de Independiente: “Tienen una gran responsabilidad”",
+      "link": "https://www.lanacion.com.ar/deportes/claudio-tapia-felicito-a-luciano-nakis-por-su-triunfo-en-las-elecciones-de-independiente-tienen-una-nid13122026/",
+      "fecha": "2026-12-14T02:12:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "La Nación",
+      "titulo": "Luciano Nakis, el nuevo presidente de Independiente por encima de los dólares de Qatar y el amor por Bochini",
+      "link": "https://www.lanacion.com.ar/deportes/futbol/luciano-nakis-el-nuevo-presidente-de-independiente-por-encima-de-los-dolares-de-qatar-y-el-amor-por-nid13122026/",
+      "fecha": "2026-12-14T02:08:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "Infobae",
+      "titulo": "Gobierno alertó que los grupos armados duplicaron sus integrantes durante la administración de Gustavo Petro: “Un crecimiento de más del 90%”",
+      "link": "https://www.infobae.com/colombia/2026/12/14/gobierno-alerto-que-los-grupos-armados-duplicaron-sus-integrantes-durante-la-administracion-de-gustavo-petro-un-crecimiento-de-mas-del-90/",
+      "fecha": "2026-12-14T01:21:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "Árbol monumental de Navidad en Toluca: dónde visitarlo gratis, horarios y hasta cuándo estará",
+      "link": "https://www.infobae.com/mexico/2026/12/14/arbol-monumental-de-navidad-en-toluca-donde-visitarlo-gratis-horarios-y-hasta-cuando-estara/",
+      "fecha": "2026-12-14T02:26:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "Empresa de Yrma Guerrero, de Corazón Serrano, accedió a obras en Piura por casi S/94 millones sin concurso y pese a sanciones",
+      "link": "https://www.infobae.com/peru/2026/12/14/empresa-de-yrma-guerrero-de-corazon-serrano-accedio-a-obras-en-piura-por-casi-s94-millones-sin-concurso-y-pese-a-sanciones/",
+      "fecha": "2026-12-14T02:18:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "Minería ilegal avanza en el río Pachitea: dragas artesanales invaden Huánuco y la Marina pide declarar en emergencia Puerto Inca",
+      "link": "https://www.infobae.com/peru/2026/12/14/mineria-ilegal-avanza-en-el-rio-pachitea-dragas-artesanales-invaden-huanuco-y-la-marina-pide-declarar-en-emergencia-puerto-inca/",
+      "fecha": "2026-12-14T02:16:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Alertan autoridades sobre fraudes que usan inteligencia artificial para suplantar a funcionarios públicos",
+      "link": "https://www.infobae.com/mexico/2026/12/14/alertan-autoridades-sobre-fraudes-que-usan-inteligencia-artificial-para-suplantar-a-funcionarios-publicos/",
+      "fecha": "2026-12-14T01:18:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Luis Donaldo Colosio arremete contra gobiernos de Morena: los acusa de ser cómplices del huachicol",
+      "link": "https://www.infobae.com/mexico/2026/12/14/luis-donaldo-colosio-arremete-contra-gobiernos-de-morena-los-acusa-de-ser-complices-del-huachicol/",
+      "fecha": "2026-12-14T01:11:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy jueves 13 de diciembre: Bloquean Autopista México-Cuernavaca",
+      "link": "https://www.infobae.com/mexico/2026/12/13/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-jueves-13-de-diciembre/",
+      "fecha": "2026-12-14T02:27:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "Costa Rica: Polémica en San José por el anuncio de recursos para la Cruz Roja y una denuncia sobre fondos municipales",
+      "link": "https://www.infobae.com/costa-rica/2026/12/14/costa-rica-polemica-en-san-jose-por-el-anuncio-de-recursos-para-la-cruz-roja-y-una-denuncia-sobre-fondos-municipales/",
+      "fecha": "2026-12-14T02:26:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Cuándo es la final vuelta de la Liga BetPlay 2026-II: el partido que define el campeón entre Atlético Bucaramanga y Santa Fe",
+      "link": "https://www.infobae.com/colombia/deportes/2026/12/14/cuando-es-la-final-vuelta-de-la-liga-betplay-2026-ii-el-partido-que-define-el-campeon-entre-atletico-bucaramanga-y-santa-fe/",
+      "fecha": "2026-12-14T02:25:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "Chivas vs Cruz Azul EN VIVO la final del Apertura 2026 de la Liga MX: empieza el primer tiempo",
+      "link": "https://www.infobae.com/mexico/deportes/2026/12/14/chivas-vs-cruz-azul-en-vivo-sigue-la-final-del-apertura-2026-de-la-liga-mx/",
+      "fecha": "2026-12-14T02:25:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "Jordania manifestó su disposición a impulsar la paz con Israel tras retomar el contacto desde el inicio de la guerra en Gaza",
+      "link": "https://www.infobae.com/america/mundo/2026/12/13/jordania-manifesto-su-disposicion-a-impulsar-la-paz-con-israel-tras-retomar-el-contacto-desde-el-inicio-de-la-guerra-en-gaza/",
+      "fecha": "2026-12-14T02:25:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "Infobae",
+      "titulo": "Los hijos de Rob y Michele Reiner se preparan para enfrentar el primer aniversario de su muerte",
+      "link": "https://www.infobae.com/entretenimiento/2026/12/14/los-hijos-de-rob-y-michele-reiner-se-preparan-para-enfrentar-el-primer-aniversario-de-su-muerte/",
+      "fecha": "2026-12-14T02:24:16+00:00",
+      "resumen": ""
+    }
+  ]
+}

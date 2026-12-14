@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-13-arg",
+  "fecha": "2026-12-13",
+  "modo": "arg",
+  "version_editorial": 3,
+  "acontecimiento": "Javier Milei llegó a Miami para participar de la cumbre del G20 y se aloja en el club de golf de Trump en Doral, en medio de un amplio operativo de seguridad.",
+  "generado": "2026-12-14T02:31:44.590970+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Milei en el G20 de Miami: búsqueda de respaldo de Trump bajo un blindaje de seguridad excepcional",
+    "bajada": "Dos coberturas coinciden en la llegada de Milei a Miami y en su objetivo de acercarse a Trump, pero difieren en qué destacan: el operativo o la agenda política.",
+    "reconstruccion": "Milei viajó a Miami para la cumbre del G20 y, según Clarín, se aloja en el club de golf de Trump en Doral. Lo acompañan el canciller Quirno y el ministro Caputo. El material menciona un operativo de seguridad de gran escala, con cazas, barcos antimisiles y cortes de tránsito. También señala que el Presidente buscará un bilateral con Trump, disertará en distintas sesiones y tendrá reuniones bilaterales y encuentros informales.",
+    "lectura_estrategica": "Interpretación: el viaje combina un incentivo político claro, obtener visibilidad y respaldo de Washington, con un entorno logístico que concentra la atención en la seguridad. Para el Gobierno, la presencia de Caputo junto al canciller sugiere que la agenda podría incluir temas económicos, aunque el material no lo confirma. Hipótesis: el alojamiento en un predio de Trump facilita la cercanía personal, pero no garantiza un bilateral formal. Escenario: si hay reunión o declaración conjunta, se leerá como respaldo; si no, el viaje quedará en simbolismo y la agenda multilateral.",
+    "limites": "El análisis se apoya en dos titulares con sus extractos, sin el texto completo de las notas ni resultados de la cumbre, por lo que no permite evaluar lo que efectivamente se logre en Miami.",
+    "medios": [
+      {
+        "id": "F5",
+        "encuadre": "Usa lenguaje de tensión urbana: \"la ciudad ya vive una pesadilla\"."
+      },
+      {
+        "id": "F17",
+        "encuadre": "Enmarca el viaje como un movimiento político: \"reforzar su alineamiento con Trump\" y buscar \"nuevas señales de respaldo\" de la Casa Blanca. Detalla la comitiva y la agenda de sesiones, bilaterales y encuentros informales."
+      }
+    ],
+    "variables": [
+      "Confirmación y formato de un bilateral Milei-Trump, con o sin comunicado conjunto",
+      "Temas económicos o financieros que surjan en la agenda de Caputo durante la cumbre",
+      "Incidentes o alteraciones del operativo de seguridad que afecten el desarrollo de las sesiones"
+    ],
+    "palabras": 326
+  },
+  "fuentes": [
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Con uno de los mayores operativos de seguridad de la historia, Miami espera la llegada de Milei y todos los líderes del G20",
+      "link": "https://www.clarin.com/politica/mayores-operativos-seguridad-historia-miami-espera-llegada-milei-lideres-g20_0_LnTChcJDGo.html",
+      "fecha": "2026-12-13T16:52:58+00:00"
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "Milei llegó a Miami para participar del G20 y reforzar su alineamiento con Trump",
+      "link": "https://www.lanacion.com.ar/politica/milei-llego-a-miami-para-participar-del-g20-y-reforzar-su-alineamiento-con-trump-nid13122026/",
+      "fecha": "2026-12-14T00:08:04+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [
+    "encuadre F5: oración eliminada por cita sin respaldo en el material"
+  ],
+  "uso": {
+    "usd": 0.015207,
+    "tokens": {
+      "entrada": 8638,
+      "salida": 1531
+    }
+  }
+}
