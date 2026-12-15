@@ -1,0 +1,407 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Vladimir Putin participa por videoconferencia en la cumbre del G20 en Florida, donde los líderes europeos lo confrontan por la guerra en Ucrania.\",\"ids\":[\"F2\",\"F3\",\"F33\",\"F18\"]}",
+  "uso": {
+    "entrada": 6305,
+    "salida": 813
+  },
+  "dia": "2026-12-15",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.001037,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+      "fecha": "2026-12-14T10:24:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit",
+      "link": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html",
+      "fecha": "2026-12-14T16:30:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
+      "link": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
+      "fecha": "2026-12-14T14:04:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Families of Detained Scholars in China Look to Trump",
+      "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+      "fecha": "2026-12-14T15:06:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+      "link": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+      "fecha": "2026-12-14T15:54:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "What to Expect From Trump and Xi’s Next Meeting",
+      "link": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+      "fecha": "2026-12-15T08:13:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+      "fecha": "2026-12-15T00:22:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
+      "link": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+      "fecha": "2026-12-14T23:06:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+      "link": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+      "fecha": "2026-12-14T22:29:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Golden Trump Statue Greets G20 Dignitaries",
+      "link": "https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html",
+      "fecha": "2026-12-14T21:39:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+      "link": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+      "fecha": "2026-12-14T17:38:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+      "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+      "fecha": "2026-12-14T15:25:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "At Least 3 Injured in Plane Collision at J.F.K.",
+      "link": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+      "fecha": "2026-12-15T08:12:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
+      "link": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+      "fecha": "2026-12-15T07:28:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home",
+      "link": "https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html",
+      "fecha": "2026-12-15T07:04:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "2027 Will Be Europe’s Crucible Year",
+      "link": "https://www.nytimes.com/2026/12/15/opinion/europe-putin-serbia-ukraine.html",
+      "fecha": "2026-12-15T06:00:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
+      "link": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
+      "fecha": "2026-12-15T06:00:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "World leaders gather at Trump’s Mar-a-lago resort – as it happened",
+      "link": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "fecha": "2026-12-15T06:07:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Morocco appoints first ambassador to Israel to deepen ties",
+      "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+      "fecha": "2026-12-14T22:54:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+      "link": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+      "fecha": "2026-12-14T20:12:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
+      "link": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
+      "fecha": "2026-12-14T16:13:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+      "fecha": "2026-12-14T15:35:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+      "link": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+      "fecha": "2026-12-14T14:07:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+      "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+      "fecha": "2026-12-14T12:09:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+      "fecha": "2026-12-14T22:54:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "Kristen Welker on prepping for Meet the Press, exhilarating interviews – and grilling Trump",
+      "link": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
+      "fecha": "2026-12-14T11:00:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "Burnham plans to embed AI across UK public services and economy",
+      "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+      "fecha": "2026-12-15T07:33:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – as it happened",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+      "fecha": "2026-12-15T00:35:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+      "link": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
+      "fecha": "2026-12-15T08:24:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "The Guardian",
+      "titulo": "UK wage growth grinds to halt and unemployment rises",
+      "link": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+      "fecha": "2026-12-15T08:24:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "The Guardian",
+      "titulo": "Cyber-attacks affect NSW police website, Tafe and Legal Aid as hacking crisis continues",
+      "link": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+      "fecha": "2026-12-15T08:12:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "The Guardian",
+      "titulo": "Inquiry hears Big Build was like ‘pot of honey to a flock of bees’ to bikies, as Mick Gatto returns",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb",
+      "fecha": "2026-12-15T08:08:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "Putin niega en el G-20 que la guerra en Ucrania sea “una invasión” y los líderes europeos le rebaten",
+      "link": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html",
+      "fecha": "2026-12-14T19:24:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Marruecos desplegará militares en Gaza en respuesta al apoyo de EE UU e Israel",
+      "link": "https://elpais.com/internacional/2026-12-15/marruecos-desplegara-militares-en-gaza-en-respuesta-al-apoyo-de-ee-uu-e-israel.html",
+      "fecha": "2026-12-15T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Trump inaugura la cumbre del G-20 en Doral con guiños a Xi y Putin",
+      "link": "https://elpais.com/internacional/2026-12-14/trump-inaugura-la-cumbre-del-g-20-en-doral-con-guinos-a-xi-y-putin.html",
+      "fecha": "2026-12-14T16:14:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "Rusia promete extender la tregua navideña al 24 y 25 de diciembre",
+      "link": "https://elpais.com/internacional/2026-12-14/rusia-promete-extender-la-tregua-navidena-al-24-y-25-de-diciembre.html",
+      "fecha": "2026-12-14T19:10:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "Autopistas solo para líderes y un cangrejo colosal: así es la cumbre del G-20 organizada por Trump",
+      "link": "https://elpais.com/us/2026-12-15/autopistas-solo-para-lideres-y-un-cangrejo-colosal-asi-es-la-cumbre-del-g-20-organizada-por-trump.html",
+      "fecha": "2026-12-15T04:44:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "Delcy Rodríguez anuncia el indulto de más de 1.000 “personas vinculadas al conflicto político” en Venezuela",
+      "link": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
+      "fecha": "2026-12-15T01:07:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Sheinbaum descarta que México y Estados Unidos lleguen a un acuerdo sobre aranceles en el G-20",
+      "link": "https://elpais.com/mexico/economia/2026-12-14/sheinbaum-descarta-que-mexico-y-estados-unidos-lleguen-a-un-acuerdo-sobre-los-aranceles-en-el-g-20.html",
+      "fecha": "2026-12-14T19:26:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "El difícil equilibrio comercial entre Trump y Xi: acuerdo para refinar petróleo, pero veto a los chips",
+      "link": "https://elpais.com/internacional/2026-12-14/el-dificil-equilibrio-comercial-entre-trump-y-xi-acuerdo-para-refinar-petroleo-pero-veto-a-los-chips.html",
+      "fecha": "2026-12-14T18:40:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
+      "link": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+      "fecha": "2026-12-14T13:11:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "Un terremoto golpea China y deja al menos 62 muertos",
+      "link": "https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-decenas-de-muertos.html",
+      "fecha": "2026-12-14T10:21:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "Andy Burnham acusa a Rusia de haber perpetrado un ciberataque en junio contra el sector energético británico",
+      "link": "https://elpais.com/internacional/2026-12-14/andy-burnham-acusa-a-rusia-de-haber-perpetrado-un-ciberataque-en-junio-contra-el-sector-energetico-britanico.html",
+      "fecha": "2026-12-14T08:54:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "El director de la fábrica que explotó en Serbia denunció la falta de espacio para almacenar explosivos",
+      "link": "https://elpais.com/internacional/2026-12-15/el-director-de-la-fabrica-que-exploto-en-serbia-denuncio-la-falta-de-espacio-para-almacenar-explosivos.html",
+      "fecha": "2026-12-15T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "El testamento de Warren Buffett: millones de dólares a familiares, empleados de Berkshire Hathaway y casi toda la fortuna para causas benéficas",
+      "link": "https://elpais.com/economia/2026-12-15/el-testamento-de-warren-buffett-millones-de-dolares-a-familiares-empleados-de-berkshire-hathaway-y-casi-toda-la-fortuna-para-causas-beneficas.html",
+      "fecha": "2026-12-15T08:21:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "El País",
+      "titulo": "¿Qué regalar a un amante del café esta Navidad? Probamos la Incapto Aura Duo, una cafetera superautomática que permite alternar entre dos variedades",
+      "link": "https://elpais.com/escaparate/estilo-de-vida/probamos-cafetera-incapto-aura-duo.html",
+      "fecha": "2026-12-15T08:17:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F47",
+      "portal": "El País",
+      "titulo": "Corea del Norte anuncia un nuevo refuerzo de su capacidad nuclear ante las “políticas militares hostiles” de Estados Unidos, Seúl y Japón",
+      "link": "https://elpais.com/internacional/2026-12-15/corea-del-norte-anuncia-un-nuevo-refuerzo-de-su-capacidad-nuclear-ante-las-politicas-militares-hostiles-de-estados-unidos-seul-y-japon.html",
+      "fecha": "2026-12-15T08:04:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F48",
+      "portal": "El País",
+      "titulo": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+      "link": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+      "fecha": "2026-12-15T08:00:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F49",
+      "portal": "El País",
+      "titulo": "Telefónica cierra la venta a Ontime del 100% de su filial Zeleris tras obtener luz verde de la CNMC",
+      "link": "https://cincodias.elpais.com/companias/2026-12-15/telefonica-cierra-la-venta-a-ontime-del-100-de-su-filial-zeleris-tras-obtener-luz-verde-de-la-cnmc.html",
+      "fecha": "2026-12-15T07:57:16+00:00",
+      "resumen": ""
+    }
+  ]
+}

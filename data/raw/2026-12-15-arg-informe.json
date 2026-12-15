@@ -1,0 +1,31 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Belgrano Cargas: la privatización avanza con la venta de material rodante en tres redes ferroviarias\",\"bajada\":\"Tres resoluciones del Ministerio de Economía habilitan subastas de material rodante de las líneas Belgrano, San Martín y Urquiza, como parte de la privatización de la empresa estatal.\",\"reconstruccion\":\"Según los dos medios, el Gobierno oficializó la venta de material rodante de Belgrano Cargas mediante tres resoluciones del Ministerio de Economía publicadas en el Boletín Oficial. Los remates corresponden a las líneas Belgrano, San Martín y Urquiza y se inscriben en la privatización de la compañía estatal. Infobae agrega que las convocatorias prevén procedimientos nacionales e internacionales, con cronogramas separados para cada línea. Los extractos no informan fechas concretas, precios base ni condiciones de los lotes.\",\"medios\":[{\"id\":\"F7\",\"encuadre\":\"Presenta la medida como puesta en marcha de una venta y la titula con foco de servicio (\\\"cuándo serán las subastas\\\"). El extracto destaca el instrumento formal: tres resoluciones del Ministerio de Economía en el Boletín Oficial, y las tres líneas.\"},{\"id\":\"F36\",\"encuadre\":\"Usa el verbo \\\"avanza\\\" para la privatización y señala que el Gobierno \\\"habilitó\\\" la venta y \\\"fijó\\\" las subastas. El extracto menciona lotes por red, procedimientos nacionales e internacionales y cronogramas separados por línea.\"}],\"lectura_estrategica\":\"Interpretación: la venta de material rodante es un paso operativo dentro de la privatización, que convierte un proceso anunciado en actos administrativos con calendario. Hipótesis: separar subastas por línea y abrirlas a oferentes internacionales podría buscar ampliar la base de compradores y reducir el riesgo de una licitación única desierta. La incertidumbre central es qué parte del material está en condiciones de operar y quién financiaría su reposición. El resultado dependerá de la demanda real de los oferentes y de la capacidad de las redes para sostener el transporte de cargas, tema sensible para las economías regionales del interior.\",\"variables\":[\"Fechas, precios base y cantidad de lotes en cada subasta por línea\",\"Cantidad y origen de oferentes en los procedimientos nacionales e internacionales\",\"Subastas declaradas desiertas o modificadas respecto del cronograma oficial\"],\"limites\":\"La muestra consta de dos notas con extractos breves, sin texto completo, sin datos de las resoluciones ni voces de oferentes, sindicatos o provincias, por lo que no permite evaluar alcance ni efectos.\"}",
+  "uso": {
+    "entrada": 2344,
+    "salida": 957
+  },
+  "dia": "2026-12-15",
+  "modo": "arg",
+  "etapa": "informe",
+  "costo_usd": 0.014258,
+  "corpus": [
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "El Gobierno puso en marcha la venta de material rodante del Belgrano Cargas: cuándo serán las subastas",
+      "link": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "fecha": "2026-12-15T04:44:30+00:00",
+      "resumen": "La medida fue oficializada mediante tres resoluciones del Ministerio de Economía, publicadas este martes en el Boletín Oficial. Los remates corresponden a las líneas Belgrano, San Martín y Urquiza, y "
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Avanza la privatización de Belgrano Cargas: el Gobierno habilitó la venta de material rodante y fijó las subastas",
+      "link": "https://www.infobae.com/economia/2026/12/15/avanza-la-privatizacion-de-belgrano-cargas-el-gobierno-habilito-la-venta-de-material-rodante-y-fijo-las-subastas/",
+      "fecha": "2026-12-15T08:09:24+00:00",
+      "resumen": "El proceso forma parte de la privatización de la compañía estatal e incluye lotes de las redes General Belgrano, General San Martín y General Urquiza. Las convocatorias prevén procedimientos nacionale"
+    }
+  ]
+}

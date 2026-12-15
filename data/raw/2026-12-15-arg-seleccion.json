@@ -1,0 +1,367 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"El Gobierno oficializó la venta del material rodante de Belgrano Cargas, con subastas para las líneas Belgrano, San Martín y Urquiza, en el marco de la privatización de la compañía.\",\"ids\":[\"F7\",\"F36\"]}",
+  "uso": {
+    "entrada": 6226,
+    "salida": 781
+  },
+  "dia": "2026-12-15",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.001013,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "YPF, Shell y Pluspetrol preparan un RIGI en Vaca Muerta por US$ 23.000 millones",
+      "link": "https://www.clarin.com/energia-y-mineria/shell-prepara-mayor-inversion-pais-rigi-us-23000-millones-vaca-muerta-anunciara-ypf_0_baMpKrFZ9s.html",
+      "fecha": "2026-12-14T14:41:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Mucho más que minería: San Juan atrae inversiones en energía, industria, agro y pymes y ya pasa los US$ 22.400 millones",
+      "link": "https://www.clarin.com/energia-y-mineria/us-22400-millones-san-juan-mineria-mueve-resto-economia_0_Oss68v5Sg8.html",
+      "fecha": "2026-12-14T17:07:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Dólar blue hoy: a cuánto cotiza este martes 15 de diciembre",
+      "link": "https://www.clarin.com/economia/dolar-blue-hoy-cotiza-martes-15-diciembre_0_q7JfpXH6Bs.html",
+      "fecha": "2026-12-15T07:00:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Milei participó de la cena de gala de Trump por el G20: noche de smoking, otra foto cerca del republicano y un tango en Mar-a-Lago",
+      "link": "https://www.clarin.com/politica/milei-participo-cena-gala-trump-g20-noche-smoking-foto-cerca-trump-tango-mar-lago_0_CzTPv8jwf3.html",
+      "fecha": "2026-12-15T04:19:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Con el riesgo país otra vez en alza, el dólar volvió a recalentarse y el blue llegó a $1.700",
+      "link": "https://www.clarin.com/economia/riesgo-pais-vez-alza-dolar-volvio-recalentarse-blue-llego-1700_0_ctAjW4aBw4.html",
+      "fecha": "2026-12-14T20:53:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Wall Street ya mira las elecciones: por qué esperan para comprar bonos y qué chances ven de que gane Milei",
+      "link": "https://www.clarin.com/economia/wall-street-mira-elecciones-esperan-comprar-bonos-chances-ven-gane-milei_0_DJIHmeSO9J.html",
+      "fecha": "2026-12-14T20:06:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "El Gobierno puso en marcha la venta de material rodante del Belgrano Cargas: cuándo serán las subastas",
+      "link": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "fecha": "2026-12-15T04:44:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "Paro en aeropuertos: sobre la hora, el Gobierno intimó a ATE y el gremio dice que posterga dos días el inicio de las medidas de fuerza",
+      "link": "https://www.clarin.com/politica/paro-aeropuertos-hora-gobierno-intimo-ate-gremio-dice-posterga-dias-inicio-medidas-fuerza_0_IsiwyOubzU.html",
+      "fecha": "2026-12-15T03:43:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Ante los líderes mundiales del G20, Javier Milei defendió las reformas del Estado: \"Regular es condenar a una sociedad a la pobreza\"",
+      "link": "https://www.clarin.com/politica/lideres-mundiales-g20-javier-milei-defendio-reformas-estado-regular-condenar-sociedad-pobreza_0_8HdrlvUddJ.html",
+      "fecha": "2026-12-14T21:06:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Intelectuales, periodistas y académicos convocan a un acto en defensa de la libertad de prensa y cuestionan los ataques de Milei",
+      "link": "https://www.clarin.com/politica/intelectuales-periodistas-academicos-convocan-acto-defensa-libertad-prensa-cuestionan-ataques-milei_0_qDpzrUsUKK.html",
+      "fecha": "2026-12-14T18:36:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "Desalojos más rápidos y nuevas reglas para los alquileres: qué cambia para los inquilinos la ley que promulgó el Gobierno",
+      "link": "https://www.clarin.com/economia/desalojos-rapidos-nuevas-reglas-alquileres-cambia-inquilinos-ley-promulgo-gobierno_0_GaP9qN1Iug.html",
+      "fecha": "2026-12-14T13:48:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Una energética estadounidense achica su presencia en Argentina y vende activos a Mindlin",
+      "link": "https://www.clarin.com/energia-y-mineria/energetica-estadounidense-achica-presencia-argentina-vende-activos-mindlin_0_gFQGjUqLZy.html",
+      "fecha": "2026-12-14T16:44:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Byung-Chul Han, filósofo: \"Quien carece de respeto por sí mismo, quien no tiene autoestima o quien incluso se odia despreciará también a los demás\"",
+      "link": "https://www.clarin.com/internacional/byung-chul-filosofo-carece-respeto-mismo-autoestima-incluso-odia-despreciara_0_MC7tYig4tX.html",
+      "fecha": "2026-12-15T07:30:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "Su suegra rompió su vestido de novia cuatro días antes de la boda y su prometido la culpó a ella: \"El casamiento no se suspende, solo cambia el novio\"",
+      "link": "https://www.clarin.com/internacional/suegra-rompio-vestido-novia-dias-boda-prometido-culpo-casamiento-suspende-solo-cambia-novio_0_R3PqEKP5g6.html",
+      "fecha": "2026-12-15T07:26:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "A los 62 años volvió a la universidad para cumplir el sueño de actuar que había abandonado a los 17: \"Quiero hacerlo por la chica que fui\"",
+      "link": "https://www.clarin.com/estados-unidos/62-anos-volvio-universidad-cumplir-sueno-actuar-abandonado-17-quiero-hacerlo-chica_0_glBbKng610.html",
+      "fecha": "2026-12-15T07:22:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "Clarín",
+      "titulo": "La serie 'Crystal Lake' tendrá una segunda temporada tras el éxito de la primera",
+      "link": "https://www.clarin.com/estados-unidos/la-serie-crystal-lake-tendra-una-segunda-temporada-tras-el-exito-de-la-primera_0_vN2JhB6yZz.html",
+      "fecha": "2026-12-15T07:20:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "Clarín",
+      "titulo": "Demandó a su vecino por cortar árboles y consiguió una indemnización de casi 70.000 dólares, pero la Justicia reabrió el caso",
+      "link": "https://www.clarin.com/estados-unidos/demando-vecino-cortar-arboles-consiguio-indemnizacion-70000-dolares-justicia-reabrio-caso_0_UvipdPawMa.html",
+      "fecha": "2026-12-15T07:16:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Milei reivindicó su gestión en el G20: “Hay que correr al Estado del medio”",
+      "link": "https://www.lanacion.com.ar/politica/milei-reivindico-su-gestion-en-el-g20-hay-que-correr-al-estadio-del-medio-nid14122026/",
+      "fecha": "2026-12-15T06:50:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa del cierre de la cumbre",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-en-el-g20-que-hay-que-correr-al-estado-del-nid15122026/",
+      "fecha": "2026-12-15T07:20:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "El Gobierno intimó a ATE y el gremio postergará por 48 horas las medidas de fuerza y el paro aeroportuario",
+      "link": "https://www.lanacion.com.ar/politica/el-gobierno-intimo-a-ate-y-el-gremio-postergara-por-48-horas-las-medidas-de-fuerza-y-el-paro-nid15122026/",
+      "fecha": "2026-12-15T06:41:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "El Gobierno declaró como organizaciones terroristas a dos de las principales bandas criminales de Brasil",
+      "link": "https://www.lanacion.com.ar/politica/el-gobierno-declaro-como-organizaciones-terroristas-a-dos-de-las-principales-bandas-criminales-de-nid15122026/",
+      "fecha": "2026-12-15T05:11:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Javier Milei participó de una cena de gala del G20 organizada por Trump en Mar-a-Lago",
+      "link": "https://www.lanacion.com.ar/el-mundo/javier-milei-participo-de-una-cena-de-recepcion-del-g20-organizada-por-trump-en-mar-a-lago-nid15122026/",
+      "fecha": "2026-12-15T04:43:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "Hablemos de libertad: el control que el Gobierno no tolera",
+      "link": "https://www.lanacion.com.ar/politica/hablemos-de-libertad-el-control-que-el-gobierno-no-tolera-nid15122026/",
+      "fecha": "2026-12-15T03:18:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Luis Perez Companc: uno de los principales inversores de la Argentina, con una estrategia enfocada en energía, agro y alimentos",
+      "link": "https://www.lanacion.com.ar/economia/luis-perez-companc-uno-de-los-principales-inversores-de-la-argentina-con-una-estrategia-enfocada-en-nid14122026/",
+      "fecha": "2026-12-15T02:55:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Qué dijo el gobierno porteño sobre el incendio del nuevo trambús en Caballito: “No es una improvisación”",
+      "link": "https://www.lanacion.com.ar/politica/que-dijo-el-gobierno-porteno-sobre-el-incendio-del-nuevo-trambus-en-caballito-nid14122026/",
+      "fecha": "2026-12-15T01:44:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "La Libertad Avanza criticó al gobierno porteño por el incendio del trambús",
+      "link": "https://www.lanacion.com.ar/sociedad/la-libertad-avanza-critico-al-gobierno-porteno-por-el-incendio-del-trambus-nid14122026/",
+      "fecha": "2026-12-15T00:04:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Las grandes incógnitas para 2027",
+      "link": "https://www.lanacion.com.ar/politica/las-grandes-incognitas-para-2027-nid15122026/",
+      "fecha": "2026-12-15T06:52:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "Donald Trump y Xi Jinping escucharon “Por una cabeza” de Carlos Gardel en la cena del G20 en Mar-a-Lago",
+      "link": "https://www.lanacion.com.ar/el-mundo/donald-trump-y-xi-jinping-escucharon-por-una-cabeza-de-carlos-gardel-en-la-cena-del-g20-en-mar-a-nid15122026/",
+      "fecha": "2026-12-15T06:45:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "EAD de venezolanos y la advertencia del Uscis: “La documentación para este subgrupo de beneficiarios de TPS ya no es válida”",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/ead-de-venezolanos-y-la-advertencia-del-uscis-la-documentacion-para-este-subgrupo-de-beneficiarios-nid14122026/",
+      "fecha": "2026-12-15T06:39:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "La Nación",
+      "titulo": "Autorizan a los desarrolladores inmobiliarios a construir más metros de los permitidos pero les piden algunas acciones a cambio",
+      "link": "https://www.lanacion.com.ar/propiedades/casas-y-departamentos/autorizan-a-los-desarrolladores-inmobiliarios-a-construir-mas-metros-de-los-permitidos-pero-les-nid15122026/",
+      "fecha": "2026-12-15T08:06:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "La Nación",
+      "titulo": "Lunares: todo lo que hay que saber antes de la exposición al sol y cuándo consultar con el médico",
+      "link": "https://www.lanacion.com.ar/sociedad/lunares-todo-lo-que-hay-que-saber-antes-de-la-exposicion-al-sol-y-cuando-consultar-con-el-medico-nid15122026/",
+      "fecha": "2026-12-15T08:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "La Nación",
+      "titulo": "En el día de su debut, una unidad del trambús se prendió fuego en Caballito",
+      "link": "https://www.lanacion.com.ar/sociedad/en-el-dia-de-su-debut-una-unidad-del-trambus-se-prendio-fuego-en-caballito-nid14122026/",
+      "fecha": "2026-12-15T06:52:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "EEUU y Argentina firman acuerdo de cooperación estratégica en energía nuclear, minerales críticos, e IA",
+      "link": "https://www.infobae.com/america/agencias/2026/12/15/eeuu-y-argentina-firman-acuerdo-de-cooperacion-estrategica-en-energia-nuclear-minerales-criticos-e-ia/",
+      "fecha": "2026-12-15T08:31:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "Reunión clave: Caputo tendrá un mano a mano con Scott Bessent y hay expectativa por el apoyo de EEUU al Gobierno",
+      "link": "https://www.infobae.com/economia/2026/12/15/reunion-clave-caputo-tendra-un-mano-a-mano-con-scott-bessent-y-hay-expectativa-por-el-apoyo-de-eeuu-al-gobierno/",
+      "fecha": "2026-12-15T08:28:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "La bajada de los carburantes modera nueve décimas la inflación en noviembre, hasta el 4 %",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/15/la-bajada-de-los-carburantes-modera-nueve-decimas-la-inflacion-en-noviembre-hasta-el-4/",
+      "fecha": "2026-12-15T08:18:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Avanza la privatización de Belgrano Cargas: el Gobierno habilitó la venta de material rodante y fijó las subastas",
+      "link": "https://www.infobae.com/economia/2026/12/15/avanza-la-privatizacion-de-belgrano-cargas-el-gobierno-habilito-la-venta-de-material-rodante-y-fijo-las-subastas/",
+      "fecha": "2026-12-15T08:09:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "El Gobierno de Eisenkot deroga una ley que limitaba el poder de la Fiscalía General",
+      "link": "https://www.infobae.com/america/agencias/2026/12/15/el-gobierno-de-eisenkot-deroga-una-ley-que-limitaba-el-poder-de-la-fiscalia-general/",
+      "fecha": "2026-12-15T07:16:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "Marruecos reconoce el estado “injustificable” y “inaceptable” de sus hospitales tras una bronca de Mohamed VI a su gobierno",
+      "link": "https://www.infobae.com/espana/2026/12/15/marruecos-reconoce-el-estado-injustificable-y-inaceptable-de-sus-hospitales-tras-una-bronca-de-mohamed-vi-a-su-gobierno/",
+      "fecha": "2026-12-15T07:06:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "MinHacienda advirtió que el Estado no puede seguir gastando lo que no tiene tras recorte de $17 billones: estas son las entidades con mayores reducciones",
+      "link": "https://www.infobae.com/colombia/2026/12/15/minhacienda-advirtio-que-el-estado-no-puede-seguir-gastando-lo-que-no-tiene-tras-recorte-de-17-billones-estas-son-las-entidades-con-mayores-reducciones/",
+      "fecha": "2026-12-15T06:41:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "Las pensiones mantienen su subida del 3,5% en 2027 pese a la revisión a la baja del IPC de noviembre",
+      "link": "https://www.infobae.com/espana/2026/12/15/las-pensiones-mantienen-su-subida-del-35-en-2027-pese-a-la-revision-a-la-baja-del-ipc-de-noviembre/",
+      "fecha": "2026-12-15T08:36:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "Castilla y León concede las ayudas al cine \"sin adoctrinamiento\" pese a recurso en el TC",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/15/castilla-y-leon-concede-las-ayudas-al-cine-sin-adoctrinamiento-pese-a-recurso-en-el-tc/",
+      "fecha": "2026-12-15T08:32:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "Infobae",
+      "titulo": "Compromís pide a Sánchez que indulte al fiscal en Navidad y recuerda los que concedieron Aznar y González a \"culpables\"",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/15/compromis-pide-a-sanchez-que-indulte-al-fiscal-en-navidad-y-recuerda-los-que-concedieron-aznar-y-gonzalez-a-culpables/",
+      "fecha": "2026-12-15T08:32:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "Infobae",
+      "titulo": "Egipto defiende ante G20 que desregulación económica considere el impacto en países pobres",
+      "link": "https://www.infobae.com/america/agencias/2026/12/15/egipto-defiende-ante-g20-que-desregulacion-economica-considere-el-impacto-en-paises-pobres/",
+      "fecha": "2026-12-15T08:32:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "Infobae",
+      "titulo": "Feijóo reclama \"nuevos avances\" democráticos en Venezuela tras los indultos anunciados",
+      "link": "https://www.infobae.com/america/agencias/2026/12/15/feijoo-reclama-nuevos-avances-democraticos-en-venezuela-tras-los-indultos-anunciados/",
+      "fecha": "2026-12-15T08:31:44+00:00",
+      "resumen": ""
+    }
+  ]
+}

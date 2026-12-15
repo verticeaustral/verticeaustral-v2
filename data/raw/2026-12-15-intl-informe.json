@@ -1,0 +1,47 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Putin vuelve al G20 por video y Europa lo confronta sin Ucrania presente\",\"bajada\":\"Washington, como anfitrión, no invitó a Zelensky; en la cumbre, líderes europeos rebatieron a Putin, que negó que la guerra sea una invasión.\",\"reconstruccion\":\"Estados Unidos, anfitrión del G20 en Florida, invitó a Putin a participar por videoconferencia y no incluyó a Ucrania ni a Zelensky. Antes de la cumbre, el primer ministro británico Andy Burnham dijo que lo confrontaría. Según El País, Putin negó que la guerra sea “una invasión” y los líderes europeos le rebatieron, tras casi cinco años de aislamiento del líder ruso en este foro.\",\"medios\":[{\"id\":\"F2\",\"encuadre\":\"Destaca la ausencia de Zelensky y la atribuye a la administración Trump. El extracto presenta la participación de Putin por video como esperada y subraya el papel de Estados Unidos como anfitrión.\"},{\"id\":\"F3\",\"encuadre\":\"Centra la nota en Burnham y su promesa de hablar claro si Putin aparece de forma virtual. Es una cobertura previa a la cumbre, enfocada en la posición británica.\"},{\"id\":\"F33\",\"encuadre\":\"Informa el desenlace con verbos de choque: Putin niega, los europeos rebaten. El extracto señala que la invitación de Trump, sin Ucrania, rompió un aislamiento de casi cinco años.\"},{\"id\":\"F18\",\"encuadre\":\"Blog en vivo cerrado que remite a un informe sobre europeos que confrontan a Putin. El extracto destaca la sede, un resort de golf de Trump; el título dice Mar-a-lago y el texto, Doral.\"}],\"lectura_estrategica\":\"Interpretación: invitar a Putin y excluir a Ucrania desplaza el debate sobre la guerra al formato mismo del foro, y los europeos responden con confrontación pública. Hipótesis: para Moscú, la participación vale sobre todo como fin del aislamiento; para Washington, ser anfitrión le da control de la convocatoria. Incertidumbre: el material no recoge la reacción de Kiev ni resultados concretos, por lo que el costo para Ucrania no es verificable.\",\"variables\":[\"Declaraciones oficiales de Kiev sobre su exclusión del G20\",\"Si el comunicado final del G20 menciona la guerra en Ucrania\",\"Nuevas invitaciones a Putin en foros presididos por Estados Unidos\"],\"limites\":\"La muestra son cuatro titulares y extractos, dos previos a la cumbre y dos posteriores, sin texto completo ni cobertura rusa o ucraniana.\"}",
+  "uso": {
+    "entrada": 2536,
+    "salida": 3424
+  },
+  "dia": "2026-12-15",
+  "modo": "intl",
+  "etapa": "informe",
+  "costo_usd": 0.039312,
+  "corpus": [
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit",
+      "link": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html",
+      "fecha": "2026-12-14T16:30:24+00:00",
+      "resumen": "President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine."
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
+      "link": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
+      "fecha": "2026-12-14T14:04:20+00:00",
+      "resumen": "Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida."
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "Putin niega en el G-20 que la guerra en Ucrania sea “una invasión” y los líderes europeos le rebaten",
+      "link": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html",
+      "fecha": "2026-12-14T19:24:15+00:00",
+      "resumen": "La invitación de Donald Trump, que declinó incluir a Ucrania, ha roto un aislamiento de casi cinco años del líder ruso en este foro de las principales economías mundiales"
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "World leaders gather at Trump’s Mar-a-lago resort – as it happened",
+      "link": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "fecha": "2026-12-15T06:07:03+00:00",
+      "resumen": "This blog is now closed. See our latest full report: European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the p"
+    }
+  ]
+}
