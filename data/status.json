@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-15",
-  "ejecutado": "2026-12-15T08:43:34.036290+00:00",
+  "fecha": "2026-12-16",
+  "ejecutado": "2026-12-16T05:03:56.558635+00:00",
   "modos": {
     "arg": {
       "estado": "publicado",
@@ -27,13 +27,13 @@
           "portal": "Clarín",
           "url": "https://www.clarin.com/rss/sociedad/",
           "ok": true,
-          "n": 9
+          "n": 10
         },
         {
           "portal": "La Nación",
           "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/",
           "ok": true,
-          "n": 89
+          "n": 95
         },
         {
           "portal": "Infobae",
@@ -50,13 +50,13 @@
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
           "ok": true,
-          "n": 16
+          "n": 17
         },
         {
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
           "ok": true,
-          "n": 24
+          "n": 23
         },
         {
           "portal": "New York Times",
@@ -68,55 +68,55 @@
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
           "ok": true,
-          "n": 22
+          "n": 21
         },
         {
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/Americas.xml",
           "ok": true,
-          "n": 3
+          "n": 6
         },
         {
           "portal": "The Guardian",
           "url": "https://www.theguardian.com/world/rss",
           "ok": true,
-          "n": 33
+          "n": 28
         },
         {
           "portal": "The Guardian",
           "url": "https://www.theguardian.com/politics/rss",
           "ok": true,
-          "n": 11
+          "n": 14
         },
         {
           "portal": "The Guardian",
           "url": "https://www.theguardian.com/business/rss",
           "ok": true,
-          "n": 3
+          "n": 4
         },
         {
           "portal": "The Guardian",
           "url": "https://www.theguardian.com/world/americas/rss",
           "ok": true,
-          "n": 2
+          "n": 5
         },
         {
           "portal": "El País",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
           "ok": true,
-          "n": 110
+          "n": 92
         },
         {
           "portal": "El País",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
           "ok": true,
-          "n": 11
+          "n": 12
         },
         {
           "portal": "El País",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
           "ok": true,
-          "n": 51
+          "n": 50
         }
       ]
     }

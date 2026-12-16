@@ -1,0 +1,399 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"El directorio del FMI aprobó la tercera revisión del acuerdo con Argentina y habilitó un desembolso de US$900 millones destinado a reforzar las reservas del Banco Central.\",\"ids\":[\"F3\",\"F21\"]}",
+  "uso": {
+    "entrada": 7064,
+    "salida": 982
+  },
+  "dia": "2026-12-16",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.001197,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "\"Salí de acá, fantasma\": el video con el que Milei celebró el dato de inflación y rechazó un \"plan platita\" para 2027",
+      "link": "https://www.clarin.com/politica/sali-aca-fantasma-video-milei-celebro-dato-inflacion-rechazo-plan-platita-2027_0_2aZdPhYLOz.html",
+      "fecha": "2026-12-15T20:58:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "La inflación de noviembre fue de 1,5% e igualó el registro más bajo de la era Milei, según el INDEC",
+      "link": "https://www.clarin.com/economia/inflacion-noviembre-15-indec_0_ZhsR4nzw7O.html",
+      "fecha": "2026-12-15T19:01:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "El FMI aprobó un nuevo desembolso para la Argentina: elogió la marcha \"sólida\" del plan e insistió con acumular más reservas",
+      "link": "https://www.clarin.com/economia/fmi-aprobo-nuevo-desembolso-argentina-elogio-marcha-solida-plan_0_iv6r17jygl.html",
+      "fecha": "2026-12-15T23:40:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "El riesgo país cayó hasta los 947 puntos ayudado por la expectativa de acuerdos con EE.UU. y la baja de la inflación",
+      "link": "https://www.clarin.com/economia/riesgo-pais-cayo-957-puntos-ayudado-expectativa-acuerdos-eeuu-baja-inflacion_0_WRiSwzaLN0.html",
+      "fecha": "2026-12-15T21:34:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Fondos para universidades: Bullrich y los rectores ratificaron el acuerdo antes de la sesión del jueves por el Presupuesto",
+      "link": "https://www.clarin.com/politica/fondos-universidades-bullrich-rectores-ratificaron-acuerdo-sesion-jueves-presupuesto_0_xU4MwdZT5j.html",
+      "fecha": "2026-12-15T22:33:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "El efecto de la inflación sobre las jubilaciones: de cuánto serán los aumentos en el arranque de 2027",
+      "link": "https://www.clarin.com/economia/efecto-inflacion-jubilaciones-aumentos-arranque-2027_0_5iWWaAGgtE.html",
+      "fecha": "2026-12-15T22:10:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "En la recta final de extraordinarias, el oficialismo apura tres proyectos clave en Diputados",
+      "link": "https://www.clarin.com/politica/recta-final-extraordinarias-oficialismo-apura-proyectos-clave-diputados_0_v29Nacsn4s.html",
+      "fecha": "2026-12-15T20:18:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "La inflación aflojó en noviembre, pero terminaría el año igual que en 2025",
+      "link": "https://www.clarin.com/economia/inflacion-aflojo-noviembre-terminaria-ano-igual-2025_0_hlbDuBZVlq.html",
+      "fecha": "2026-12-15T20:07:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Escándalo y repudio en Diputados por cantos antisemitas que piden la desaparición de Israel en una audiencia convocada por la izquierda: \"¡Antijudíos! ¡Gente racista!\"",
+      "link": "https://www.clarin.com/politica/escandalo-repudio-diputados-cantos-antisemitas-piden-desaparicion-israel-audiencia-convocada-izquierda-antijudios-gente-racista_0_shf87Kwrxd.html",
+      "fecha": "2026-12-15T18:34:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Súper Niño en Argentina, EN VIVO: el Gobierno reveló el plan de contingencia para contener el avance del agua en el Litoral",
+      "link": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-llegaran-lluvias-provincias-afectadas_0_31v9fFxJvq.html",
+      "fecha": "2026-12-15T11:31:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "Caputo confirmó que el swap con EE.UU. se utilizará ante una posible \"turbulencia cambiaria\" durante el año electoral",
+      "link": "https://www.clarin.com/politica/caputo-confirmo-swap-eeuu-utilizara-posible-turbulencia-cambiaria-ano-electoral_0_trO0e7qDzq.html",
+      "fecha": "2026-12-16T00:46:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Pareja desafía a Santiago Caputo y se niega a aprobarle los gastos de la SIDE",
+      "link": "https://www.clarin.com/politica/pareja-desafia-santiago-caputo-niega-aprobarle-gastos-side_0_liL9igIS7z.html",
+      "fecha": "2026-12-15T23:03:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Wembanyama toma el control en el 4to periodo y Spurs remontan para vencer 117-113 a Cavaliers",
+      "link": "https://www.clarin.com/estados-unidos/wembanyama-toma-el-control-en-el-4to-periodo-y-spurs-remontan-para-vencer-117-113-a-cavaliers_0_Kqctu23IAS.html",
+      "fecha": "2026-12-16T04:30:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "Una mujer le rayó el auto a su vecino porque estacionó en la puerta de su casa: el sorpresivo regalo que recibió el damnificado",
+      "link": "https://www.clarin.com/sociedad/mujer-rayo-auto-vecino-estaciono-puerta-casa-sorpresivo-regalo-recibio-damnificado_0_fXFk5fMbKL.html",
+      "fecha": "2026-12-16T04:17:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "Elisa Milan, fundadora de The Empanada Lady en Baltimore, sobre cómo empezó tras perder su empleo: \"Llamé a mi mamá sin saber qué hacer; me ayudó a preparar empanadas para vender en una fiesta\"",
+      "link": "https://www.clarin.com/estados-unidos/elisa-milan-fundadora-the-empanada-lady-baltimore-empezo-perder-empleo-llame-mama-saber-hacer-ayudo-preparar-empanadas-vender-fiesta_0_S8YeKlzXYP.html",
+      "fecha": "2026-12-16T04:01:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "Clarín",
+      "titulo": "Trump dice que establecería límites a la IA si China lo hace, pero otros líderes expresan preocupación",
+      "link": "https://www.clarin.com/estados-unidos/trump-dice-que-estableceria-limites-a-la-ia-si-china-lo-hace-pero-otros-lideres-expresan-preocupacion_0_N8LYYIGKaz.html",
+      "fecha": "2026-12-16T03:40:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "Clarín",
+      "titulo": "Lula apuntó contra Donald Trump en el G20: \"Hasta ahora no ha querido reconocer públicamente nuestra victoria\"",
+      "link": "https://www.clarin.com/internacional/lula-apunto-donald-trump-g20-ahora-querido-reconocer-publicamente-victoria_0_Jv9MUCBHIy.html",
+      "fecha": "2026-12-16T03:32:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "El FMI advirtió que la debilidad económica podría presionar al dólar en 2027 y detalló el plan de intervención oficial",
+      "link": "https://www.lanacion.com.ar/economia/el-fmi-advirtio-que-la-debilidad-economica-podria-presionar-al-dolar-en-2027-y-detallo-el-plan-de-nid15122026/",
+      "fecha": "2026-12-16T01:17:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "Diputados: con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y la ley de biocombustibles",
+      "link": "https://www.lanacion.com.ar/politica/diputados-con-dudas-sobre-malvinas-el-gobierno-busca-sancionar-la-suspension-de-las-paso-y-la-ley-de-nid16122026/",
+      "fecha": "2026-12-16T03:01:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "Milei dijo que “la Argentina no necesita tomar deuda” y que su gobierno va a “destruir” el riesgo país",
+      "link": "https://www.lanacion.com.ar/politica/milei-en-el-foro-del-bid-hoy-la-inflacion-en-la-argentina-viaja-a-menos-del-20-por-ciento-anual-nid15122026/",
+      "fecha": "2026-12-16T00:04:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y darle flexibilidad al tipo de cambio",
+      "link": "https://www.lanacion.com.ar/economia/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-us900-millones-nid15122026/",
+      "fecha": "2026-12-15T23:36:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Milei celebró la baja de la inflación con un video hecho con IA donde espanta “al fantasma de la emisión”",
+      "link": "https://www.lanacion.com.ar/politica/milei-celebro-la-baja-de-la-inflacion-con-un-video-hecho-con-ia-donde-debate-con-el-fantasma-de-la-nid15122026/",
+      "fecha": "2026-12-15T22:28:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "El Gobierno promulgó la ley Joaquín para la seguridad en instituciones deportivas",
+      "link": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-ley-joaquin-para-la-seguridad-en-instituciones-deportivas-nid16122026/",
+      "fecha": "2026-12-16T04:49:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Javier Milei en la cumbre del G20, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tomar deuda”",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-mandatario-sostuvo-que-la-argentina-no-necesita-tomar-nid16122026/",
+      "fecha": "2026-12-16T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "El Gobierno promulgó la nueva ley de Discapacidad",
+      "link": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-nueva-ley-de-discapacidad-nid16122026/",
+      "fecha": "2026-12-16T04:08:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "Javier Milei, sobre el riesgo país: “Lo vamos a destruir”",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-en-el-g20-que-hay-que-correr-al-estado-del-nid15122026/",
+      "fecha": "2026-12-16T02:33:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "En su cena anual, ADEPA retomó palabras de León XIV para objetar los ataques del Gobierno",
+      "link": "https://www.lanacion.com.ar/politica/en-su-cena-anual-adepa-retomo-palabras-de-leon-xiv-para-objetar-los-ataques-del-gobierno-nid15122026/",
+      "fecha": "2026-12-16T00:54:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "El gobierno porteño preadjudicó la obra de la futura línea F de subtes a un consorcio chino-argentino por $2,4 billones",
+      "link": "https://www.lanacion.com.ar/sociedad/el-gobierno-porteno-preadjudico-la-obra-de-la-futura-linea-f-de-subtes-a-un-consorcio-chino-nid15122026/",
+      "fecha": "2026-12-15T23:53:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "Ruido interno en la SIDE: Un diputado de Karina Milei postergó el aval a la gestión de 2025 que controló Santiago Caputo",
+      "link": "https://www.lanacion.com.ar/politica/ruido-interno-en-la-side-un-diputado-de-karina-milei-postergo-el-aval-a-la-gestion-de-2025-que-nid15122026/",
+      "fecha": "2026-12-15T23:25:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "La Nación",
+      "titulo": "Operó desde Buenos Aires a un paciente en Córdoba: así fue la primera telecirugía robótica urológica del país",
+      "link": "https://www.lanacion.com.ar/sociedad/opero-desde-buenos-aires-a-un-paciente-en-cordoba-asi-fue-la-primera-telecirugia-robotica-urologica-nid15122026/",
+      "fecha": "2026-12-16T04:40:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "La Nación",
+      "titulo": "Encontraron el cuerpo sin vida de Mathias Hoffman, un turista francés que llevaba 9 días desaparecido en los Andes de Perú",
+      "link": "https://www.lanacion.com.ar/el-mundo/encontraron-el-cuerpo-sin-vida-de-mathias-hoffman-un-turista-frances-que-llevaba-9-dias-desaparecido-nid16122026/",
+      "fecha": "2026-12-16T04:36:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "La Nación",
+      "titulo": "El tenso cruce entre Alemania y Rusia por la guerra en Ucrania que sacudió al G20",
+      "link": "https://www.lanacion.com.ar/el-mundo/el-tenso-cruce-entre-alemania-y-rusia-por-la-guerra-en-ucrania-que-sacudio-al-g20-nid15122026/",
+      "fecha": "2026-12-16T04:28:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "Diputado invita a Laura Fernández a discutir en el Congreso sus denuncias sobre presuntos vínculos del Gobierno con el narcotráfico",
+      "link": "https://www.infobae.com/costa-rica/2026/12/16/diputado-invita-a-laura-fernandez-a-discutir-en-el-congreso-sus-denuncias-sobre-presuntos-vinculos-del-gobierno-con-el-narcotrafico/",
+      "fecha": "2026-12-16T03:50:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "La reforma policial en Guatemala y el peso de una transición que nunca logró romper con el pasado",
+      "link": "https://www.infobae.com/guatemala/2026/12/16/la-reforma-policial-en-guatemala-y-el-peso-de-una-transicion-que-nunca-logro-romper-con-el-pasado/",
+      "fecha": "2026-12-16T04:05:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "El Parlamento de Venezuela aprobó un presupuesto de USD 27.680 millones para 2027, un 42% superior al del año anterior",
+      "link": "https://www.infobae.com/venezuela/2026/12/16/el-parlamento-de-venezuela-aprobo-un-presupuesto-de-usd-27680-millones-para-2027-un-42-superior-al-del-ano-anterior/",
+      "fecha": "2026-12-16T04:55:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Un tribunal guatemalteco absuelve a mujeres acusadas de dañar con pintas el Congreso",
+      "link": "https://www.infobae.com/america/agencias/2026/12/16/un-tribunal-guatemalteco-absuelve-a-mujeres-acusadas-de-danar-con-pintas-el-congreso/",
+      "fecha": "2026-12-16T04:15:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "El canciller venezolano enfatiza en que un gobierno extranjero no impondrá fecha para las elecciones",
+      "link": "https://www.infobae.com/america/agencias/2026/12/16/el-canciller-venezolano-enfatiza-en-que-un-gobierno-extranjero-no-impondra-fecha-para-las-elecciones/",
+      "fecha": "2026-12-16T04:00:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "Corte de Constitucionalidad mantiene libre a Luis Rabbé por el caso de Plazas Fantasma en el Congreso de Guatemala",
+      "link": "https://www.infobae.com/guatemala/2026/12/16/corte-de-constitucionalidad-mantiene-libre-a-luis-rabbe-por-el-caso-de-plazas-fantasma-en-el-congreso-de-guatemala/",
+      "fecha": "2026-12-16T04:00:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Paola Holguín encaró a Aída Avella durante discusión de la Ley de Rescate económico en el Senado",
+      "link": "https://www.infobae.com/colombia/2026/12/16/en-video-paola-holguin-encaro-a-aida-avella-durante-discusion-de-la-ley-de-rescate-economico-en-el-senado/",
+      "fecha": "2026-12-16T03:59:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "El chavismo y la oposición retoman el diálogo en Venezuela con la renovación del Tribunal Supremo como principal eje de negociación",
+      "link": "https://www.infobae.com/venezuela/2026/12/16/el-chavismo-y-la-oposicion-retoman-el-dialogo-en-venezuela-con-la-renovacion-del-tribunal-supremo-como-principal-eje-de-negociacion/",
+      "fecha": "2026-12-16T04:53:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "De la Espriella lanzó advertencia a capturados por atentado en su contra en Pasto: “Estarán siete pisos bajo tierra en una cárcel”",
+      "link": "https://www.infobae.com/colombia/2026/12/16/de-la-espriella-lanzo-advertencia-a-capturados-por-atentado-en-su-contra-en-pasto-estaran-siete-pisos-bajo-tierra-en-una-carcel/",
+      "fecha": "2026-12-16T04:49:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "Infobae",
+      "titulo": "Christopher Landau se reunirá con Nasry Asfura y Tomás Zambrano en Honduras para impulsar inversiones de EEUU",
+      "link": "https://www.infobae.com/honduras/2026/12/16/christopher-landau-se-reunira-con-nasry-asfura-y-tomas-zambrano-en-honduras-para-impulsar-inversiones-de-eeuu/",
+      "fecha": "2026-12-16T04:05:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "Infobae",
+      "titulo": "Tras una arriesgada inversión de mil millones de dólares en el Golfo Pérsico, el Guggenheim atraviesa dificultades en Nueva York",
+      "link": "https://www.infobae.com/cultura/2026/12/16/tras-una-arriesgada-inversion-de-mil-millones-de-dolares-en-el-golfo-persico-el-guggenheim-atraviesa-dificultades-en-nueva-york/",
+      "fecha": "2026-12-16T03:40:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "Infobae",
+      "titulo": "Qué suponen las listas de preseleccionadas para los Oscar y que ‘La bola negra’ haya conseguido entrar en 5 categorías: un récord que iguala al de ‘Sirat’",
+      "link": "https://www.infobae.com/espana/cultura/2026/12/16/que-suponen-las-listas-de-preseleccionadas-para-los-oscar-y-que-la-bola-negra-haya-conseguido-entrar-en-5-categorias-un-record-que-iguala-al-de-sirat/",
+      "fecha": "2026-12-16T05:00:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "Infobae",
+      "titulo": "Suben a 18 los muertos en una mina india donde decenas siguen atrapados tras 63 horas",
+      "link": "https://www.infobae.com/america/agencias/2026/12/16/suben-a-18-los-muertos-en-una-mina-india-donde-decenas-siguen-atrapados-tras-63-horas/",
+      "fecha": "2026-12-16T05:00:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "Infobae",
+      "titulo": "113-117. Wembanyama doblega a los Cavaliers con 15 puntos seguidos en el último cuarto",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/16/113-117-wembanyama-doblega-a-los-cavaliers-con-15-puntos-seguidos-en-el-ultimo-cuarto/",
+      "fecha": "2026-12-16T05:00:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F47",
+      "portal": "Infobae",
+      "titulo": "Tocar el pasto durante cinco minutos podría reducir el estrés, según un estudio",
+      "link": "https://www.infobae.com/salud/ciencia/2026/12/16/tocar-el-pasto-durante-cinco-minutos-podria-reducir-el-estres-segun-un-estudio/",
+      "fecha": "2026-12-16T05:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F48",
+      "portal": "Infobae",
+      "titulo": "Autoestima y ansiedad: Luis Gratch explica por qué todos tenemos una cuota de narcisismo y cómo reducirla puede cambiar la vida",
+      "link": "https://www.infobae.com/tendencias/2026/12/16/autoestima-y-ansiedad-luis-gratch-explica-por-que-todos-tenemos-una-cuota-de-narcisismo-y-como-reducirla-puede-cambiar-la-vida/",
+      "fecha": "2026-12-16T05:00:00+00:00",
+      "resumen": ""
+    }
+  ]
+}

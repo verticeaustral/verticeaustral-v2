@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-16-intl",
+  "fecha": "2026-12-16",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "Rusia y Ucrania realizan un intercambio récord de prisioneros de guerra, con más de 3.000 soldados liberados por ambos bandos y mediado por Estados Unidos.",
+  "generado": "2026-12-16T05:03:56.558635+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Canje récord de prisioneros entre Rusia y Ucrania, con mediación de Washington y sede en Bielorrusia",
+    "bajada": "Ambos titulares coinciden en un intercambio de más de 3.000 soldados, el mayor de la guerra, que prueba la vigencia de un canal humanitario entre los beligerantes.",
+    "reconstruccion": "Rusia y Ucrania concretan un intercambio de prisioneros de guerra que los dos titulares presentan como el mayor del conflicto. Según el New York Times, más de 3.000 prisioneros volverían a sus países; El País habla de 3.400 soldados. El Times atribuye la mediación a Estados Unidos. El País indica que los militares serán liberados a lo largo de dos días en Bielorrusia, que ha acogido unos 80 canjes desde 2022. Los extractos no precisan cuántos entrega cada bando ni las condiciones del acuerdo.",
+    "lectura_estrategica": "Interpretación: el canje indica que, en plena guerra, funciona un canal humanitario donde ambos actores tienen incentivos concretos: recuperar combatientes y responder a la presión de las familias. El tamaño sugiere buena coordinación logística, y la mediación estadounidense, si se confirma, ubica a Washington como facilitador. Hipótesis: el volumen refleja prisioneros acumulados más que un giro político. Una lectura alternativa lo vería como señal de una negociación más amplia, pero el material no la respalda. La señal discriminante sería la extensión del canal a otros temas.",
+    "limites": "El análisis se apoya solo en dos titulares con sus extractos, que no detallan condiciones del acuerdo, composición de los grupos liberados ni posiciones oficiales de las partes.",
+    "medios": [
+      {
+        "id": "F6",
+        "encuadre": "El titular usa 'record' y 'swap', vocabulario de volumen. El extracto emplea el condicional 'is expected to' para la cifra y pone como dato central que Estados Unidos medió ('brokered'), con el regreso a casa como imagen."
+      },
+      {
+        "id": "F34",
+        "encuadre": "El titular fija una cifra exacta, 3.400, y habla del 'mayor intercambio de la guerra'. El extracto agrega el plazo de dos días, el lugar y el antecedente de unos 80 canjes en Bielorrusia, lo que lo presenta como práctica recurrente."
+      }
+    ],
+    "variables": [
+      "Ejecución completa de las liberaciones en los dos días previstos y cifras finales confirmadas por ambos gobiernos",
+      "Nuevos canjes posteriores y su tamaño frente a este récord",
+      "Declaraciones oficiales sobre el rol de Estados Unidos y de Bielorrusia en la mediación"
+    ],
+    "palabras": 360
+  },
+  "fuentes": [
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "Russia and Ukraine Swap Record Number of POWs",
+      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+      "fecha": "2026-12-15T21:50:06+00:00"
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados",
+      "link": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
+      "fecha": "2026-12-15T11:04:20+00:00"
+    }
+  ],
+  "avisos": [
+    "extensión 360 palabras (objetivo 350); se publica igual"
+  ],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.024225,
+    "tokens": {
+      "entrada": 8596,
+      "salida": 2479
+    }
+  }
+}

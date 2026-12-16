@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-16-arg",
+  "fecha": "2026-12-16",
+  "modo": "arg",
+  "version_editorial": 3,
+  "acontecimiento": "El directorio del FMI aprobó la tercera revisión del acuerdo con Argentina y habilitó un desembolso de US$900 millones destinado a reforzar las reservas del Banco Central.",
+  "generado": "2026-12-16T05:03:56.558635+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "El FMI aprueba la tercera revisión y pide más reservas y menos intervención cambiaria",
+    "bajada": "El directorio habilitó US$900 millones y un waiver por la meta fiscal, con pedidos de acumular reservas, volver a los mercados y flexibilizar el tipo de cambio.",
+    "reconstruccion": "El directorio del FMI aprobó la tercera revisión del acuerdo con Argentina y habilitó un desembolso de US$900 millones, destinado a reforzar las reservas del Banco Central. Según los extractos, el organismo calificó de \"sólido\" el desempeño del programa, concedió un waiver por el incumplimiento de la meta fiscal y pidió acumular más reservas, volver a los mercados y limitar las intervenciones en el dólar a episodios de condiciones desordenadas. También reclamó que las reformas se traduzcan en crecimiento y empleo.",
+    "lectura_estrategica": "Interpretación: el desembolso refuerza reservas, pero lo que el organismo remarca (acumular, volver a los mercados, intervenir poco) indica que la restricción externa sigue siendo el eje del programa. El waiver fiscal sugiere que se priorizó la continuidad del acuerdo sobre el cumplimiento estricto de una meta. Hipótesis: si el regreso a los mercados se demora, la acumulación dependerá del financiamiento oficial y de un tipo de cambio que absorba presiones sin gastar reservas, a costa de más volatilidad. Incierto: qué se considerará \"condiciones desordenadas\".",
+    "limites": "El análisis se basa solo en dos titulares y extractos, sin el texto del comunicado del FMI ni detalle de las condiciones del waiver.",
+    "medios": [
+      {
+        "id": "F3",
+        "encuadre": "Clarín titula con el elogio (marcha \"sólida\" del plan) y el desembolso, y suma en el mismo titular la insistencia en acumular reservas. El extracto agrega el pedido de volver a los mercados y de limitar intervenciones."
+      },
+      {
+        "id": "F21",
+        "encuadre": "La Nación abre con \"luz verde\" y destaca los pedidos: seguir sumando dólares y dar flexibilidad cambiaria. El extracto menciona el waiver por la meta fiscal, el reclamo de crecimiento y empleo, y la cita sobre intervenciones."
+      }
+    ],
+    "variables": [
+      "Nivel de reservas del Banco Central tras el desembolso y ritmo de compras",
+      "Episodios de intervención oficial en el mercado cambiario y su justificación",
+      "Señales de acceso de Argentina a financiamiento en los mercados internacionales"
+    ],
+    "palabras": 340
+  },
+  "fuentes": [
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "El FMI aprobó un nuevo desembolso para la Argentina: elogió la marcha \"sólida\" del plan e insistió con acumular más reservas",
+      "link": "https://www.clarin.com/economia/fmi-aprobo-nuevo-desembolso-argentina-elogio-marcha-solida-plan_0_iv6r17jygl.html",
+      "fecha": "2026-12-15T23:40:58+00:00"
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y darle flexibilidad al tipo de cambio",
+      "link": "https://www.lanacion.com.ar/economia/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-us900-millones-nid15122026/",
+      "fecha": "2026-12-15T23:36:50+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.031021,
+    "tokens": {
+      "entrada": 9456,
+      "salida": 3486
+    }
+  }
+}

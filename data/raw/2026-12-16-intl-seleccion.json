@@ -1,0 +1,399 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Rusia y Ucrania realizan un intercambio récord de prisioneros de guerra, con más de 3.000 soldados liberados por ambos bandos y mediado por Estados Unidos.\",\"ids\":[\"F6\",\"F34\"]}",
+  "uso": {
+    "entrada": 6371,
+    "salida": 595
+  },
+  "dia": "2026-12-16",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.000935,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+      "fecha": "2026-12-16T03:09:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html",
+      "fecha": "2026-12-15T23:52:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+      "fecha": "2026-12-15T21:15:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+      "fecha": "2026-12-15T19:56:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
+      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+      "fecha": "2026-12-16T05:01:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "Russia and Ukraine Swap Record Number of POWs",
+      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+      "fecha": "2026-12-15T21:50:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
+      "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "fecha": "2026-12-16T04:47:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
+      "link": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+      "fecha": "2026-12-15T18:50:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+      "fecha": "2026-12-15T17:46:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
+      "fecha": "2026-12-16T02:47:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html",
+      "fecha": "2026-12-15T22:49:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "What to Expect From Trump and Xi’s Next Meeting",
+      "link": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+      "fecha": "2026-12-15T08:13:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
+      "link": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+      "fecha": "2026-12-16T04:44:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
+      "link": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+      "fecha": "2026-12-16T03:48:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "5 Takeaways on the Charges in Alex Pretti’s Death",
+      "link": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html",
+      "fecha": "2026-12-16T03:30:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "The Guardian",
+      "titulo": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "fecha": "2026-12-16T02:59:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – as it happened",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+      "fecha": "2026-12-15T18:10:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham",
+      "link": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador",
+      "fecha": "2026-12-15T17:00:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
+      "link": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
+      "fecha": "2026-12-15T06:00:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
+      "link": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
+      "fecha": "2026-12-15T17:03:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+      "link": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+      "fecha": "2026-12-15T21:00:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+      "link": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
+      "fecha": "2026-12-15T17:42:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
+      "link": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
+      "fecha": "2026-12-15T14:31:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "Boris emerges from irrelevance, his biggest fear, to spout rubbish on Ukraine | John Crace",
+      "link": "https://www.theguardian.com/politics/2026/dec/15/boris-johnson-emerges-irrelevance-biggest-fear-spout-rubbish-ukraine",
+      "fecha": "2026-12-15T18:11:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+      "link": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+      "fecha": "2026-12-15T17:36:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+      "link": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+      "fecha": "2026-12-15T13:52:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza",
+      "fecha": "2026-12-15T12:00:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+      "link": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
+      "fecha": "2026-12-16T04:16:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+      "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+      "fecha": "2026-12-16T03:54:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "The Guardian",
+      "titulo": "Did ChatGPT help plan a school shooting? – podcast",
+      "link": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
+      "fecha": "2026-12-16T03:00:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "The Guardian",
+      "titulo": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+      "fecha": "2026-12-16T01:50:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Ucrania, y Putin, exponen las divisiones de un G-20 con Trump de anfitrión y Lula en rebeldía",
+      "link": "https://elpais.com/us/2026-12-15/la-cumbre-del-g-20-deja-en-evidencia-las-discrepancias-entre-trump-y-sus-socios-europeos.html",
+      "fecha": "2026-12-16T00:32:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "El G-20 aprueba la “Declaración de Doral” sin el respaldo de Brasil y ninguna mención a Ucrania",
+      "link": "https://elpais.com/internacional/2026-12-15/el-g-20-aprueba-la-declaracion-de-doral-sin-el-respaldo-de-brasil-y-ninguna-mencion-a-ucrania.html",
+      "fecha": "2026-12-15T22:17:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados",
+      "link": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
+      "fecha": "2026-12-15T11:04:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Brasil, México y Canadá formarán un grupo para impulsar el comercio y luchar contra la delincuencia y el narcotráfico",
+      "link": "https://elpais.com/us/2026-12-15/brasil-mexico-y-canada-formaran-un-grupo-para-tratar-sobre-comercio-y-lucha-contra-la-delincuencia.html",
+      "fecha": "2026-12-15T15:15:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "Claudia Sheinbaum tiende lazos con otros países en el G-20 ante el vacío de un acuerdo comercial con Trump",
+      "link": "https://elpais.com/mexico/economia/2026-12-15/claudia-sheinbaum-tiende-lazos-con-otros-paises-en-el-g-20-ante-el-vacio-de-un-acuerdo-comercial-con-trump.html",
+      "fecha": "2026-12-15T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "La tasa de niños asesinados en América Latina y el Caribe triplica la mundial",
+      "link": "https://elpais.com/america-futura/2026-12-15/por-cada-nino-asesinado-en-el-mundo-hay-tres-mas-en-america-latina-y-el-caribe.html",
+      "fecha": "2026-12-15T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "Trump y Xi se reúnen para discutir “salvaguardas” para controlar la IA",
+      "link": "https://elpais.com/internacional/2026-12-16/trump-y-xi-se-reunen-para-discutir-salvaguardas-para-controlar-la-ia.html",
+      "fecha": "2026-12-16T01:39:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
+      "link": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
+      "fecha": "2026-12-15T19:16:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "La Administración Trump alega que su gigantesco arco del triunfo, en el que apostará francotiradores, es vital por seguridad nacional",
+      "link": "https://elpais.com/us/2026-12-15/la-administracion-trump-alega-que-su-gigantesco-arco-del-triunfo-en-el-que-apostara-francotiradores-es-vital-por-seguridad-nacional.html",
+      "fecha": "2026-12-15T18:29:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "Trump hace negocio en la cumbre del G-20: botellas de agua con su nombre a tres dólares y bocadillos a ocho",
+      "link": "https://elpais.com/internacional/2026-12-15/trump-hace-negocio-en-la-cumbre-del-g-20-botellas-de-agua-con-su-nombre-a-tres-dolares-y-bocadillos-a-ocho.html",
+      "fecha": "2026-12-15T16:42:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "Un hombre muere en Cisjordania tras una paliza del ejército de Israel",
+      "link": "https://elpais.com/internacional/2026-12-15/un-hombre-muere-en-cisjordania-tras-una-paliza-del-ejercito-de-israel.html",
+      "fecha": "2026-12-15T13:18:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "Trump anuncia que Turquía ha aceptado deshacerse de los misiles rusos que adquirió hace una década",
+      "link": "https://elpais.com/internacional/2026-12-15/trump-anuncia-que-turquia-ha-aceptado-deshacerse-de-los-misiles-rusos-que-adquirio-hace-una-decada.html",
+      "fecha": "2026-12-15T13:02:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "La izquierda italiana cae de nuevo en la tentación del haraquiri a pocos meses de las elecciones",
+      "link": "https://elpais.com/internacional/2026-12-16/la-izquierda-italiana-cae-de-nuevo-en-la-tentacion-del-haraquiri-a-pocos-meses-de-las-elecciones.html",
+      "fecha": "2026-12-16T04:40:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "La española María Jesús Lamas se juega este miércoles ser elegida como directora de la Agencia Europea del Medicamento",
+      "link": "https://elpais.com/sociedad/2026-12-16/la-espanola-maria-jesus-lamas-se-juega-este-miercoles-ser-elegida-como-directora-de-la-agencia-europea-del-medicamento.html",
+      "fecha": "2026-12-16T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "El País",
+      "titulo": "La acción climática avanza incluso en medio del caos",
+      "link": "https://elpais.com/clima-y-medio-ambiente/2026-12-16/la-accion-climatica-avanza-incluso-en-medio-del-caos.html",
+      "fecha": "2026-12-16T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F47",
+      "portal": "El País",
+      "titulo": "¿Merece la pena invertir en un secador de pelo de alta gama? He probado 6 y esta ha sido mi experiencia",
+      "link": "https://elpais.com/escaparate/comparativas/mejores-secadores-de-pelo-de-alta-gama.html",
+      "fecha": "2026-12-16T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F48",
+      "portal": "El País",
+      "titulo": "Jensen Huang, consejero delegado de Nvidia, admite haber mantenido relaciones sexuales con más mujeres extranjeras",
+      "link": "https://elpais.com/us/2026-12-16/jensen-huang-consejero-delegado-de-nvidia-admite-haber-mantenido-relaciones-sexuales-con-mas-mujeres-extranjeras.html",
+      "fecha": "2026-12-16T02:25:43+00:00",
+      "resumen": ""
+    }
+  ]
+}
