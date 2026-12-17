@@ -1,0 +1,31 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Superávit de noviembre con intereses pagos: el gasto primario vuelve a crecer más que los ingresos\",\"bajada\":\"El Sector Público Nacional cerró noviembre con superávit financiero y acumula 0,4% del PBI en el año, aunque el gasto primario superó el avance de los ingresos.\",\"reconstruccion\":\"Según los dos medios, el Sector Público Nacional registró superávit fiscal en noviembre, después de afrontar el pago de intereses de la deuda, y el acumulado del año llega a 0,4% del PBI. La Nación precisa que esos intereses rondaron los $2 billones y que, a diferencia de octubre, el gasto primario creció por encima de los ingresos. Infobae agrega que el resultado se conoció en el anteúltimo mes del año y remite a recortes y gastos del ministro de Economía.\",\"medios\":[{\"id\":\"F20\",\"encuadre\":\"Titula con el dato acumulado de 0,4% del PBI. El extracto introduce una condición: el pago de casi $2 billones en intereses y el gasto primario por encima de los ingresos, con comparación respecto de octubre.\"},{\"id\":\"F33\",\"encuadre\":\"Titula con la repetición del superávit (\\\"volvió a tener\\\") y sin cifra anual. El extracto usa lenguaje coloquial (\\\"motosierra\\\", \\\"abrió la billetera\\\") y orienta la lectura hacia las decisiones de gasto del ministro.\"}],\"lectura_estrategica\":\"Interpretación: el superávit posterior al pago de intereses muestra capacidad de sostener el resultado financiero, pero el dato de La Nación sobre el gasto primario sugiere que el margen depende de que los ingresos acompañen. Hipótesis: si el gasto primario sigue creciendo por encima de los ingresos varios meses, el saldo anual de 0,4% del PBI se erosionaría. Incertidumbre: el material no informa la magnitud de la diferencia ni su composición, y no permite saber si noviembre fue un episodio aislado o el inicio de una tendencia.\",\"variables\":[\"Variación interanual real del gasto primario frente a la de los ingresos en diciembre\",\"Resultado financiero acumulado del año al cierre de diciembre, medido en % del PBI\",\"Monto de intereses de deuda pagados mensualmente y su peso en el resultado financiero\"],\"limites\":\"El análisis se apoya solo en dos titulares y extractos breves, sin cifras de ingresos, gasto primario ni detalle de las partidas mencionadas por Infobae.\"}",
+  "uso": {
+    "entrada": 2290,
+    "salida": 887
+  },
+  "dia": "2026-12-17",
+  "modo": "arg",
+  "etapa": "informe",
+  "costo_usd": 0.01345,
+  "corpus": [
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "El Gobierno obtuvo superávit fiscal en noviembre y acumula un saldo positivo de 0,4% del PBI en el año",
+      "link": "https://www.lanacion.com.ar/economia/el-gobierno-obtuvo-superavit-en-noviembre-y-acumula-un-saldo-positivo-de-04-del-pbi-en-el-ano-nid17122026/",
+      "fecha": "2026-12-17T16:57:50+00:00",
+      "resumen": "El resultado financiero estuvo condicionado por el pago de casi $2 billones en intereses de la deuda; a diferencia de octubre, el gasto primario creció por encima de los ingresos"
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "El Gobierno volvió a tener superávit fiscal en noviembre",
+      "link": "https://www.infobae.com/economia/2026/12/17/el-gobierno-volvio-a-tener-superavit-fiscal-en-noviembre/",
+      "fecha": "2026-12-17T17:11:14+00:00",
+      "resumen": "El Sector Público Nacional (SPN) arrojó un saldo positivo en las cuentas luego del pago de los intereses de la deuda en el anteúltimo mes del año. Por dónde pasó la motosierra y para qué abrió la bill"
+    }
+  ]
+}

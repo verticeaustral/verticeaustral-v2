@@ -1,0 +1,383 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"La Cámara de Representantes de EE. UU. votó para anular el veto de Trump a la ley que obliga a publicar nuevos archivos del caso Epstein, y envió la medida al Senado.\",\"ids\":[\"F10\",\"F19\",\"F32\"]}",
+  "uso": {
+    "entrada": 5828,
+    "salida": 602
+  },
+  "dia": "2026-12-17",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.000884,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+      "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+      "fecha": "2026-12-16T23:18:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Witnessing a Russia-Ukraine Prisoner Swap",
+      "link": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+      "fecha": "2026-12-17T17:02:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+      "fecha": "2026-12-17T12:09:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+      "fecha": "2026-12-17T15:03:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
+      "fecha": "2026-12-17T15:00:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+      "fecha": "2026-12-17T15:31:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Iran War Pushed Global Coal Use to a Record High",
+      "link": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+      "fecha": "2026-12-17T06:00:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Russia and Ukraine Swap Record Number of POWs",
+      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+      "fecha": "2026-12-17T02:52:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
+      "link": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+      "fecha": "2026-12-16T22:23:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
+      "fecha": "2026-12-17T16:04:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
+      "fecha": "2026-12-17T15:03:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+      "link": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+      "fecha": "2026-12-17T02:54:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+      "link": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+      "fecha": "2026-12-17T17:09:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "Christmas at the Supreme Court Has Not Always Been Merry",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/the-docket-supreme-court-christmas.html",
+      "fecha": "2026-12-17T17:08:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
+      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
+      "fecha": "2026-12-17T17:01:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
+      "link": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
+      "fecha": "2026-12-17T17:00:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+      "link": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+      "fecha": "2026-12-17T04:40:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "fecha": "2026-12-16T20:48:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "US House votes to override Trump’s veto of Epstein bill in bid to make it law without his approval",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
+      "fecha": "2026-12-17T17:02:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "House overrides Trump’s veto of Epstein bill – live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "fecha": "2026-12-17T16:56:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Republican lawyer group is behind push to install Trump-aligned judges",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/republican-push-trump-aligned-judges",
+      "fecha": "2026-12-17T15:42:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+      "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+      "fecha": "2026-12-17T14:54:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "Israel approves new settlement expansion in occupied West Bank",
+      "link": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+      "fecha": "2026-12-16T19:45:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+      "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "fecha": "2026-12-17T13:24:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+      "link": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "fecha": "2026-12-16T20:19:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+      "fecha": "2026-12-17T16:36:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+      "fecha": "2026-12-17T16:52:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "Paul Ince charged with assaulting a police officer and motoring offences",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
+      "fecha": "2026-12-17T16:47:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
+      "link": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+      "fecha": "2026-12-17T16:38:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "El País",
+      "titulo": "Videoanálisis | ¿Hubo conflicto de interés y Trump se benefició del G-20?",
+      "link": "https://elpais.com/us/2026-12-17/videoanalisis-hubo-conflicto-de-interes-y-trump-se-beneficio-del-g-20.html",
+      "fecha": "2026-12-17T14:55:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "El País",
+      "titulo": "La destrucción de la fábrica serbia de explosivos reaviva el debate sobre la influencia de Putin en los Balcanes",
+      "link": "https://elpais.com/internacional/2026-12-17/la-destruccion-de-la-fabrica-serbia-de-explosivos-reaviva-el-debate-sobre-la-influencia-de-putin-en-los-balcanes.html",
+      "fecha": "2026-12-17T04:40:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "La Cámara de Representantes de EE UU respalda anular el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+      "link": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+      "fecha": "2026-12-17T15:47:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
+      "link": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
+      "fecha": "2026-12-17T14:17:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Finlandia acusa a Rusia de intentar secuestrar cuentas de Signal de sus funcionarios",
+      "link": "https://elpais.com/internacional/2026-12-17/finlandia-acusa-a-rusia-de-intentar-secuestrar-cuentas-de-signal-de-sus-funcionarios.html",
+      "fecha": "2026-12-17T14:12:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Trump vetoes bill to force release of Epstein files minutes before it was set to become law",
+      "link": "https://english.elpais.com/usa/2026-12-17/trump-vetoes-bill-to-force-release-of-epstein-files-minutes-before-it-was-set-to-become-law.html",
+      "fecha": "2026-12-17T12:33:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "Una supuesta operación de sabotaje contra Rusia desata una crisis entre el Kremlin y el Gobierno de Países Bajos",
+      "link": "https://elpais.com/internacional/2026-12-17/una-supuesta-operacion-de-pirateo-digital-contra-rusia-desata-una-crisis-entre-el-kremlin-y-el-gobierno-de-paises-bajos.html",
+      "fecha": "2026-12-17T10:05:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "El presentador Jimmy Kimmel agradece a Trump su renovación: “Sin usted, ahora mismo estaría en casa disfrutando de la vida”",
+      "link": "https://elpais.com/television/2026-12-17/el-presentador-jimmy-kimmel-agradece-a-trump-su-renovacion-sin-usted-ahora-mismo-estaria-en-casa-disfrutando-de-la-vida.html",
+      "fecha": "2026-12-17T08:46:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "Un paso hacia la libertad en Venezuela",
+      "link": "https://elpais.com/opinion/2026-12-17/un-paso-hacia-la-libertad-en-venezuela.html",
+      "fecha": "2026-12-17T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Israel después de Netanyahu",
+      "link": "https://elpais.com/opinion/2026-12-17/israel-despues-de-netanyahu.html",
+      "fecha": "2026-12-17T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "Repsol se alía con las indias Reliance y ONGC Videsh para reactivar las operaciones petroleras en Venezuela",
+      "link": "https://elpais.com/america/2026-12-16/repsol-se-alia-con-las-indias-reliance-y-ongc-videsh-para-reactivar-operaciones-en-venezuela.html",
+      "fecha": "2026-12-16T18:53:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "Gafas de sol y rebeldía: cinco momentos del paso de Lula por el G-20",
+      "link": "https://elpais.com/us/2026-12-17/gafas-de-sol-y-rebeldia-cinco-momentos-del-paso-de-lula-por-el-g-20.html",
+      "fecha": "2026-12-17T13:33:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
+      "link": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
+      "fecha": "2026-12-17T17:08:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "Última hora de la actualidad política, en directo | Termina tras 80 minutos la reunión entre los equipos del Gobierno, PP y Vox para el traspaso de poderes",
+      "link": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+      "fecha": "2026-12-17T17:06:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "Detenido el exciclista Óscar Freire por agredir a su exmujer y a otra persona",
+      "link": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html",
+      "fecha": "2026-12-17T17:03:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’",
+      "link": "https://english.elpais.com/usa/2026-12-17/us-commerce-secretary-says-that-alice-huang-nvidia-ceos-mistress-will-be-charged-very-soon.html",
+      "fecha": "2026-12-17T16:40:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "El País",
+      "titulo": "Un tribunal vuelve a denegar la salida de la cárcel al padre de Asunta",
+      "link": "https://elpais.com/espana/2026-12-17/un-tribunal-vuelve-a-denegar-la-salida-de-la-carcel-al-padre-de-asunta.html",
+      "fecha": "2026-12-17T16:39:10+00:00",
+      "resumen": ""
+    }
+  ]
+}

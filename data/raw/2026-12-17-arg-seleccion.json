@@ -1,0 +1,351 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"El Sector Público Nacional registró superávit fiscal en noviembre, tras el pago de intereses de la deuda, y acumula un saldo positivo de 0,4% del PBI en el año.\",\"ids\":[\"F20\",\"F33\"]}",
+  "uso": {
+    "entrada": 6267,
+    "salida": 767
+  },
+  "dia": "2026-12-17",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.00101,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "El Senado aprobó nuevos pliegos judiciales y el Gobierno completa casilleros claves en la Justicia Electoral",
+      "link": "https://www.clarin.com/politica/senado-aprobo-nuevos-pliegos-judiciales-gobierno-completa-casilleros-claves-justicia-electoral_0_pVtGTUw6ol.html",
+      "fecha": "2026-12-17T16:17:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Diputados convirtió en ley el nuevo régimen de biocombustibles: se elevan los cortes obligatorios y el Gobierno deja de fijar los precios",
+      "link": "https://www.clarin.com/rural/diputados-convirtio-ley-nuevo-regimen-biocombustibles-elevan-cortes-obligatorios-gobierno-deja-fijar-precios_0_bHzHnxbXtd.html",
+      "fecha": "2026-12-17T10:55:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "\"Aires de cambio\": El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
+      "link": "https://www.clarin.com/economia/aires-cambio-banco-central-renovo-historico-cartel-entrada-nueva-carta-organica_0_MS7LZRUwtu.html",
+      "fecha": "2026-12-17T16:24:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Milei hablará en un foro empresarial en Miami, donde también se presentará Donald Trump",
+      "link": "https://www.clarin.com/politica/milei-hablara-foro-empresarial-miami-presentara-donald-trump_0_sQKg6xlgdy.html",
+      "fecha": "2026-12-17T15:16:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Buscan que la Corte Suprema intervenga en el caso $LIBRA para evitar que se cierre la investigación por el criptoescándalo",
+      "link": "https://www.clarin.com/politica/buscan-corte-suprema-intervenga-caso-libra-evitar-cierre-investigacion-criptoescandalo_0_Jazdqhrzjt.html",
+      "fecha": "2026-12-17T16:03:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "El Gobierno busca reemplazar a varios embajadores con empresarios y dirigentes de confianza",
+      "link": "https://www.clarin.com/politica/gobierno-busca-reemplazar-varios-embajadores-empresarios-dirigentes-confianza_0_iDfs9yLT4O.html",
+      "fecha": "2026-12-17T14:37:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "AySA pasará el martes a manos privadas y los nuevos dueños pagarán al Gobierno US$ 340 millones",
+      "link": "https://www.clarin.com/economia/aysa-cambia-manos-nombre-hoy-llamara-compania-aguas-plata_0_OsOMSNtOQo.html",
+      "fecha": "2026-12-17T13:48:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "El fracaso de la no repitencia en Provincia: una reforma mal diseñada que terminó en colapso en las aulas",
+      "link": "https://www.clarin.com/sociedad/fracaso-repitencia-provincia-reforma-mal-disenada-termino-colapso-aulas_0_rLiLFAZdTr.html",
+      "fecha": "2026-12-17T09:01:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Secretario de Comercio de EEUU niega haber sido \"blando\" en materia de seguridad nacional en caso Nvidia",
+      "link": "https://www.clarin.com/estados-unidos/secretario-de-comercio-de-eeuu-niega-haber-sido-blando-en-materia-de-seguridad-nacional-en-caso-nvidia_0_lQRI1lfyOk.html",
+      "fecha": "2026-12-17T16:00:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Paro del lunes 21: ATE marchará a Aeroparque y amenaza con bloquear aeropuertos internacionales",
+      "link": "https://www.clarin.com/politica/paro-lunes-21-ate-marchara-aeroparque-amenaza-bloquear-aeropuertos-internacionales_0_Yax5EwDzbs.html",
+      "fecha": "2026-12-17T15:48:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "Un fallo judicial en Mar del Plata ordenó actualizarle casi 50% los haberes a un jubilado",
+      "link": "https://www.clarin.com/economia/fallo-judicial-mar-plata-ordeno-actualizarle-50-haberes-jubilado_0_6gv99Gh6QH.html",
+      "fecha": "2026-12-17T14:09:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Estados Unidos registra por primera vez en décadas más salidas que llegadas de migrantes",
+      "link": "https://www.clarin.com/estados-unidos/estados-unidos-registra-por-primera-vez-en-decadas-mas-salidas-que-llegadas-de-migrantes_0_wZAWnNjKdd.html",
+      "fecha": "2026-12-17T16:20:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Crimen de Ramiro Sosa en San Fernando: 18 disparos, dos tiradores detenidos y otro prófugo",
+      "link": "https://www.clarin.com/policiales/crimen-ramiro-sosa-san-fernando-18-disparos-tiradores-detenidos-profugo_0_lGVvPLzZTi.html",
+      "fecha": "2026-12-17T16:18:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "El auto de Cross Car diseñado y fabricado en Argentina que recibió un reconocimiento de la FIA",
+      "link": "https://www.clarin.com/deportes/auto-cross-car-disenado-fabricado-argentina-recibio-reconocimiento-fia_0_63T9NYfyDg.html",
+      "fecha": "2026-12-17T16:15:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "La Nación",
+      "titulo": "Megasesión en el Senado: el Gobierno busca aprobar el presupuesto 2027, el Súper RIGI y la Ley de Hojarasca",
+      "link": "https://www.lanacion.com.ar/politica/megasesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-el-super-rigi-y-la-ley-de-nid17122026/",
+      "fecha": "2026-12-17T16:16:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "La Nación",
+      "titulo": "Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/",
+      "fecha": "2026-12-17T16:45:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 17 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid17122026/",
+      "fecha": "2026-12-17T16:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "El FMI reclamó la actualización del IPC y una ley para fortalecer la independencia del Indec",
+      "link": "https://www.lanacion.com.ar/economia/el-fmi-reclamo-la-actualizacion-del-ipc-y-una-ley-para-fortalecer-la-independencia-del-indec-nid17122026/",
+      "fecha": "2026-12-17T14:25:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "Ficha Limpia: los dirigentes y exfuncionarios que no podrán ser candidatos en 2027 tras la sanción de la reforma electoral",
+      "link": "https://www.lanacion.com.ar/politica/ficha-limpia-los-dirigentes-y-exfuncionarios-que-no-podran-ser-candidatos-en-2027-tras-la-sancion-de-nid17122026/",
+      "fecha": "2026-12-17T17:01:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "El Gobierno obtuvo superávit fiscal en noviembre y acumula un saldo positivo de 0,4% del PBI en el año",
+      "link": "https://www.lanacion.com.ar/economia/el-gobierno-obtuvo-superavit-en-noviembre-y-acumula-un-saldo-positivo-de-04-del-pbi-en-el-ano-nid17122026/",
+      "fecha": "2026-12-17T16:57:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "El gobierno porteño recuperó cinco departamentos usurpados a metros donde está presa Cristina Kirchner",
+      "link": "https://www.lanacion.com.ar/politica/el-gobierno-porteno-recupero-cinco-departamentos-usurpados-a-metros-donde-esta-presa-cristina-nid17122026/",
+      "fecha": "2026-12-17T16:11:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Burnham anunció que Gran Bretaña eliminará su histórica Cámara de los Lores y la reemplazará por un Senado",
+      "link": "https://www.lanacion.com.ar/el-mundo/burnham-anuncio-que-gran-bretana-eliminara-su-historica-camara-de-los-lores-y-la-reemplazara-por-un-nid17122026/",
+      "fecha": "2026-12-17T15:02:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "Adolfo Cambiaso contó cómo nació su vínculo con Milei y aseguró que ayudó en la clonación de sus perros",
+      "link": "https://www.lanacion.com.ar/politica/adolfo-cambiaso-conto-como-nacio-su-vinculo-con-milei-y-aseguro-que-ayudo-en-la-clonacion-de-sus-nid17122026/",
+      "fecha": "2026-12-17T14:49:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Javier Milei será orador en un foro en Miami en el que dos horas antes se presentará Trump",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-sera-orador-en-un-foro-en-miami-en-el-que-dos-horas-antes-se-presentara-trump-nid17122026/",
+      "fecha": "2026-12-17T14:43:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Ley Malvinas: sin menciones al Reino Unido, con retoques que todavía generan resistencia y la sombra de Santiago Caputo",
+      "link": "https://www.lanacion.com.ar/politica/ley-malvinas-sin-menciones-al-reino-unido-con-retoques-que-todavia-generan-resistencia-y-la-sombra-nid17122026/",
+      "fecha": "2026-12-17T16:21:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "Por amplia mayoría, la Cámara baja de EE.UU. desafía a Trump y anula su polémico veto a la ley sobre el caso Epstein",
+      "link": "https://www.lanacion.com.ar/estados-unidos/por-amplia-mayoria-la-camara-baja-de-eeuu-desafia-a-trump-y-anula-su-polemico-veto-a-la-ley-sobre-el-nid17122026/",
+      "fecha": "2026-12-17T16:08:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Una causa por drogas puso al descubierto el vínculo de un funcionario judicial con una banda narco",
+      "link": "https://www.lanacion.com.ar/seguridad/una-causa-por-drogas-puso-al-descubierto-el-vinculo-de-un-funcionario-judicial-con-una-banda-narco-nid17122026/",
+      "fecha": "2026-12-17T17:06:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "Mamdani busca eliminar el permiso para un oficio con 41% de latinos: “Son el corazón de nuestros vecindarios”",
+      "link": "https://www.lanacion.com.ar/estados-unidos/nueva-york/mamdani-busca-eliminar-el-permiso-para-un-oficio-con-41-de-latinos-son-el-corazon-de-nuestros-nid16122026/",
+      "fecha": "2026-12-17T17:04:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "Conrado Estol recomienda mantenerse en movimiento en la vejez: qué beneficios tiene y cómo empezar",
+      "link": "https://www.lanacion.com.ar/sociedad/conrado-estol-recomienda-mantenerse-en-movimiento-en-la-vejez-que-beneficios-tiene-y-como-empezar-nid17122026/",
+      "fecha": "2026-12-17T17:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "La Nación",
+      "titulo": "Colesterol: qué hacer si tenés niveles altos y cuáles pueden ser los efectos adversos del tratamiento más efectivo",
+      "link": "https://www.lanacion.com.ar/sociedad/colesterol-que-hacer-si-tenes-niveles-altos-y-cuales-pueden-ser-los-efectos-adversos-del-tratamiento-nid17122026/",
+      "fecha": "2026-12-17T17:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "Infobae",
+      "titulo": "El Banco Central cambió el cartel de su hall central con el mandato de la nueva Carta Orgánica",
+      "link": "https://www.infobae.com/economia/2026/12/17/el-banco-central-cambio-el-cartel-de-su-hall-central-con-el-mandato-de-la-nueva-carta-organica/",
+      "fecha": "2026-12-17T17:09:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "Aluvión en Huancavelica: Gobierno despliega equipo de rescate y envia más de dos toneladas de ayuda humanitaria",
+      "link": "https://www.infobae.com/peru/2026/12/17/aluvion-en-huancavelica-gobierno-despliega-equipo-de-rescate-y-envia-mas-de-dos-toneladas-de-ayuda-humanitaria/",
+      "fecha": "2026-12-17T16:45:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "El Gobierno volvió a tener superávit fiscal en noviembre",
+      "link": "https://www.infobae.com/economia/2026/12/17/el-gobierno-volvio-a-tener-superavit-fiscal-en-noviembre/",
+      "fecha": "2026-12-17T17:11:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "Dimite el ministro de Trabajo de Chile por diferencias con el Gobierno de Kast y una tasa de paro del 10%",
+      "link": "https://www.infobae.com/america/agencias/2026/12/17/dimite-el-ministro-de-trabajo-de-chile-por-diferencias-con-el-gobierno-de-kast-y-una-tasa-de-paro-del-10/",
+      "fecha": "2026-12-17T17:01:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Dólar hoy en México: cotización de apertura del 17 de diciembre",
+      "link": "https://www.infobae.com/mexico/2026/12/17/dolar-hoy-en-mexico-cotizacion-de-apertura-del-17-de-diciembre/",
+      "fecha": "2026-12-17T16:58:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "El Gobierno de la República Dominicana intervendrá 350 escuelas durante las vacaciones navideñas para corregir riesgos estructurales",
+      "link": "https://www.infobae.com/republica-dominicana/2026/12/17/el-gobierno-de-la-republica-dominicana-intervendra-350-escuelas-durante-las-vacaciones-navidenas-para-corregir-riesgos-estructurales/",
+      "fecha": "2026-12-17T16:43:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "A 25 años de la crisis de 2001, Ramón Puerta recordó la caída de De la Rúa y advirtió sobre la fragmentación política actual",
+      "link": "https://www.infobae.com/politica/2026/12/17/a-25-anos-de-la-crisis-de-2001-ramon-puerta-recordo-la-caida-de-de-la-rua-y-advirtio-sobre-la-fragmentacion-politica-actual/",
+      "fecha": "2026-12-17T17:05:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "Caputo aclaró que el swap con EEUU es solo para el tipo de cambio y negocian otro mecanismo para la recompra de deuda",
+      "link": "https://www.infobae.com/economia/2026/12/17/caputo-aclaro-que-el-swap-con-eeuu-es-solo-para-el-tipo-de-cambio-y-que-negocian-otro-mecanismo-para-la-recompra-de-deuda/",
+      "fecha": "2026-12-17T17:05:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Posibles restos de niños, grilletes de alambre y al menos 12 cuerpos: el hallazgo en fosa clandestina de Chihuahua l VIDEO",
+      "link": "https://www.infobae.com/mexico/2026/12/17/posibles-restos-de-ninos-grilletes-de-alambre-y-al-menos-12-cuerpos-el-hallazgo-en-fosa-clandestina-de-chihuahua-l-video/",
+      "fecha": "2026-12-17T17:10:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "Sin acuerdo en aranceles ni agenda definida: especialista de la UNAM critica la participación de Sheinbaum en el G20",
+      "link": "https://www.infobae.com/mexico/2026/12/17/sin-acuerdo-en-aranceles-ni-agenda-definida-especialista-de-la-unam-critica-la-participacion-de-sheinbaum-en-el-g20/",
+      "fecha": "2026-12-17T17:10:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "Cruz Azul llega hasta la rosca de Reyes: panadería de CDMX crea edición especial con Costalitos y conejos",
+      "link": "https://www.infobae.com/mexico/deportes/2026/12/17/cruz-azul-llega-hasta-la-rosca-de-reyes-panaderia-de-cdmx-crea-edicion-especial-con-costalitos-y-conejos/",
+      "fecha": "2026-12-17T17:10:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "Infobae",
+      "titulo": "Investigan si asesinato de Vicente Landín en Baja California es por su activismo: denunciaba extracción ilegal de arena",
+      "link": "https://www.infobae.com/mexico/2026/12/17/investigan-si-asesinato-de-vicente-landin-en-baja-california-es-por-su-activismo-denunciaba-extraccion-ilegal-de-arena/",
+      "fecha": "2026-12-17T17:09:58+00:00",
+      "resumen": ""
+    }
+  ]
+}

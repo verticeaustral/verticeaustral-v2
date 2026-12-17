@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-17-intl",
+  "fecha": "2026-12-17",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "La Cámara de Representantes de EE. UU. votó para anular el veto de Trump a la ley que obliga a publicar nuevos archivos del caso Epstein, y envió la medida al Senado.",
+  "generado": "2026-12-17T17:14:36.294388+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "La Cámara anula el veto de Trump sobre los archivos Epstein y traslada la decisión al Senado",
+    "bajada": "Con el voto de la Cámara de Representantes, la ley de transparencia sobre el caso Epstein pasa a una segunda instancia donde se define si entra en vigor sin la firma presidencial.",
+    "reconstruccion": "Según los tres medios, la Cámara de Representantes de EE. UU. votó el jueves por anular el veto de Donald Trump a una ley que obliga a publicar más archivos sobre Jeffrey Epstein. El Guardian la nombra Epstein Files Transparency Act II y habla de un veto de último momento. La medida pasa ahora al Senado, que debe decidir si la convierte en ley sin aprobación presidencial.",
+    "lectura_estrategica": "Interpretación: el voto muestra que la transparencia sobre Epstein reúne suficiente respaldo en la Cámara para desafiar al Ejecutivo, y el costo político de sostener el veto parece recaer sobre Trump. El resultado depende del Senado, que puede definir si la ley entra en vigor. Hipótesis: la amenaza de bloquear la ley repetidamente tiene poco alcance práctico si el Congreso supera el veto. Incertidumbre: el material no informa composición ni posiciones de los senadores.",
+    "limites": "La muestra son tres titulares con extractos breves, sin cifras del voto, texto de la ley ni posiciones del Senado, por lo que no permite evaluar el desenlace ni el contenido de los archivos.",
+    "medios": [
+      {
+        "id": "F10",
+        "encuadre": "Formato explicativo (\"What to Know\"). Presenta el voto como paso procesal hacia un posible override y fija el rol del Senado. Lenguaje neutro: \"decision to block\", \"sex offender\"; no incluye valoraciones sobre los actores."
+      },
+      {
+        "id": "F19",
+        "encuadre": "Habla de \"last-minute veto\"; el marco es de pulseada institucional."
+      },
+      {
+        "id": "F32",
+        "encuadre": "Pone el foco en la crítica legislativa: los legisladores \"cargan contra\" el presidente por \"dificultar\" la divulgación. Describe a Epstein como financiero y habla de una \"red de abusos sexuales\"; el marco es de confrontación política."
+      }
+    ],
+    "variables": [
+      "Fecha y resultado de la votación en el Senado sobre la anulación del veto",
+      "Cantidad de senadores republicanos que voten a favor de anular el veto",
+      "Publicación efectiva de nuevos archivos y eventuales acciones del Ejecutivo para demorarla"
+    ],
+    "palabras": 342
+  },
+  "fuentes": [
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
+      "fecha": "2026-12-17T16:04:51+00:00"
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "US House votes to override Trump’s veto of Epstein bill in bid to make it law without his approval",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
+      "fecha": "2026-12-17T17:02:28+00:00"
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "La Cámara de Representantes de EE UU respalda anular el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+      "link": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+      "fecha": "2026-12-17T15:47:29+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [
+    "encuadre F19: oración eliminada por cita sin respaldo en el material"
+  ],
+  "uso": {
+    "usd": 0.015538,
+    "tokens": {
+      "entrada": 8240,
+      "salida": 1585
+    }
+  }
+}
