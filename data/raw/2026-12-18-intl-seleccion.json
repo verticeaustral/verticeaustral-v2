@@ -1,0 +1,399 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"El Congreso de Estados Unidos anula el veto de Trump a la ley que obliga a publicar los archivos de Epstein, y el Departamento de Justicia (Todd Blanche) anuncia que los impugnará judicialmente.\",\"ids\":[\"F11\",\"F22\",\"F45\"]}",
+  "uso": {
+    "entrada": 6322,
+    "salida": 659
+  },
+  "dia": "2026-12-18",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.000962,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+      "link": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+      "fecha": "2026-12-17T17:33:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+      "fecha": "2026-12-17T17:17:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Witnessing a Russia-Ukraine Prisoner Swap",
+      "link": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+      "fecha": "2026-12-17T17:02:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+      "fecha": "2026-12-17T22:05:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "Here’s How the United States Is Ruling Venezuela",
+      "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
+      "fecha": "2026-12-17T22:17:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+      "fecha": "2026-12-18T05:01:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
+      "fecha": "2026-12-18T04:44:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage",
+      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html",
+      "fecha": "2026-12-17T21:05:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "How Polluters Have Gone Unpunished Under Trump",
+      "link": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
+      "fecha": "2026-12-17T20:22:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
+      "link": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
+      "fecha": "2026-12-17T19:10:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html",
+      "fecha": "2026-12-17T18:37:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Fed Vote on Bank Rules Shows Trump’s Influence",
+      "link": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+      "fecha": "2026-12-18T16:35:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "Live Updates: Mourners Gather at Liang Jiecai’s Funeral as Mamdani and Hochul Speak",
+      "link": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral",
+      "fecha": "2026-12-18T16:42:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
+      "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
+      "fecha": "2026-12-18T16:35:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
+      "link": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+      "fecha": "2026-12-18T16:34:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+      "fecha": "2026-12-18T16:34:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+      "link": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "fecha": "2026-12-18T03:33:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "fecha": "2026-12-17T21:58:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+      "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "fecha": "2026-12-18T13:22:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+      "fecha": "2026-12-18T05:00:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+      "link": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+      "fecha": "2026-12-18T13:06:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response",
+      "fecha": "2026-12-18T11:43:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "Insults hurled by Boris Johnson at Andy Burnham do nothing to help Ukraine. What might is a bit of realism | Simon Jenkins",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/18/boris-johnson-andy-burnham-ukraine-g20-russia",
+      "fecha": "2026-12-18T10:00:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+      "fecha": "2026-12-17T19:15:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "fecha": "2026-12-18T16:06:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "fecha": "2026-12-18T11:17:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+      "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+      "fecha": "2026-12-18T10:14:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "Two Iranian men jailed for spying on UK-based journalists",
+      "link": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "fecha": "2026-12-18T01:34:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "‘I sent 10-year plan to the king in advance,’ says Burnham – UK politics live",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+      "fecha": "2026-12-18T16:39:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "The Guardian",
+      "titulo": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+      "fecha": "2026-12-18T16:32:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "The Guardian",
+      "titulo": "Martin Rowson on King Charles’s intervention on the House of Lords – cartoon",
+      "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/18/martin-rowson-king-charles-house-of-lords-cartoon",
+      "fecha": "2026-12-18T16:22:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "The Guardian",
+      "titulo": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+      "fecha": "2026-12-18T16:16:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "The Guardian",
+      "titulo": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
+      "link": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
+      "fecha": "2026-12-18T16:07:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Un nuevo bombardeo contra el puente de Crimea, esencial para Rusia, interrumpe durante unas horas el paso de trenes",
+      "link": "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html",
+      "fecha": "2026-12-18T12:01:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Milei regresa de Estados Unidos con el apoyo financiero de Trump para la campaña electoral",
+      "link": "https://elpais.com/argentina/2026-12-18/milei-regresa-de-estados-unidos-con-el-apoyo-financiero-de-trump-para-la-campana-electoral.html",
+      "fecha": "2026-12-18T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "Consumo amplía la alerta sanitaria por la presencia de semillas tóxicas en un pollo envasado, en pimienta rosa y en una mezcla de Brasil",
+      "link": "https://elpais.com/sociedad/2026-12-18/consumo-amplia-la-alerta-sanitaria-por-la-presencia-de-semillas-toxicas-en-un-pollo-envasado-en-pimienta-rosa-y-en-una-mezcla-de-brasil.html",
+      "fecha": "2026-12-18T16:00:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "‘Chinamaxxing’: Is the West’s perception of China changing?",
+      "link": "https://english.elpais.com/culture/2026-12-18/chinamaxxing-is-the-wests-perception-of-china-changing.html",
+      "fecha": "2026-12-18T11:52:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "Rusia extiende sus sabotajes en Europa con más de un centenar de ataques desde que comenzó la guerra, según un informe",
+      "link": "https://elpais.com/internacional/2026-12-18/rusia-extiende-sus-sabotajes-en-europa-con-mas-de-un-centenar-de-ataques-desde-que-comenzo-la-guerra-segun-un-informe.html",
+      "fecha": "2026-12-18T10:22:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Igber Marín Chaparro: “La Fuerza Armada de Venezuela está fracturada”",
+      "link": "https://elpais.com/america/2026-12-18/igber-marin-chaparro-la-fuerza-armada-de-venezuela-esta-fracturada.html",
+      "fecha": "2026-12-18T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "El nuevo CEO no logra salvar a Nike, que decepciona con sus beneficios por la caída récord de ventas en China",
+      "link": "https://cincodias.elpais.com/companias/2026-12-18/el-nuevo-ceo-no-logra-salvar-a-nike-y-decepciona-con-sus-beneficios-por-la-caida-record-de-ventas-en-china.html",
+      "fecha": "2026-12-18T07:55:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "‘Chinamaxxing’: ¿Está cambiando la percepción que Occidente tiene de China?",
+      "link": "https://elpais.com/ideas/2026-12-18/chinamaxxing-esta-cambiando-la-percepcion-que-occidente-tiene-de-china.html",
+      "fecha": "2026-12-18T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "Trump dice que sería “genial” que Rubio y Vance se postularan juntos a la Casa Blanca",
+      "link": "https://elpais.com/us/2026-12-17/trump-dice-que-seria-genial-que-rubio-y-vance-se-postularan-juntos-a-la-casa-blanca.html",
+      "fecha": "2026-12-17T22:18:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "Los dos jefes de la inteligencia chavista señalados por torturas resisten en el Gobierno de Delcy Rodríguez en Venezuela",
+      "link": "https://elpais.com/america/2026-12-17/los-dos-jefes-de-la-inteligencia-chavista-senalados-por-torturas-resisten-en-el-gobierno-de-delcy-rodriguez-en-venezuela.html",
+      "fecha": "2026-12-17T18:06:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "Alemania amplía las competencias de sus servicios de inteligencia",
+      "link": "https://elpais.com/internacional/2026-12-18/alemania-amplia-las-competencias-de-sus-servicios-de-inteligencia.html",
+      "fecha": "2026-12-18T16:10:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "FBI documents and key interviews: the secrets still concealed within the Epstein Files",
+      "link": "https://english.elpais.com/usa/2026-12-18/fbi-documents-and-key-interviews-the-secrets-still-concealed-within-the-epstein-files.html",
+      "fecha": "2026-12-18T10:46:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "El País",
+      "titulo": "Anticorrupción pide 43 años de cárcel al cuñado de Rita Barberá y 20 al que fuera su número 2 por varios delitos",
+      "link": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/anticorrucion-pide-43-anos-de-carcel-al-cunado-de-rita-barera-y-20-al-que-fuera-su-numero-2-por-varios-delitos.html",
+      "fecha": "2026-12-18T16:32:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F47",
+      "portal": "El País",
+      "titulo": "Dimite la directora de la entidad que canceló una obra sobre Lorca en Valladolid y cerró un espacio de arte moderno en Segovia",
+      "link": "https://elpais.com/cultura/2026-12-18/dimite-la-directora-de-la-entidad-que-cancelo-una-obra-sobre-lorca-en-valladolid-y-cerro-un-espacio-de-arte-moderno-en-segovia.html",
+      "fecha": "2026-12-18T16:07:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F48",
+      "portal": "El País",
+      "titulo": "Dieciséis muertos, siete de ellos menores, en el peor naufragio de migrantes del año en Lampedusa",
+      "link": "https://elpais.com/internacional/2026-12-18/mas-de-una-decena-de-muertos-seis-de-ellos-menores-en-el-peor-naufragio-de-migrantes-del-ano-en-lampedusa.html",
+      "fecha": "2026-12-18T15:59:45+00:00",
+      "resumen": ""
+    }
+  ]
+}

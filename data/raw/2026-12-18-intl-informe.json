@@ -1,0 +1,39 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Anulado el veto sobre los archivos Epstein, la disputa pasa a los tribunales\",\"bajada\":\"El Congreso se impuso a Trump, pero el Departamento de Justicia anuncia una impugnación que puede demorar la publicación de los documentos.\",\"reconstruccion\":\"Según el material, el Congreso de Estados Unidos anuló el veto de Trump a la ley que obliga a publicar los archivos de Epstein; The Guardian dice que Cámara y Senado actuaron unidos. Todd Blanche, del Departamento de Justicia, había prometido el 17 de diciembre combatirla en tribunales si el veto caía, y la tilda de \\\"flagrantemente inconstitucional\\\". El País consigna que unos 200.000 documentos siguen redactados o retenidos.\",\"medios\":[{\"id\":\"F11\",\"encuadre\":\"Titular condicional, previo a la votación: Blanche \\\"promete pelear\\\" en tribunales. El extracto amplía el foco y presenta el caso como la primera de muchas disputas legales entre la administración y el Congreso entrante.\"},{\"id\":\"F22\",\"encuadre\":\"Personaliza la derrota en Trump con términos como \\\"humillado\\\" y \\\"último intento extraordinario\\\". Destaca la unión de ambas cámaras y recoge la calificación de Blanche de \\\"flagrantemente inconstitucional\\\", con la respuesta legal como amenaza.\"},{\"id\":\"F45\",\"encuadre\":\"Pone el acento en el contenido y no en la pugna: documentos del FBI, entrevistas clave y \\\"secretos\\\" aún ocultos. Cuantifica unos 200.000 documentos pendientes y menciona el veto como un intento fallido.\"}],\"lectura_estrategica\":\"Interpretación: la anulación del veto no cierra el asunto, porque el Ejecutivo conserva el control de la ejecución, es decir, qué se publica y cuánto se redacta. Al impugnar, el Departamento de Justicia puede trasladar el conflicto a un terreno donde el tiempo juega a su favor. Hipótesis: la amenaza judicial también funciona como señal hacia el Congreso entrante. Hay incertidumbre sobre el fundamento jurídico y el calendario, que el material no detalla.\",\"variables\":[\"Presentación efectiva de una demanda del Departamento de Justicia y su fundamento constitucional\",\"Plazos y volumen de documentos publicados frente a los cerca de 200.000 retenidos\",\"Nuevos choques entre el Departamento de Justicia y el Congreso entrante por leyes que le imponen acciones\"],\"limites\":\"El análisis se apoya solo en tres titulares y extractos, uno anterior a la anulación, sin acceso al texto de la ley ni al contenido completo de las notas.\"}",
+  "uso": {
+    "entrada": 2427,
+    "salida": 1977
+  },
+  "dia": "2026-12-18",
+  "modo": "intl",
+  "etapa": "informe",
+  "costo_usd": 0.024624,
+  "corpus": [
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html",
+      "fecha": "2026-12-17T18:37:05+00:00",
+      "resumen": "Such a battle could be the first of many legal fights between the Trump administration and the incoming Congress over legislative efforts to limit or require specific actions by the Justice Department"
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response",
+      "fecha": "2026-12-18T11:43:37+00:00",
+      "resumen": "Todd Blanche claims new Epstein bill ‘blatantly unconstitutional’ as House and Senate unite to overrule president. Plus, the curious case of the woman who shows signs of hibernation Don’t already get "
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "FBI documents and key interviews: the secrets still concealed within the Epstein Files",
+      "link": "https://english.elpais.com/usa/2026-12-18/fbi-documents-and-key-interviews-the-secrets-still-concealed-within-the-epstein-files.html",
+      "fecha": "2026-12-18T10:46:55+00:00",
+      "resumen": "Around 200,000 documents are still redacted or held back. President Trump has unsuccessfully tried to veto a new bill demanding the release of this material"
+    }
+  ]
+}

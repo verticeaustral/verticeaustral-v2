@@ -1,0 +1,31 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Paquete bomba en la torre de YPF: del hecho policial a la preocupación por activos energéticos\",\"bajada\":\"Ambos medios tratan el mismo episodio en la sede de YPF; uno fija el hecho y el sospechoso, el otro lo inscribe en una serie de amenazas a enclaves energéticos.\",\"reconstruccion\":\"Según el material, un paquete bomba dirigido al CEO de YPF, Horacio Marín, fue hallado en el edificio central de la petrolera y desactivado por el Departamento Escuadrón Antibombas de la Policía de la Ciudad. El episodio ocurrió el día anterior a la publicación, la empresa emitió un comunicado y hay un sospechoso. Infobae añade intimidaciones previas en otros enclaves energéticos, como la Refinería de La Plata, y una prevista mayor coordinación entre inteligencia, seguridad nacional y áreas energéticas.\",\"medios\":[{\"id\":\"F19\",\"encuadre\":\"Titular factual y procedimental: la policía desactivó el artefacto y el destinatario era Marín. El extracto menciona el comunicado de la empresa, la intervención antibombas y la existencia de un sospechoso, sin valoraciones ni contexto adicional.\"},{\"id\":\"F36\",\"encuadre\":\"Abre con una cita de preocupación y habla de \\\"intento de atentado\\\" y \\\"alarmas en Casa Rosada\\\". Presenta el hecho como parte de amenazas a activos estratégicos, con intimidaciones previas y coordinación estatal prevista.\"}],\"lectura_estrategica\":\"Interpretación: el hecho pasa de un delito contra un directivo a un problema de protección de infraestructura energética si se confirma la serie de amenazas que menciona Infobae. Ese cambio de categoría puede empujar al Gobierno a coordinar organismos y a priorizar seguridad en refinerías y sedes. Hipótesis: la identidad y el móvil del sospechoso definirán el rumbo. Un móvil personal o aislado reduciría la lectura sistémica; un vínculo con las otras intimidaciones la reforzaría. La incertidumbre es alta porque el material no informa motivos ni conexiones probadas.\",\"variables\":[\"Identidad, imputación y móvil del sospechoso, y si se lo vincula con las amenazas previas\",\"Anuncio formal de coordinación entre inteligencia, seguridad nacional y empresas energéticas\",\"Nuevas amenazas o refuerzos de seguridad en la Refinería de La Plata y otras instalaciones\"],\"limites\":\"Solo se dispone de un titular y un extracto por medio, sin detalles de la investigación, del sospechoso ni de las amenazas previas, por lo que no se puede evaluar su alcance.\"}",
+  "uso": {
+    "entrada": 2333,
+    "salida": 966
+  },
+  "dia": "2026-12-18",
+  "modo": "arg",
+  "etapa": "informe",
+  "costo_usd": 0.014326,
+  "corpus": [
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "La policía desactivó un paquete bomba en el edificio central de YPF: estaba dirigido a Horacio Marín",
+      "link": "https://www.lanacion.com.ar/seguridad/la-policia-desactivo-un-paquete-bomba-en-el-edificio-central-de-ypf-nid18122026/",
+      "fecha": "2026-12-18T16:41:56+00:00",
+      "resumen": "La empresa petrolera publicó un comunicado sobre el episodio ocurrido ayer; intervino el Departamento Escuadrón Antibombas de la Policía de la Ciudad para desactivar el explosivo; hay un sospechoso"
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "“Estamos preocupados”: el intento de atentado en YPF activó las alarmas en Casa Rosada por las amenazas a los activos estratégicos",
+      "link": "https://www.infobae.com/politica/2026/12/18/estamos-preocupados-el-intento-de-atentado-en-ypf-activo-las-alarmas-en-casa-rosada-por-las-amenazas-a-los-activos-estrategicos/",
+      "fecha": "2026-12-18T16:13:09+00:00",
+      "resumen": "Al episodio ocurrido ayer en la torre de la petrolera se le suman intimidaciones previas en otros enclaves energéticos, como la Refinería de La Plata. En Balcarce 50 se prevé mayor coordinación entre "
+    }
+  ]
+}

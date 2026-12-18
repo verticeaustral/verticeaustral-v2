@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-17",
-  "ejecutado": "2026-12-17T17:14:36.294388+00:00",
+  "fecha": "2026-12-18",
+  "ejecutado": "2026-12-18T16:49:16.598003+00:00",
   "modos": {
     "arg": {
       "estado": "publicado",
@@ -33,7 +33,7 @@
           "portal": "La Nación",
           "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/",
           "ok": true,
-          "n": 88
+          "n": 82
         },
         {
           "portal": "Infobae",
@@ -50,31 +50,31 @@
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
           "ok": true,
-          "n": 13
+          "n": 22
         },
         {
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
           "ok": true,
-          "n": 34
+          "n": 29
         },
         {
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
           "ok": true,
-          "n": 25
+          "n": 21
         },
         {
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
           "ok": true,
-          "n": 26
+          "n": 30
         },
         {
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/Americas.xml",
           "ok": true,
-          "n": 9
+          "n": 5
         },
         {
           "portal": "The Guardian",
@@ -86,7 +86,7 @@
           "portal": "The Guardian",
           "url": "https://www.theguardian.com/politics/rss",
           "ok": true,
-          "n": 14
+          "n": 19
         },
         {
           "portal": "The Guardian",
@@ -98,25 +98,25 @@
           "portal": "The Guardian",
           "url": "https://www.theguardian.com/world/americas/rss",
           "ok": true,
-          "n": 6
+          "n": 5
         },
         {
           "portal": "El País",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
           "ok": true,
-          "n": 119
+          "n": 112
         },
         {
           "portal": "El País",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
           "ok": true,
-          "n": 14
+          "n": 12
         },
         {
           "portal": "El País",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
           "ok": true,
-          "n": 85
+          "n": 77
         }
       ]
     }

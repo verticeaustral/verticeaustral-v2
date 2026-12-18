@@ -1,0 +1,375 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Un paquete bomba fue hallado y desactivado en el edificio central de YPF, dirigido al CEO Horacio Marín, con un sospechoso identificado.\",\"ids\":[\"F19\",\"F36\"]}",
+  "uso": {
+    "entrada": 6565,
+    "salida": 276
+  },
+  "dia": "2026-12-18",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.000794,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "La oposición le dará los votos al Gobierno para que el Presupuesto se convierta en ley tras el acuerdo con las universidades",
+      "link": "https://www.clarin.com/politica/oposicion-dara-votos-gobierno-presupuesto-convierta-ley-acuerdo-universidades_0_hSPqsZ4Sls.html",
+      "fecha": "2026-12-18T10:01:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Karina Milei celebra los triunfos del Gobierno y arma actos mientras cruje el vínculo con Santiago Caputo",
+      "link": "https://www.clarin.com/politica/semana-redonda-karina-milei-quiere-celebrar-cruje-vinculo-santiago-caputo_0_pvXbJmeOOS.html",
+      "fecha": "2026-12-18T10:01:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Traspié de Milei con Trump: el Senado dilata la aprobación del acuerdo comercial con Estados Unidos",
+      "link": "https://www.clarin.com/politica/traspie-milei-trump-senado-dilata-aprobacion-acuerdo-comercial-estados-unidos_0_cDO4yRZhKc.html",
+      "fecha": "2026-12-18T05:56:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Milei, EN VIVO: el Presidente vuelve hoy al país para supervisar el avance por el Congreso del acuerdo comercial con EE.UU.",
+      "link": "https://www.clarin.com/politica/milei-vivo-presidente-vuelve-hoy-pais-supervisar-avance-congreso-acuerdo-comercial-eeuu_0_F4oDYGpzRn.html",
+      "fecha": "2026-12-18T12:02:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Con cambios, el Senado destrabó el Súper RIGI pero el proyecto vuelve a Diputados",
+      "link": "https://www.clarin.com/politica/cambios-senado-destrabo-super-rigi-proyecto-vuelve-diputados_0_217CB444zz.html",
+      "fecha": "2026-12-18T04:06:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Universidades: con la sanción del Presupuesto 2027, los salarios docentes deberán recomponerse un 34% en enero",
+      "link": "https://www.clarin.com/politica/universidades-sancion-presupuesto-2027-salarios-docentes-deberan-recomponerse-34-enero_0_Ad5V7uFlsN.html",
+      "fecha": "2026-12-18T10:31:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "El Senado distinguió al diario Democracia de Junín",
+      "link": "https://www.clarin.com/sociedad/senado-distinguio-diario-democracia-junin_0_1jNobBVYFW.html",
+      "fecha": "2026-12-18T15:11:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "En plena madrugada, la Legislatura aprobó el presupuesto de Kicillof",
+      "link": "https://www.clarin.com/politica/plena-madrugada-legislatura-aprobo-presupuesto-kicillof_0_r9vO3wWM8p.html",
+      "fecha": "2026-12-18T13:42:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Finalmente, el oficialismo del Senado sancionó la Ley Hojarasca que deroga una batería de normas obsoletas",
+      "link": "https://www.clarin.com/politica/finalmente-oficialismo-senado-sanciono-ley-hojarasca-deroga-bateria-normas-obsoletas_0_Yycmt5RXRw.html",
+      "fecha": "2026-12-18T05:31:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Bailarinas + 50 y las zapatillas que no se cuelgan",
+      "link": "https://www.clarin.com/opinion/bailarinas-50-zapatillas-cuelgan_0_i9ScpHLV1W.html",
+      "fecha": "2026-12-18T15:55:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "Más poderosa que cualquier país europeo: así es la flota aérea de 250 cazas que unen los países nórdicos frente a Rusia",
+      "link": "https://www.clarin.com/mundo/poderosa-cualquier-pais-europeo-flota-aerea-250-cazas-unen-paises-nordicos-frente-rusia_0_nOUUn9SEny.html",
+      "fecha": "2026-12-18T15:53:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Vietnam habilitó nuevos frigoríficos argentinos para exportar carne bovina y aviar",
+      "link": "https://www.clarin.com/rural/vietnam-habilito-nuevos-frigorificos-argentinos-exportar-carne-bovina-aviar_0_M58ILGjDBX.html",
+      "fecha": "2026-12-18T15:50:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Congresista republicana pide a Marco Rubio quitar restricción de visas a Cuba y Venezuela",
+      "link": "https://www.clarin.com/estados-unidos/congresista-republicana-pide-a-marco-rubio-quitar-restriccion-de-visas-a-cuba-y-venezuela_0_1xFrKkBVQJ.html",
+      "fecha": "2026-12-18T15:50:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "El nuevo subte F: cómo será la obra, cuando empieza y qué pasará con las dos expropiaciones más polémicas",
+      "link": "https://www.clarin.com/ciudades/nuevo-subte-f-obra-empieza-pasara-expropiaciones-polemicas_0_bKytZYt0wB.html",
+      "fecha": "2026-12-18T15:47:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "La Nación",
+      "titulo": "Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, dijo el Presidente",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-defender-la-propiedad-es-terminar-con-la-inflacion-dijo-el-nid18122026/",
+      "fecha": "2026-12-18T16:40:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 18 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid18122026/",
+      "fecha": "2026-12-18T16:40:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "Mundial de rugby 2035: World Rugby visitó estadios, el Gobierno apoya y Argentina confía en su candidatura",
+      "link": "https://www.lanacion.com.ar/deportes/rugby/mundial-de-rugby-2035-world-rugby-visito-estadios-el-gobierno-apoya-y-argentina-confia-en-su-nid18122026/",
+      "fecha": "2026-12-18T13:49:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Más de un año de espera: una entidad del campo reclamó al Gobierno que complete el Consejo Directivo del INTA",
+      "link": "https://www.lanacion.com.ar/economia/campo/mas-de-un-ano-de-espera-una-entidad-del-campo-reclamo-al-gobierno-que-complete-el-consejo-directivo-nid18122026/",
+      "fecha": "2026-12-18T16:45:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "La policía desactivó un paquete bomba en el edificio central de YPF: estaba dirigido a Horacio Marín",
+      "link": "https://www.lanacion.com.ar/seguridad/la-policia-desactivo-un-paquete-bomba-en-el-edificio-central-de-ypf-nid18122026/",
+      "fecha": "2026-12-18T16:41:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "Cuándo es la entrevista de Pedro Rosemblat a Javier Milei: las últimas versiones sobre el encuentro",
+      "link": "https://www.lanacion.com.ar/politica/cuando-es-la-entrevista-de-pedro-rosemblat-a-javier-milei-las-ultimas-versiones-sobre-el-encuentro-nid18122026/",
+      "fecha": "2026-12-18T16:34:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "La apuesta de Mindlin por la urea: un crédito récord, gas de Vaca Muerta y un negocio que pesará tanto como el petróleo",
+      "link": "https://www.lanacion.com.ar/economia/la-apuesta-de-mindlin-por-la-urea-un-credito-record-gas-de-vaca-muerta-y-un-negocio-que-pesara-tanto-nid18122026/",
+      "fecha": "2026-12-18T16:31:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "El Gobierno presentó el nuevo registro automotor online con arancel reducido",
+      "link": "https://www.lanacion.com.ar/autos/el-gobierno-presento-el-nuevo-registro-automotor-online-con-arancel-reducido-nid18122026/",
+      "fecha": "2026-12-18T15:56:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "Martín Llaryora apura una reforma electoral en Córdoba y genera el rechazo de la oposición",
+      "link": "https://www.lanacion.com.ar/politica/martin-llaryora-apura-una-reforma-electoral-en-cordoba-y-genera-el-rechazo-de-la-oposicion-nid18122026/",
+      "fecha": "2026-12-18T14:39:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Los mejores regalos de Navidad 2026 según el presupuesto: opciones desde $10.000 a más de $50.000",
+      "link": "https://www.lanacion.com.ar/tecnologia/los-mejores-regalos-de-navidad-2026-segun-el-presupuesto-opciones-desde-10000-a-mas-de-50000-nid18122026/",
+      "fecha": "2026-12-18T14:32:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Juan Antonio Lázara renunció al directorio del Fondo Nacional de las Artes por “destratos” y “falta de libertad”",
+      "link": "https://www.lanacion.com.ar/cultura/juan-antonio-lazara-renuncio-al-directorio-del-fondo-nacional-de-las-artes-por-destratos-y-falta-de-nid18122026/",
+      "fecha": "2026-12-18T16:19:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "Polémica por el anuncio de Burnham sobre la Cámara de los Lores: la inusual intervención del Rey y nuevos detalles del plan",
+      "link": "https://www.lanacion.com.ar/el-mundo/polemica-por-el-anuncio-de-burnham-sobre-la-camara-de-los-lores-la-inusual-intervencion-del-rey-y-nid18122026/",
+      "fecha": "2026-12-18T15:48:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Cómo fue la compleja cirugía que permitió salvar la vida de una niña de 10 años con un tumor en la cabeza",
+      "link": "https://www.lanacion.com.ar/sociedad/como-fue-la-compleja-cirugia-que-permitio-salvar-la-vida-de-una-nina-de-10-anos-con-un-tumor-en-la-nid18122026/",
+      "fecha": "2026-12-18T16:46:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "Daniel López Rosetti y el balance de fin de año: “La vida es la administración del saldo, lo que tenemos por delante”",
+      "link": "https://www.lanacion.com.ar/sociedad/daniel-lopez-rosetti-y-el-balance-de-fin-de-ano-la-vida-es-la-administracion-del-saldo-lo-que-nid17122026/",
+      "fecha": "2026-12-18T16:46:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "Gabriel Rolón reflexiona sobre lo que perdemos del presente cuando nos aferramos al pasado",
+      "link": "https://www.lanacion.com.ar/sociedad/gabriel-rolon-reflexiona-sobre-lo-que-perdemos-del-presente-cuando-nos-aferramos-al-pasado-nid17122026/",
+      "fecha": "2026-12-18T16:46:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "La Nación",
+      "titulo": "Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud",
+      "link": "https://www.lanacion.com.ar/sociedad/como-actuan-los-edulcorantes-en-el-cuerpo-y-que-efectos-pueden-tener-en-la-salud-nid15122026/",
+      "fecha": "2026-12-18T16:46:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "La Nación",
+      "titulo": "Pronóstico del tiempo: hasta cuándo seguirá el calor intenso en AMBA, según el SMN",
+      "link": "https://www.lanacion.com.ar/sociedad/cuando-sera-el-dia-mas-caluroso-de-la-semana-en-amba-segun-el-smn-nid17122026/",
+      "fecha": "2026-12-18T16:46:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "MTPE pide que traslado de feriados se debata en ampliación de legislatura del Congreso",
+      "link": "https://www.infobae.com/peru/2026/12/18/mtpe-pide-que-traslado-de-feriados-se-debata-en-ampliacion-de-legislatura-del-congreso/",
+      "fecha": "2026-12-18T16:40:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "Aprobación de la ley de Rescate Económico en el Senado causó opiniones divididas: facultades especiales al presidente De la Espriella desataron polémica",
+      "link": "https://www.infobae.com/colombia/2026/12/18/aprobacion-de-la-ley-de-rescate-economico-en-el-senado-causo-opiniones-divididas-facultades-especiales-al-presidente-de-la-espriella-desataron-polemica/",
+      "fecha": "2026-12-18T16:46:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "Transferencias de autos y motos usadas 100% remotas y digitales: cómo funcionará la nueva plataforma que lanzó el Gobierno",
+      "link": "https://www.infobae.com/economia/2026/12/18/transferencias-de-autos-usados-100-remotas-y-digitales-como-funcionara-la-nueva-plataforma-que-lanzo-el-gobierno/",
+      "fecha": "2026-12-18T16:39:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "El euro cae más y cierra la octava semana consecutiva de depreciación frente al dólar",
+      "link": "https://www.infobae.com/america/agencias/2026/12/18/el-euro-cae-mas-y-cierra-la-octava-semana-consecutiva-de-depreciacion-frente-al-dolar/",
+      "fecha": "2026-12-18T16:33:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "“Estamos preocupados”: el intento de atentado en YPF activó las alarmas en Casa Rosada por las amenazas a los activos estratégicos",
+      "link": "https://www.infobae.com/politica/2026/12/18/estamos-preocupados-el-intento-de-atentado-en-ypf-activo-las-alarmas-en-casa-rosada-por-las-amenazas-a-los-activos-estrategicos/",
+      "fecha": "2026-12-18T16:13:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "Gobierno de Guatemala reconoce que la crisis por El Niño carece de precedentes en 76 años y afecta a 570.000 familias y daña 300.000 hectáreas",
+      "link": "https://www.infobae.com/guatemala/2026/10/17/gobierno-de-guatemala-reconoce-que-la-crisis-por-el-nino-carece-de-precedentes-en-76-anos-y-afecta-a-570000-familias-y-dana-300000-hectareas/",
+      "fecha": "2026-12-18T16:11:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "La Policía de la Ciudad mañana celebrará sus diez con un desfile en Palermo: los cortes de calle previstos",
+      "link": "https://www.infobae.com/sociedad/2026/12/18/la-policia-de-la-ciudad-manana-celebrara-sus-diez-con-un-desfile-en-palermo-los-cortes-de-calle-previstos/",
+      "fecha": "2026-12-18T16:45:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Newsom avanzará con la conmutación de 166 penas de muerte en California mientras espera el fallo del tribunal",
+      "link": "https://www.infobae.com/estados-unidos/2026/12/18/newsom-avanzara-con-la-conmutacion-de-166-penas-de-muerte-en-california-mientras-espera-el-fallo-del-tribunal/",
+      "fecha": "2026-12-18T16:41:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "ONG piden mayor transparencia en el proceso de liberación de los presos políticos en Venezuela",
+      "link": "https://www.infobae.com/venezuela/2026/12/18/ong-piden-mayor-transparencia-en-el-proceso-de-liberacion-de-los-presos-politicos-en-venezuela/",
+      "fecha": "2026-12-18T16:32:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "Kentucky confirmó la cadena perpetua de Brooks Houck por la muerte de Crystal Rogers, aunque nunca hallaron su cuerpo",
+      "link": "https://www.infobae.com/estados-unidos/2026/12/18/kentucky-confirmo-la-cadena-perpetua-de-brooks-houck-por-la-muerte-de-crystal-rogers-aunque-nunca-hallaron-su-cuerpo/",
+      "fecha": "2026-12-18T16:13:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "Infobae",
+      "titulo": "Fiscalía procesa a empresa del funicular de Lisboa en el que murieron 16 personas en 2025",
+      "link": "https://www.infobae.com/america/agencias/2026/12/18/fiscalia-procesa-a-empresa-del-funicular-de-lisboa-en-el-que-murieron-16-personas-en-2025/",
+      "fecha": "2026-12-18T16:46:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "Infobae",
+      "titulo": "Comandante Twin convierte su cierre de año en La Riviera en el estreno de su nueva gira de salas y repertorio",
+      "link": "https://www.infobae.com/america/agencias/2026/12/18/comandante-twin-convierte-su-cierre-de-ano-en-la-riviera-en-el-estreno-de-su-nueva-gira-de-salas-y-repertorio/",
+      "fecha": "2026-12-18T16:46:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "Infobae",
+      "titulo": "México registra un 51 % más de presuntas vulneraciones contra migrantes en 2025",
+      "link": "https://www.infobae.com/america/agencias/2026/12/18/mexico-registra-un-51-mas-de-presuntas-vulneraciones-contra-migrantes-en-2025/",
+      "fecha": "2026-12-18T16:46:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "Infobae",
+      "titulo": "La ACdP invita a recuperar el sentido de la Navidad: \"¿Otro año montando una fiesta por su cumpleaños sin invitarle?\"",
+      "link": "https://www.infobae.com/america/agencias/2026/12/18/la-acdp-invita-a-recuperar-el-sentido-de-la-navidad-otro-ano-montando-una-fiesta-por-su-cumpleanos-sin-invitarle/",
+      "fecha": "2026-12-18T16:46:13+00:00",
+      "resumen": ""
+    }
+  ]
+}
