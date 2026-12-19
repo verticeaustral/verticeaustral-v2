@@ -1,0 +1,407 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Trump se reunió con el presidente surcoreano Lee Jae Myung, dijo que prevé reunirse con el líder norcoreano Kim Jong-un 'el año que viene en algún momento' y presionó para que Corea del Sur aumente su gasto en defensa o retirará sus tropas.\",\"ids\":[\"F7\",\"F23\",\"F36\"]}",
+  "uso": {
+    "entrada": 6081,
+    "salida": 392
+  },
+  "dia": "2026-12-19",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.000804,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
+      "fecha": "2026-12-19T00:01:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+      "fecha": "2026-12-19T00:58:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+      "fecha": "2026-12-18T23:41:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Who Should Have Stopped Nvidia Chips From Reaching China?",
+      "link": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
+      "fecha": "2026-12-18T17:42:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
+      "fecha": "2026-12-19T10:01:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+      "fecha": "2026-12-19T05:26:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+      "fecha": "2026-12-19T01:48:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "A Lame-Duck Trump Faces a Changing World",
+      "link": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html",
+      "fecha": "2026-12-19T12:00:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "Trump Is Scrooged",
+      "link": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html",
+      "fecha": "2026-12-19T12:00:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+      "link": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
+      "fecha": "2026-12-19T02:20:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
+      "fecha": "2026-12-18T21:20:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Fed Vote on Bank Rules Shows Trump’s Influence",
+      "link": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+      "fecha": "2026-12-18T20:49:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+      "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+      "fecha": "2026-12-19T15:37:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
+      "fecha": "2026-12-19T15:34:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "Holiday Catalogs Don’t Have Prices. Why?",
+      "link": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "fecha": "2026-12-19T15:23:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing",
+      "link": "https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html",
+      "fecha": "2026-12-19T15:06:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "New York Times",
+      "titulo": "An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death",
+      "link": "https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html",
+      "fecha": "2026-12-19T14:48:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Miliband warns US against renewing hostilities against Iran",
+      "link": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+      "fecha": "2026-12-18T17:17:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "fecha": "2026-12-19T05:00:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+      "link": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+      "fecha": "2026-12-18T17:51:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+      "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "fecha": "2026-12-19T15:44:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
+      "link": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
+      "fecha": "2026-12-19T13:00:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "fecha": "2026-12-19T01:17:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+      "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "fecha": "2026-12-18T19:13:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "‘Psychological torture’: the vulnerable, legal immigrants pulled into Trump’s chaotic third-country deportations",
+      "link": "https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations",
+      "fecha": "2026-12-19T12:00:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "fecha": "2026-12-19T06:49:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "fecha": "2026-12-19T02:55:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "Arizona becomes fastest growing supplier of guns trafficked to Mexico",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/arizona-guns-trafficking-mexico",
+      "fecha": "2026-12-18T20:58:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+      "link": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+      "fecha": "2026-12-18T17:00:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "The Guardian",
+      "titulo": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
+      "link": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
+      "fecha": "2026-12-19T15:30:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "The Guardian",
+      "titulo": "Thank God for Reform’s very white Christmas",
+      "link": "https://www.theguardian.com/politics/2026/dec/19/thank-god-reform-very-white-christmas",
+      "fecha": "2026-12-19T15:29:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "The Guardian",
+      "titulo": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+      "fecha": "2026-12-19T15:19:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "The Guardian",
+      "titulo": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+      "link": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+      "fecha": "2026-12-19T15:00:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "México, Brasil y Canadá, un nuevo eje progresista frente a Donald Trump",
+      "link": "https://elpais.com/america/2026-12-19/mexico-brasil-y-canada-un-nuevo-eje-progresista-frente-a-donald-trump.html",
+      "fecha": "2026-12-19T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Rumania acusa a Rusia de atacar tres buques en el mar Negro con drones lanzados desde Crimea",
+      "link": "https://elpais.com/internacional/2026-12-19/rumania-acusa-a-rusia-de-atacar-tres-buques-en-el-mar-negro-con-drones-lanzados-desde-crimea.html",
+      "fecha": "2026-12-19T11:45:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "Trump afirma que prevé reunirse con el líder norcoreano “el año que viene en algún momento”",
+      "link": "https://elpais.com/internacional/2026-12-19/trump-afirma-que-preve-reunirse-con-el-lider-norcoreano-el-ano-que-viene-en-algun-momento.html",
+      "fecha": "2026-12-19T08:53:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "Mascotas, los nuevos mimados en la China de los hijos únicos",
+      "link": "https://elpais.com/internacional/2026-12-19/mascotas-los-nuevos-mimados-en-la-china-de-los-hijos-unicos.html",
+      "fecha": "2026-12-19T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
+      "link": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
+      "fecha": "2026-12-19T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Brazil’s inequality paradox: A billionaire boom as poverty edges down",
+      "link": "https://english.elpais.com/international/2026-12-19/brazils-inequality-paradox-a-billionaire-boom-as-poverty-edges-down.html",
+      "fecha": "2026-12-19T04:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "The year Venezuela changed hands but remained in the dark",
+      "link": "https://english.elpais.com/international/2026-12-19/the-year-venezuela-changed-hands-but-remained-in-the-dark.html",
+      "fecha": "2026-12-19T04:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "La otra remigración",
+      "link": "https://elpais.com/opinion/2026-12-19/la-otra-remigracion.html",
+      "fecha": "2026-12-19T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "Woodward, un mite generacional",
+      "link": "https://elpais.com/quadern/literatura/2026-12-19/woodward-un-mite-generacional.html",
+      "fecha": "2026-12-19T10:06:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "Colette Delawalla, the scientist leading the impeachment effort against Kennedy: ‘I urge scientists in Spain to say no to fascism’",
+      "link": "https://english.elpais.com/science-tech/2026-12-19/colette-delawalla-the-scientist-leading-the-impeachment-effort-against-kennedy-i-urge-scientists-in-spain-to-say-no-to-fascism.html",
+      "fecha": "2026-12-19T04:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "EE UU golpea al sector financiero cubano con 11 sanciones en medio de la tensión por una posible intervención en la isla",
+      "link": "https://elpais.com/us/2026-12-18/ee-uu-golpea-al-sector-financiero-cubano-con-11-sanciones-en-medio-de-la-tension-por-una-posible-intervencion-en-la-isla.html",
+      "fecha": "2026-12-18T23:33:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "El Sevilla le pega una paliza al Racing",
+      "link": "https://elpais.com/deportes/futbol/2026-12-19/el-sevilla-le-pega-una-paliza-al-racing.html",
+      "fecha": "2026-12-19T15:35:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "El País",
+      "titulo": "El papa León XIV recibe en audiencia privada a Juan Carlos I",
+      "link": "https://elpais.com/espana/2026-12-19/el-papa-leon-xiv-recibe-en-audiencia-privada-a-juan-carlos-i.html",
+      "fecha": "2026-12-19T14:51:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F47",
+      "portal": "El País",
+      "titulo": "La Fiscalía brasileña denuncia al jugador del Betis Antony por agresiones y abusos psicológicos a su exnovia",
+      "link": "https://elpais.com/sociedad/2026-12-19/la-fiscalia-brasilena-denuncia-al-jugador-del-betis-antony-por-agresiones-y-abusos-psicologicos-a-su-exnovia.html",
+      "fecha": "2026-12-19T14:06:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F48",
+      "portal": "El País",
+      "titulo": "Dos presos protagonizan una fuga de película en Bélgica serrando barrotes y usando sábanas para huir",
+      "link": "https://elpais.com/internacional/2026-12-19/dos-presos-protagonizan-una-fuga-de-pelicula-en-belgica-serrando-barrotes-y-usando-sabanas-para-huir.html",
+      "fecha": "2026-12-19T13:11:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F49",
+      "portal": "El País",
+      "titulo": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
+      "link": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+      "fecha": "2026-12-19T12:53:39+00:00",
+      "resumen": ""
+    }
+  ]
+}

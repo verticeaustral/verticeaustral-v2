@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-19-intl",
+  "fecha": "2026-12-19",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "Trump se reunió con el presidente surcoreano Lee Jae Myung, dijo que prevé reunirse con el líder norcoreano Kim Jong-un 'el año que viene en algún momento' y presionó para que Corea del Sur aumente su gasto en defensa o retirará sus tropas.",
+  "generado": "2026-12-19T15:56:15.487447+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Trump liga la presencia militar en Corea del Sur al gasto en defensa y al comercio",
+    "bajada": "En Mar-a-Lago, Trump condicionó las tropas estadounidenses a más gasto de Seúl y habló de una futura reunión con Kim Jong-un.",
+    "reconstruccion": "Los tres medios describen la misma reunión entre Donald Trump y el presidente surcoreano Lee Jae Myung, realizada en Mar-a-Lago. Trump dijo que prevé reunirse con Kim Jong-un en algún momento del año próximo. Según los extractos, también amenazó con retirar tropas estadounidenses si Corea del Sur no gasta más en defensa. The Guardian agrega una condición comercial: que Seúl reduzca el déficit comercial de Estados Unidos.",
+    "lectura_estrategica": "Interpretación: Trump usa la garantía de seguridad como palanca de negociación y la vincula con gasto militar y comercio, de modo que Seúl enfrenta costos en dos frentes a la vez. La eventual reunión con Kim agrega incertidumbre sobre el lugar de Corea del Sur en esa mesa. Hipótesis: la amenaza busca concesiones económicas más que un retiro efectivo. Escenario: si Seúl ofrece compromisos concretos de gasto o compras, la presión debería moderarse; si no, podrían aparecer señales de reducción de efectivos.",
+    "limites": "El análisis se apoya solo en tres titulares y extractos, sin el texto completo ni citas textuales de Trump o Lee, por lo que no puede precisar el alcance de la amenaza ni las respuestas surcoreanas.",
+    "medios": [
+      {
+        "id": "F7",
+        "encuadre": "El titular pone en primer plano la reunión con Kim Jong-un 'sometime next year'. El extracto introduce la amenaza ('threatened') de retirar tropas si Seúl no gasta más en defensa, con lenguaje de presión."
+      },
+      {
+        "id": "F23",
+        "encuadre": "Prioriza la advertencia sobre las tropas, que se 'pulled' salvo que baje el déficit comercial. Es el único que liga la presencia militar al comercio, y deja la cita sobre Kim en el extracto."
+      },
+      {
+        "id": "F36",
+        "encuadre": "Encabeza con la reunión prevista con el líder norcoreano, citada entre comillas. El extracto señala que Trump 'presionó de nuevo' a Lee, lo que enmarca el reclamo como reiterado, y menciona el gasto en Defensa."
+      }
+    ],
+    "variables": [
+      "Anuncios de Seúl sobre aumento del presupuesto de defensa o compromisos de compras a Estados Unidos",
+      "Declaraciones oficiales o movimientos sobre el número de tropas estadounidenses en Corea del Sur",
+      "Confirmación de fecha, lugar o intermediarios para un encuentro entre Trump y Kim Jong-un"
+    ],
+    "palabras": 369
+  },
+  "fuentes": [
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+      "fecha": "2026-12-19T01:48:46+00:00"
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "fecha": "2026-12-19T01:17:07+00:00"
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "Trump afirma que prevé reunirse con el líder norcoreano “el año que viene en algún momento”",
+      "link": "https://elpais.com/internacional/2026-12-19/trump-afirma-que-preve-reunirse-con-el-lider-norcoreano-el-ano-que-viene-en-algun-momento.html",
+      "fecha": "2026-12-19T08:53:42+00:00"
+    }
+  ],
+  "avisos": [
+    "extensión 369 palabras (objetivo 350); se publica igual"
+  ],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.015894,
+    "tokens": {
+      "entrada": 8526,
+      "salida": 1412
+    }
+  }
+}

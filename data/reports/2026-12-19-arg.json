@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-19-arg",
+  "fecha": "2026-12-19",
+  "modo": "arg",
+  "version_editorial": 3,
+  "acontecimiento": "Acto en el Teatro El Picadero en el que intelectuales y referentes de distintos ámbitos cuestionaron los ataques del Gobierno a la prensa y respaldaron a Agustín Salvia.",
+  "generado": "2026-12-19T15:56:15.487447+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Un acto en El Picadero reúne apoyos transversales a Salvia y objeta el trato oficial a la prensa",
+    "bajada": "Dos medios describen el mismo acto, con adhesiones que superan las 1.700 según uno y las 1.900 según otro, y con matices de lenguaje sobre el origen de las críticas.",
+    "reconstruccion": "En el Teatro El Picadero se realizó un acto en el que referentes de distintos ámbitos cuestionaron los ataques del Gobierno a la prensa y respaldaron a Agustín Salvia. Clarín cuenta 16 referentes y más de 1.700 adhesiones; Infobae habla de más de 1.900 adhesiones de espacios políticos e ideológicos diversos y menciona la participación de Esteban Bullrich. Los titulares atribuyen los ataques al Gobierno y, en el caso de Infobae, a Javier Milei.",
+    "lectura_estrategica": "Interpretación: el acto busca mostrar que la defensa de Salvia y de la prensa reúne apoyos de distintos espacios, lo que reduce la posibilidad de leerlo como un reclamo de un solo sector. La referencia a la dictadura en Clarín y la mención directa al Presidente en Infobae marcan el conflicto como cuestión institucional. Hipótesis: si la convocatoria sigue sumando adherentes de campos diversos, el costo político de los cuestionamientos oficiales podría aumentar. Si el Gobierno responde, el tema seguirá en agenda. El material no permite saber cómo reaccionó.",
+    "limites": "La muestra son dos titulares con extractos breves, sin el contenido de los discursos ni el origen de los ataques ni la versión oficial, y las cifras de adhesiones difieren entre medios.",
+    "medios": [
+      {
+        "id": "F6",
+        "encuadre": "Habla de un grupo de intelectuales que criticó al Gobierno. Destaca el valor simbólico del teatro como escenario de resistencia cultural en la dictadura y usa el término hostigamiento. Cita 16 referentes y más de 1.700 adhesiones."
+      },
+      {
+        "id": "F26",
+        "encuadre": "Pone el foco en el respaldo a Salvia y en el repudio a ataques de Javier Milei, nombrado de forma directa. Subraya la pluralidad política e ideológica de más de 1.900 adhesiones y la emotiva participación de Esteban Bullrich."
+      }
+    ],
+    "variables": [
+      "Respuesta pública del Gobierno o de Milei al acto y a los firmantes",
+      "Evolución del número de adhesiones y diversidad política de los firmantes",
+      "Nuevos pronunciamientos de periodistas, universidades u organizaciones en apoyo a Salvia"
+    ],
+    "palabras": 354
+  },
+  "fuentes": [
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Un grupo de intelectuales criticó al Gobierno por los ataques a la prensa y a Agustín Salvia",
+      "link": "https://www.clarin.com/politica/grupo-intelectuales-critico-gobierno-ataques-prensa-agustin-salvia_0_d6CTffNom8.html",
+      "fecha": "2026-12-18T23:12:08+00:00"
+    },
+    {
+      "id": "F26",
+      "portal": "Infobae",
+      "titulo": "Intelectuales, periodistas y dirigentes de distintos sectores respaldaron a Agustín Salvia y repudiaron los ataques de Javier Milei",
+      "link": "https://www.infobae.com/politica/2026/12/19/intelectuales-periodistas-y-dirigentes-de-distintos-sectores-respaldaron-a-agustin-salvia-y-repudiaron-los-ataques-de-javier-milei/",
+      "fecha": "2026-12-19T15:39:32+00:00"
+    }
+  ],
+  "avisos": [
+    "extensión 354 palabras (objetivo 350); se publica igual"
+  ],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.015141,
+    "tokens": {
+      "entrada": 8197,
+      "salida": 1602
+    }
+  }
+}
