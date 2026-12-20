@@ -1,0 +1,311 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":false,\"acontecimiento\":\"\",\"ids\":[]}",
+  "uso": {
+    "entrada": 5432,
+    "salida": 717
+  },
+  "dia": "2026-12-20",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.000902,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "En el arranque del año electoral, Javier Milei autoriza cambios en la gestión y en la política del Gobierno",
+      "link": "https://www.clarin.com/politica/arranque-ano-electoral-javier-milei-autoriza-cambios-gestion-politica-gobierno_0_a61SnLWl6p.html",
+      "fecha": "2026-12-19T19:19:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "El Gobierno de Milei abre el juego a privados para construir un nuevo reactor nuclear",
+      "link": "https://www.clarin.com/economia/gobierno-milei-abre-juego-privados-construir-nuevo-reactor-nuclear_0_oY6afCcBqb.html",
+      "fecha": "2026-12-19T20:04:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Javier Milei, EN VIVO: con entrevistas y una cadena nacional, el Presidente encara una semana de alta exposición",
+      "link": "https://www.clarin.com/politica/javier-milei-vivo-entrevistas-cadena-nacional-presidente-encara-semana-alta-exposicion-mediatica_0_XfghTgxMCA.html",
+      "fecha": "2026-12-20T12:49:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "La nueva encuesta que llegó al Gobierno: mejores números para Karina y pronóstico muy optimista para 2027",
+      "link": "https://www.clarin.com/politica/nueva-encuesta-llego-gobierno-mejores-numeros-karina-pronostico-optimista-2027_0_jLmwGkVbzj.html",
+      "fecha": "2026-12-20T09:00:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Irán cerrará los organismos públicos el martes para ahorrar energía, reporta TV estatal",
+      "link": "https://www.clarin.com/estados-unidos/iran-cerrara-los-organismos-publicos-el-martes-para-ahorrar-energia-reporta-tv-estatal_0_2OFbbnicKh.html",
+      "fecha": "2026-12-20T14:30:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Mapa de las PASO: qué gobernadores las eliminan y cuáles aún dudan",
+      "link": "https://www.clarin.com/politica/mapa-paso-gobernadores-eliminan-dudan_0_dt22JhBEnI.html",
+      "fecha": "2026-12-19T21:56:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "La Ciudad intimó a los gremios de transporte para que cumplan con un servicio mínimo durante el cese de tareas de la CGT",
+      "link": "https://www.clarin.com/politica/ciudad-intimo-gremios-transporte-cumplan-servicio-minimo-cese-tareas-cgt_0_XOs7gp6vXo.html",
+      "fecha": "2026-12-20T14:55:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "Trump desclasificará un informe sobre \"fraude electoral\" en los comicios de medio mandato",
+      "link": "https://www.clarin.com/estados-unidos/trump-desclasificara-un-informe-sobre-fraude-electoral-en-los-comicios-de-medio-mandato_0_GBgnOx70RV.html",
+      "fecha": "2026-12-20T14:50:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Tras una violenta noche de protestas en Israel, Gadi Eisenkot le apuntó a la oposición: “No cederemos”",
+      "link": "https://www.clarin.com/mundo/violenta-noche-protestas-israel-gadi-eisenkot-apunto-oposicion-cederemos_0_szc5ajJ4vZ.html",
+      "fecha": "2026-12-20T13:56:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Los festejos de la Casa Rosada, la mano del tío Bessent y una alarma que ya suena",
+      "link": "https://www.clarin.com/politica/festejos-casa-rosada-mano-tio-bessent-alarma-suena_0_nXHLJAD1NR.html",
+      "fecha": "2026-12-20T03:10:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "Paramédicos usan autos y drones para llevar sangre vital a escenas de choques",
+      "link": "https://www.clarin.com/estados-unidos/paramedicos-usan-autos-y-drones-para-llevar-sangre-vital-a-escenas-de-choques_0_PoNeoQHavi.html",
+      "fecha": "2026-12-20T15:00:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Àlex Ferré, médico especialista en sueño: \"Hay que acostarse y levantarse a la misma hora, incluso durante los fines de semana, y dormir las horas que cada uno necesita, ya sean seis, siete, ocho o nueve\"",
+      "link": "https://www.clarin.com/internacional/alex-ferre-medico-especialista-sueno-acostarse-levantarse-misma-hora-incluso-fines-semana-dormir-horas-necesita_0_xT37VoUOhN.html",
+      "fecha": "2026-12-20T14:49:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Con más de 200 drones y misiles, Ucrania volvió a atacar el puente de Crimea",
+      "link": "https://www.clarin.com/mundo/200-drones-misiles-ucrania-volvio-atacar-puente-crimea_0_m3sMUv7AnH.html",
+      "fecha": "2026-12-20T14:36:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "La Nación",
+      "titulo": "Temporada de Capricornio: cómo aprovechar la energía del mes zodiacal según tu signo y tu ascendente",
+      "link": "https://www.lanacion.com.ar/horoscopo/temporada-de-capricornio-como-aprovechar-la-energia-del-mes-zodiacal-segun-tu-signo-y-tu-ascendente-nid20122026/",
+      "fecha": "2026-12-20T16:00:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "La Nación",
+      "titulo": "A cuánto abre el dólar el lunes 21 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-lunes-21-de-diciembre-nid19122026/",
+      "fecha": "2026-12-20T15:45:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "La Nación",
+      "titulo": "Ritondo dijo que si Pro llega a un acuerdo electoral con LLA, Lacunza no podrá ser candidato",
+      "link": "https://www.lanacion.com.ar/politica/ritondo-dijo-que-si-pro-llega-a-un-acuerdo-electoral-con-lla-lacunza-no-podra-ser-candidato-nid20122026/",
+      "fecha": "2026-12-20T14:25:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono",
+      "link": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-enero-2027-con-el-aumento-y-el-bono-nid16122026/",
+      "fecha": "2026-12-20T13:28:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "El impactante vestido que lució la mamá de Rodrigo De Paul para el casamiento de su hijo con Tini Stoessel",
+      "link": "https://www.lanacion.com.ar/espectaculos/una-reina-el-elegante-vestido-que-lucio-la-mama-de-rodrigo-de-paul-para-el-casamiento-de-su-hijo-con-nid20122026/",
+      "fecha": "2026-12-20T16:06:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlitas de la boda, minuto a minuto",
+      "link": "https://www.lanacion.com.ar/espectaculos/el-casamiento-de-tini-y-rodrigo-de-paul-en-vivo-invitados-las-mejores-fotos-y-las-perlitas-de-la-nid19122026/",
+      "fecha": "2026-12-20T16:01:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "Ucrania volvió a atacar el puente de Crimea con más de 200 drones y misiles",
+      "link": "https://www.lanacion.com.ar/el-mundo/ucrania-volvio-a-atacar-el-puente-de-crimea-con-mas-de-200-drones-y-misiles-nid20122026/",
+      "fecha": "2026-12-20T15:50:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedidos de asilo en EE.UU.",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/noticias-del-uscis-hoy-un-informe-revela-el-estancamiento-en-el-procesamiento-de-los-pedidos-de-nid20122026/",
+      "fecha": "2026-12-20T15:34:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "El enigmático mensaje de Martín Migueles a Wanda Nara que alimentó rumores de casamiento",
+      "link": "https://www.lanacion.com.ar/espectaculos/el-enigmatico-mensaje-de-martin-migueles-a-wanda-nara-que-alimento-rumores-de-casamiento-nid20122026/",
+      "fecha": "2026-12-20T15:19:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "Los llamativos looks de sus amigas, la revelación de Pampita y el posible mensaje detrás de la boda de Tini y De Paul",
+      "link": "https://www.lanacion.com.ar/espectaculos/los-llamativos-looks-de-sus-amigas-la-revelacion-de-pampita-y-el-posible-mensaje-detras-de-la-boda-nid20122026/",
+      "fecha": "2026-12-20T15:12:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Tras la derrota con River, la feroz crítica de Uvita Fernández para el DT de Belgrano",
+      "link": "https://www.lanacion.com.ar/deportes/futbol/belgrano/tras-la-derrota-con-river-la-feroz-critica-de-uvita-fernandez-para-el-dt-de-belgrano-nid20122026/",
+      "fecha": "2026-12-20T15:11:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Yanina Latorre reveló los detalles del casamiento de Tini y De Paul: cómo fue la entrada de los novios y el souvenir de los invitados",
+      "link": "https://www.lanacion.com.ar/espectaculos/yanina-latorre-revelo-los-detalles-del-casamiento-de-tini-y-de-paul-como-fue-la-entrada-de-los-nid20122026/",
+      "fecha": "2026-12-20T15:05:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "Infobae",
+      "titulo": "La baja de la inflación paga: disminuyó el porcentaje de la población que declara no llegar al 20 del mes con sus ingresos",
+      "link": "https://www.infobae.com/economia/2026/12/20/la-baja-de-la-inflacion-paga-disminuyo-el-porcentaje-de-la-poblacion-que-declara-no-llegar-al-20-del-mes-con-sus-ingresos/",
+      "fecha": "2026-12-20T14:47:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "Infobae",
+      "titulo": "Armengol se compromete a defender el legado del Gobierno de Sánchez y a hacer una oposición \"firme y contundente\"",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/20/armengol-se-compromete-a-defender-el-legado-del-gobierno-de-sanchez-y-a-hacer-una-oposicion-firme-y-contundente/",
+      "fecha": "2026-12-20T16:00:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "Infobae",
+      "titulo": "Partidos políticos en el Congreso se repartirán más de S/ 44 millones por financiamiento público solo en 2027",
+      "link": "https://www.infobae.com/peru/2026/12/20/partidos-politicos-en-el-congreso-se-repartiran-mas-de-s-44-millones-por-financiamiento-directo-solo-en-2027/",
+      "fecha": "2026-12-20T15:51:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "Infobae",
+      "titulo": "¿Fin de la estacionalidad de diciembre?: la inflación podría marcar su menor registro para ese mes en una década",
+      "link": "https://www.infobae.com/economia/2026/12/20/fin-de-la-estacionalidad-de-diciembre-la-inflacion-podria-marcar-su-menor-registro-para-ese-mes-en-una-decada/",
+      "fecha": "2026-12-20T14:50:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "Infobae",
+      "titulo": "MEF transfiere S/203,4 millones a la Reserva de Contingencia: Gobierno Nacional dejó S/156,1 millones sin usar",
+      "link": "https://www.infobae.com/peru/2026/12/20/mef-transfiere-s2034-millones-a-la-reserva-de-contingencia-gobierno-nacional-dejo-s1561-millones-sin-usar/",
+      "fecha": "2026-12-20T14:37:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "Infobae",
+      "titulo": "“No recuperaré a mi hija, la descuartizaron y se la comieron”: madre de Merari supo que estuvo en el Rancho Izaguirre",
+      "link": "https://www.infobae.com/mexico/2026/12/19/no-recuperare-a-mi-hija-la-descuartizaron-y-se-la-comieron-madre-de-merari-supo-que-estuvo-en-el-rancho-izaguirre/",
+      "fecha": "2026-12-20T16:02:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "La borrasca Diane comienza a alejarse este lunes pero deja diez comunidades en aviso por viento, lluvia, oleaje y nieve",
+      "link": "https://www.infobae.com/america/agencias/2026/12/20/la-borrasca-diane-comienza-a-alejarse-este-lunes-pero-deja-diez-comunidades-en-aviso-por-viento-lluvia-oleaje-y-nieve/",
+      "fecha": "2026-12-20T16:00:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "Partidos de hoy, domingo 20 de diciembre de 2026: programación, canales TV y resultados en vivo",
+      "link": "https://www.infobae.com/peru/deportes/2026/12/20/partidos-de-hoy-domingo-20-de-diciembre-de-2026-programacion-canales-tv-y-resultados-en-vivo/",
+      "fecha": "2026-12-20T16:00:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "El ministro de Deportes de Rusia compara a la UE con el Tercer Reich por las sanciones deportivas",
+      "link": "https://www.infobae.com/america/agencias/2026/12/20/el-ministro-de-deportes-de-rusia-compara-a-la-ue-con-el-tercer-reich-por-las-sanciones-deportivas/",
+      "fecha": "2026-12-20T16:00:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy domingo 20 de diciembre: corte preventivo en Florencia por el desfile del Día del Policía",
+      "link": "https://www.infobae.com/mexico/2026/12/20/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-domingo-20-de-diciembre/",
+      "fecha": "2026-12-20T16:00:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Alianza Lima vs Olva Latino EN VIVO HOY: punto a punto del partido por fecha 11 de la Liga Peruana de Vóley 2026-27",
+      "link": "https://www.infobae.com/peru/deportes/2026/12/20/alianza-lima-vs-olva-latino-en-vivo-hoy-punto-a-punto-partido-fecha-11-fase-1-liga-peruana-de-voley-2026-2027-resumen-resultado/",
+      "fecha": "2026-12-20T16:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "Deshumidificador DIY con cloruro de calcio para clósets fríos: cómo absorber medio litro de humedad y frenar el moho",
+      "link": "https://www.infobae.com/mexico/2026/12/20/deshumidificador-diy-con-cloruro-de-calcio-para-closets-frios-como-absorber-medio-litro-de-humedad-y-frenar-el-moho/",
+      "fecha": "2026-12-20T15:59:36+00:00",
+      "resumen": ""
+    }
+  ]
+}

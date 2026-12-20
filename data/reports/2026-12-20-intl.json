@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-20-intl",
+  "fecha": "2026-12-20",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "Ucrania lanza un ataque contra el puente de Kerch, que une Crimea con Rusia, con drones y misiles.",
+  "generado": "2026-12-20T16:11:48.106428+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Segundo ataque en tres días al puente de Kerch, con tensión ruso-europea",
+    "bajada": "Ucrania volvió a golpear el puente que une Crimea con Rusia, mientras Rusia bombardeó Zaporiyia y The Guardian vincula la jornada con incidentes en Europa.",
+    "reconstruccion": "Según The Guardian y El País, Ucrania atacó el domingo el puente de Kerch, que conecta Crimea, anexada por Rusia, con territorio ruso. El País cifra el ataque en más de 200 drones y misiles; The Guardian lo presenta como el segundo en tres días. El País informa además que el ejército ruso mató a cuatro personas e hirió a otras 65 en un bombardeo en Zaporiyia. The Guardian menciona una serie de incidentes en otros puntos de Europa.",
+    "lectura_estrategica": "Interpretación: atacar dos veces en tres días un nodo que conecta Crimea con Rusia sugiere un esfuerzo sostenido por presionar esa vía, y el volumen informado por El País apunta a saturar defensas (hipótesis). La restricción es que el material no informa daños ni estado operativo del puente. Rusia podría responder con más bombardeos sobre ciudades ucranianas, aunque los textos no establecen causalidad con Zaporiyia. La ampliación hacia Europa que sugiere The Guardian sigue abierta: depende de qué incidentes se confirmen y a quién se atribuyan.",
+    "limites": "La muestra son dos titulares con extractos truncados, sin datos sobre daños, atribución de los incidentes europeos ni versiones oficiales de las partes.",
+    "medios": [
+      {
+        "id": "F17",
+        "encuadre": "Destaca la repetición del ataque (segunda vez en tres días) y lo inscribe en una escalada regional: habla de tensiones Rusia-Europa e incidentes que indicarían una escalada pronunciada de la guerra más allá del frente."
+      },
+      {
+        "id": "F31",
+        "encuadre": "Titular factual centrado en la magnitud del ataque ucraniano (más de 200 drones y misiles). El extracto yuxtapone el costo civil de un bombardeo ruso en Zaporiyia: cuatro muertos y 65 heridos."
+      }
+    ],
+    "variables": [
+      "Estado operativo y tráfico del puente de Kerch tras los ataques",
+      "Nuevos ataques ucranianos contra Kerch en los días siguientes",
+      "Incidentes en Europa atribuidos a Rusia y respuestas oficiales europeas"
+    ],
+    "palabras": 322
+  },
+  "fuentes": [
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "link": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "fecha": "2026-12-20T15:28:15+00:00"
+    },
+    {
+      "id": "F31",
+      "portal": "El País",
+      "titulo": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+      "link": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html",
+      "fecha": "2026-12-20T15:22:45+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.029684,
+    "tokens": {
+      "entrada": 7934,
+      "salida": 3167
+    }
+  }
+}

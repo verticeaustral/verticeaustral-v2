@@ -1,0 +1,367 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Ucrania lanza un ataque contra el puente de Kerch, que une Crimea con Rusia, con drones y misiles.\",\"ids\":[\"F17\",\"F31\"]}",
+  "uso": {
+    "entrada": 5682,
+    "salida": 743
+  },
+  "dia": "2026-12-20",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.00094,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "fecha": "2026-12-20T10:00:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+      "fecha": "2026-12-20T03:37:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+      "fecha": "2026-12-19T17:14:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "fecha": "2026-12-19T18:17:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "Congress Approves Landmark College Sports Bill, Sending It to Trump",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+      "fecha": "2026-12-20T15:52:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "fecha": "2026-12-20T12:26:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+      "fecha": "2026-12-20T00:45:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Judge Orders Trump Administration to Restore Over $1 Billion in Federal Grants",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+      "fecha": "2026-12-19T22:55:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+      "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+      "fecha": "2026-12-20T08:53:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+      "link": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
+      "fecha": "2026-12-19T16:52:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+      "link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+      "fecha": "2026-12-20T11:34:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "10 Ways Science Is Under Siege",
+      "link": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+      "fecha": "2026-12-20T13:41:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+      "link": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+      "fecha": "2026-12-20T15:26:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "JD Vance Is Jeered During Speech at Conservative Conference",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+      "fecha": "2026-12-20T14:32:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+      "fecha": "2026-12-20T14:30:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
+      "link": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+      "fecha": "2026-12-20T14:15:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "link": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "fecha": "2026-12-20T15:28:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Ukraine charges man over Kyiv car bomb that killed military commander",
+      "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "fecha": "2026-12-19T18:33:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+      "fecha": "2026-12-20T15:33:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+      "link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "fecha": "2026-12-20T15:52:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+      "link": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "fecha": "2026-12-20T14:31:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "Ranulph Fiennes stepson calls for overhaul of power of attorney system",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+      "fecha": "2026-12-20T15:57:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+      "link": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+      "fecha": "2026-12-20T15:33:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "Christmas Day temperatures in UK could hit 15C, says Met Office",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+      "fecha": "2026-12-20T14:49:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+      "fecha": "2026-12-20T14:09:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
+      "fecha": "2026-12-20T14:00:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "Romantic partners offer only modest boost to life satisfaction, study finds",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study",
+      "fecha": "2026-12-20T14:00:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’",
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/el-chapo-us-drug-war-eric-balliet",
+      "fecha": "2026-12-20T14:00:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "El País",
+      "titulo": "Judíos jasídicos en la diáspora: entre el sionismo y el rechazo a la existencia del Estado de Israel",
+      "link": "https://elpais.com/eps/2026-12-20/judios-jasidicos-en-la-diaspora-entre-el-sionismo-y-el-rechazo-a-la-existencia-del-estado-de-israel.html",
+      "fecha": "2026-12-20T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "El País",
+      "titulo": "Melania Trump niega que los archivos de Epstein tengan información “vergonzosa” sobre ella",
+      "link": "https://elpais.com/us/2026-12-19/melania-trump-niega-que-los-archivos-de-epstein-tengan-informacion-vergonzosa-sobre-ella.html",
+      "fecha": "2026-12-19T21:52:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "El País",
+      "titulo": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+      "link": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html",
+      "fecha": "2026-12-20T15:22:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Trump agita de nuevo el fantasma del fraude electoral y anuncia un informe sobre injerencia extranjera en las elecciones",
+      "link": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
+      "fecha": "2026-12-20T12:43:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "China suspende la proyección anticipada de ‘Dune: Parte tres’",
+      "link": "https://elpais.com/cultura/cine/2026-12-20/china-suspende-la-proyeccion-anticipada-de-dune-parte-tres.html",
+      "fecha": "2026-12-20T10:04:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "La hermana Petra, la monja que conoce como nadie las cárceles de Brasil",
+      "link": "https://elpais.com/america/2026-12-20/la-hermana-petra-la-monja-que-conoce-como-nadie-las-carceles-de-brasil.html",
+      "fecha": "2026-12-20T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Jorge León (Rystad Energy): “No veremos caídas de precios del diésel a menos que haya acuerdo de paz en Rusia o en Oriente Próximo”",
+      "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/jorge-leon-rystad-energy-no-veremos-caidas-de-precios-del-diesel-a-menos-que-haya-acuerdo-de-paz-en-rusia-o-en-oriente-proximo.html",
+      "fecha": "2026-12-20T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "La lista de 1.007 indultados en Venezuela: opositores, exiliados, cooperantes, periodistas y militares",
+      "link": "https://elpais.com/america/2026-12-19/la-lista-de-1007-indultados-en-venezuela-opositores-exiliados-cooperantes-periodistas-y-militares.html",
+      "fecha": "2026-12-19T19:20:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "Estados Unidos cree que Rusia está detrás de la explosión mortal en una fábrica de municiones en Serbia",
+      "link": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
+      "fecha": "2026-12-19T18:47:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027",
+      "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-petroleo-y-el-dividendo-proyectan-potencial-para-la-accion-de-repsol-en-2027.html",
+      "fecha": "2026-12-20T04:25:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Esta Navidad, los regalos reflejan el ambiente político: más artículos contra el ICE y menos de MAGA",
+      "link": "https://elpais.com/us/2026-12-20/esta-navidad-los-regalos-reflejan-el-ambiente-politico-mas-articulos-contra-el-ice-y-menos-de-maga.html",
+      "fecha": "2026-12-20T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox",
+      "link": "https://elpais.com/espana/2026-12-20/del-gran-reseteo-a-la-iberosfera-asi-son-las-ideas-y-los-socios-internacionales-de-vox.html",
+      "fecha": "2026-12-20T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "Guillermo de Inglaterra, Kate Middleton y sus tres hijos felicitan la Navidad con unas divertidas fotos en el bosque",
+      "link": "https://elpais.com/gente/2026-12-20/guillermo-de-inglaterra-kate-middleton-y-sus-tres-hijos-felicitan-la-navidad-con-unas-divertidas-fotos-en-el-bosque.html",
+      "fecha": "2026-12-20T15:40:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "Una marcha vecinal exige que no se modifique la protección de la Casa de Campo de Madrid",
+      "link": "https://elpais.com/espana/madrid/2026-12-20/una-marcha-vecinal-exige-que-no-se-modifique-la-proteccion-de-la-casa-de-campo-de-madrid.html",
+      "fecha": "2026-12-20T14:59:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "Un muerto y un desaparecido al volcar una planeadora en la costa de Lugo cuando huía de la Guardia Civil",
+      "link": "https://elpais.com/espana/2026-12-20/un-muerto-y-un-desaparecido-al-volcar-una-planeadora-en-la-costa-de-lugo-cuando-huia-de-la-guardia-civil.html",
+      "fecha": "2026-12-20T14:00:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "Un ciberataque al banco francés Crédit Mutuel Arkéa genera pérdidas de 220 millones de euros",
+      "link": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
+      "fecha": "2026-12-20T13:25:29+00:00",
+      "resumen": ""
+    }
+  ]
+}
