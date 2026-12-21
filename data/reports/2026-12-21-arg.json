@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-21-arg",
+  "fecha": "2026-12-21",
+  "modo": "arg",
+  "version_editorial": 3,
+  "acontecimiento": "El Gobierno recibió cuatro ofertas para la privatización de Belgrano Cargas, sin la participación de las cerealeras.",
+  "generado": "2026-12-21T20:17:17.975037+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Belgrano Cargas: cuatro ofertas, sin los dueños de la carga ni grandes operadores ferroviarios",
+    "bajada": "La apertura de sobres dejó propuestas de constructoras, una eléctrica y un broker, sin los dueños de la carga.",
+    "reconstruccion": "El Gobierno recibió cuatro ofertas por la privatización de Belgrano Cargas, la red de trenes de carga. Según los dos diarios, no se presentaron las cerealeras, y La Nación agrega que tampoco las mineras ni el único gigante ferroviario que había mostrado interés. Entre los oferentes figuran constructoras, una eléctrica mendocina ligada a Vila-Manzano y un broker con foco en Vaca Muerta; Clarín menciona a Sebastián Cantero, que impulsa proyectos logísticos en esa formación. El material no informa montos, condiciones ni próximos pasos del proceso.",
+    "lectura_estrategica": "Interpretación: la ausencia de cerealeras y mineras sugiere que los mayores usuarios del flete no encontraron en este esquema un negocio suficiente para ofertar, mientras que el llamado atrajo a actores de obra, energía y logística ligada a Vaca Muerta. Hipótesis: si el sistema se orienta hacia hidrocarburos, cambiaría el perfil de carga que lo sostiene. Incertidumbre: el material no explica las abstenciones ni la capacidad financiera de los oferentes.",
+    "limites": "Solo hay dos titulares con extractos breves, sin pliego, montos ni datos de los oferentes, así que no se pueden explicar las ausencias ni evaluar las propuestas.",
+    "medios": [
+      {
+        "id": "F2",
+        "encuadre": "Clarín combina en el titular la ausencia de las cerealeras con la presencia de Manzano entre los interesados. El extracto precisa el número de propuestas y destaca a Sebastián Cantero por sus proyectos logísticos en Vaca Muerta."
+      },
+      {
+        "id": "F27",
+        "encuadre": "La Nación subraya la falta de «jugadores grandes» y extiende la ausencia a cerealeras y mineras. El extracto habla de «dueños de la carga» y de un gigante ferroviario fuera, y enumera a quienes compiten."
+      }
+    ],
+    "variables": [
+      "Evaluación de ofertas: adjudicación o declaración de desierta",
+      "Acercamientos de cerealeras, mineras u operadores ferroviarios a los oferentes",
+      "Tipo de carga y compromisos de inversión declarados por los oferentes"
+    ],
+    "palabras": 316
+  },
+  "fuentes": [
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Sin las cerealeras y con Manzano entre los interesados, el Gobierno recibió cuatro ofertas por el Belgrano Cargas",
+      "link": "https://www.clarin.com/economia/cerealeras-manzano-interesados-gobierno-recibio-ofertas-belgrano-cargas_0_MgGErHQfPR.html",
+      "fecha": "2026-12-21T13:19:17+00:00"
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Belgrano Cargas: cuatro ofertas, sin jugadores grandes y con la ausencia de las cerealeras y las mineras",
+      "link": "https://www.lanacion.com.ar/economia/belgrano-cargas-cuatro-ofertas-sin-jugadores-grandes-y-con-la-ausencia-de-las-cerealeras-y-las-nid21122026/",
+      "fecha": "2026-12-21T18:23:05+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.037179,
+    "tokens": {
+      "entrada": 9145,
+      "salida": 3669
+    }
+  }
+}

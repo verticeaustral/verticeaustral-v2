@@ -1,0 +1,31 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Kerch bajo ataque: la suspensión ferroviaria aísla más a Crimea y encarece la logística rusa por tierra\",\"bajada\":\"Un nuevo ataque ucraniano al puente de Kerch derivó en la suspensión del tráfico ferroviario ruso, y deja la ruta terrestre por el sur ocupado de Ucrania como única vía.\",\"reconstruccion\":\"Según los dos medios, Ucrania golpeó otra vez el puente de Kerch, que une Rusia continental con la Crimea ocupada. The Guardian informa que Rusia suspendió el tráfico ferroviario tras el ataque del domingo. El New York Times recuerda que destruir la estructura es desde hace tiempo uno de los principales objetivos ucranianos. Con el puente interrumpido, el Guardian señala que queda como única ruta terrestre un trayecto riesgoso por el sur ocupado de Ucrania.\",\"medios\":[{\"id\":\"F7\",\"encuadre\":\"El titular habla de \\\"nuevos ataques\\\" a un puente \\\"clave\\\". El extracto lo ubica como objetivo ucraniano de larga data y único enlace con Crimea ocupada, con foco en el propósito estratégico de Kyiv.\"},{\"id\":\"F17\",\"encuadre\":\"El titular pone el foco en la respuesta rusa, la suspensión ferroviaria. El extracto subraya el aislamiento de la península y el carácter \\\"peligroso\\\" de la única ruta terrestre alternativa, con lenguaje de consecuencias logísticas.\"}],\"lectura_estrategica\":\"Interpretación: si el puente deja de operar de forma sostenida, Rusia debe abastecer Crimea por el corredor terrestre del sur ocupado, más expuesto y lento, lo que eleva el costo logístico y el riesgo. Para Ucrania, el ataque reiterado apunta a un objetivo declarado desde hace tiempo y a presionar esa dependencia. Hipótesis: la interrupción ferroviaria podría ser temporal y reversible con reparaciones o con más tráfico por otras vías. La incertidumbre central es la duración del cierre y el alcance real del daño, que el material no precisa.\",\"variables\":[\"Fecha y condiciones en que Rusia reanude el tráfico ferroviario por el puente de Kerch\",\"Nuevos ataques ucranianos sobre el corredor terrestre del sur ocupado hacia Crimea\",\"Informes verificables sobre el daño estructural y su reparación en Kerch\"],\"limites\":\"La muestra son solo dos titulares con extractos parciales, sin datos sobre el daño real, las reacciones oficiales ni la duración de la suspensión.\"}",
+  "uso": {
+    "entrada": 2268,
+    "salida": 936
+  },
+  "dia": "2026-12-21",
+  "modo": "intl",
+  "etapa": "informe",
+  "costo_usd": 0.013896,
+  "corpus": [
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Ukraine Launches New Strikes on Key Crimean Bridge",
+      "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "fecha": "2026-12-21T10:14:39+00:00",
+      "resumen": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives."
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+      "link": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+      "fecha": "2026-12-21T13:49:18+00:00",
+      "resumen": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupie"
+    }
+  ]
+}

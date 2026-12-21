@@ -1,0 +1,383 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"El Gobierno recibió cuatro ofertas para la privatización de Belgrano Cargas, sin la participación de las cerealeras.\",\"ids\":[\"F2\",\"F27\"]}",
+  "uso": {
+    "entrada": 6839,
+    "salida": 506
+  },
+  "dia": "2026-12-21",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.000937,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "Axel Kicillof criticó el acuerdo estratégico de Milei con Estados Unidos que se vota en el Senado: \"Es un pacto de vasallaje\"",
+      "link": "https://www.clarin.com/politica/axel-kicillof-critico-acuerdo-estrategico-milei-estados-unidos-vota-senado-pacto-vasallaje_0_9aop0PnurJ.html",
+      "fecha": "2026-12-21T14:50:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Sin las cerealeras y con Manzano entre los interesados, el Gobierno recibió cuatro ofertas por el Belgrano Cargas",
+      "link": "https://www.clarin.com/economia/cerealeras-manzano-interesados-gobierno-recibio-ofertas-belgrano-cargas_0_MgGErHQfPR.html",
+      "fecha": "2026-12-21T13:19:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Después de las señales del Gobierno, los bonos arrancan la semana en alza y el riesgo país perfora los 800 puntos",
+      "link": "https://www.clarin.com/economia/despues-senales-gobierno-bonos-arrancan-semana-alza-riesgo-pais-perfora-800-puntos_0_lbDpdGnJ4C.html",
+      "fecha": "2026-12-21T15:46:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "El Gobierno acordó con la CAF un desembolso de US$ 250 millones que usará para pagar vencimientos de deuda",
+      "link": "https://www.clarin.com/economia/gobierno-acordo-caf-desembolso-us-250-millones-usara-pagar-vencimientos-deuda_0_HHOSq1EiGS.html",
+      "fecha": "2026-12-21T15:05:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Javier Milei vaticinó que Diego Santilli será el próximo gobernador de la Provincia y dijo que le \"encanta\" Patricia Bullrich como compañera de fórmula",
+      "link": "https://www.clarin.com/politica/javier-milei-vaticino-diego-santilli-proximo-gobernador-provincia-dijo-encanta-patricia-bullrich-companera-formula_0_NXKoQYLwty.html",
+      "fecha": "2026-12-21T13:25:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Milei puso bajo la lupa al jefe de la SIDE por sus vínculos con la familia Báez y respaldó a Santiago Caputo",
+      "link": "https://www.clarin.com/politica/milei-puso-lupa-jefe-side-vinculos-familia-baez-respaldo-santiago-caputo_0_WPfNw9svTb.html",
+      "fecha": "2026-12-21T19:26:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "Javier Milei aseguró que no dudará en tomar medidas si se detectan irregularidades en la SIDE: \"Se cortan sin problemas, como siempre\"",
+      "link": "https://www.clarin.com/politica/javier-milei-aseguro-dudara-tomar-medidas-detectan-irregularidades-side-corta-siempre_0_bGpAjntJc8.html",
+      "fecha": "2026-12-21T17:01:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "Javier Milei admitió que 2026 fue \"un año muy duro\" y dijo que va a explicar por qué en su cadena nacional de mañana",
+      "link": "https://www.clarin.com/politica/javier-milei-admitio-2026-ano-duro-dijo-va-explicar-cadena-nacional-manana_0_amnq5jICkM.html",
+      "fecha": "2026-12-21T13:32:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "El Banco Central confirmó que activó US$ 1.800 millones del swap chino para pagar los bonos en enero",
+      "link": "https://www.clarin.com/economia/banco-central-confirmo-activo-us-1800-millones-swap-monedas-china_0_qT4uJBVMpO.html",
+      "fecha": "2026-12-21T13:15:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "El Gobierno decretó asueto para el 24 y el 31 de diciembre: a quiénes alcanza y quiénes quedan excluidos",
+      "link": "https://www.clarin.com/sociedad/gobierno-decreto-asueto-24-31-diciembre-alcanza-quedan-excluidos_0_yBfFZt1XWD.html",
+      "fecha": "2026-12-21T06:26:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "De cara al 2027, el intendente de Echeverría pone foco en obras locales junto a la Provincia",
+      "link": "https://www.clarin.com/zonales/cara-2027-intendente-echeverria-pone-foco-obras-locales-junto-provincia_0_tmzwE0LUte.html",
+      "fecha": "2026-12-21T19:16:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "El número de serie que prueba cómo se direccionó la compra de un avión de la Fuerza Aérea por casi el doble de su valor",
+      "link": "https://www.clarin.com/politica/numero-serie-prueba-direcciono-compra-avion-fuerza-aerea-doble-valor_0_HhsAGs3wXF.html",
+      "fecha": "2026-12-21T17:40:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Chile: José Antonio Kast calificó de \"máxima gravedad\" la contaminación del río Mapocho y pidió sancionar a la empresa Anglo American",
+      "link": "https://www.clarin.com/mundo/chile-jose-antonio-kast-califico-maxima-gravedad-contaminacion-rio-mapocho-pidio-sancionar-empresa-anglo-american_0_rgFF2XKyJG.html",
+      "fecha": "2026-12-21T19:22:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "Faustino Oro, a tope: podio en el Magistral, mejor ranking de su vida y un invicto de 28 partidas de ajedrez a ritmo pensado",
+      "link": "https://www.clarin.com/deportes/faustino-oro-tope-podio-magistral-mejor-ranking-vida-invicto-28-partidas-ajedrez-ritmo-pensado_0_fFBqr1fiKa.html",
+      "fecha": "2026-12-21T19:12:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "OpenAI desactivó un modelo de inteligencia artificial después de que sus agentes organizaran una boda virtual y crearan una \"hija\"",
+      "link": "https://www.clarin.com/estados-unidos/openai-desactivo-modelo-inteligencia-artificial-despues-agentes-organizaran-boda-virtual-crearan-hija_0_TnvCebrL7E.html",
+      "fecha": "2026-12-21T19:06:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "La Nación",
+      "titulo": "Nicolás Massot dice que el Gobierno eliminó las PASO para facilitar un triunfo de Milei en primera vuelta",
+      "link": "https://www.lanacion.com.ar/politica/nicolas-massot-dice-que-el-gobierno-elimino-las-paso-para-facilitar-un-triunfo-de-milei-en-primera-nid21122026/",
+      "fecha": "2026-12-21T19:36:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "El Gobierno acelera en el Senado el acuerdo con Estados Unidos, pero posterga la ley de Malvinas",
+      "link": "https://www.lanacion.com.ar/politica/el-gobierno-acelera-en-el-senado-el-acuerdo-con-estados-unidos-pero-posterga-la-ley-de-malvinas-nid21122026/",
+      "fecha": "2026-12-21T18:51:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este lunes 21 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid21122026/",
+      "fecha": "2026-12-21T19:56:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "La billetera digital de YPF ahora permite pagar con QR en comercios de todo el país",
+      "link": "https://www.lanacion.com.ar/economia/negocios/la-billetera-digital-de-ypf-ahora-permite-pagar-con-qr-en-comercios-de-todo-el-pais-nid21122026/",
+      "fecha": "2026-12-21T19:55:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "El Gobierno busca conseguir hasta US$8000 millones con respaldo de Estados Unidos",
+      "link": "https://www.lanacion.com.ar/economia/el-gobierno-busca-conseguir-hasta-us8000-millones-con-respaldo-de-estados-unidos-nid21122026/",
+      "fecha": "2026-12-21T20:13:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "El Gobierno le libera a la CGT $426.000 millones para cubrir gastos de las obras sociales",
+      "link": "https://www.lanacion.com.ar/politica/el-gobierno-le-libera-a-la-cgt-426000-millones-para-cubrir-gastos-de-las-obras-sociales-nid21122026/",
+      "fecha": "2026-12-21T20:13:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer las cosas que corresponden”, dijo el Presidente",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-hay-que-tener-una-personalidad-de-titanio-para-hacer-las-cosas-nid21122026/",
+      "fecha": "2026-12-21T20:10:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "No se desactiva un reclamo gremial por la ley de ludopatía a pesar de un fondo especial que se incluyó en el presupuesto bonaerense",
+      "link": "https://www.lanacion.com.ar/politica/no-se-desactiva-un-reclamo-gremial-por-la-ley-de-ludopatia-a-pesar-de-un-fondo-especial-que-se-nid21122026/",
+      "fecha": "2026-12-21T20:04:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Un juez frenó el juicio contra el exministro bonaerense Jorge D’Onofrio, acusado de negociados con la VTV",
+      "link": "https://www.lanacion.com.ar/politica/un-juez-freno-el-juicio-contra-el-exministro-bonaerense-jorge-donofrio-acusado-de-negociados-con-la-nid21122026/",
+      "fecha": "2026-12-21T19:51:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Apareció el “parche” y reflotan el programa financiero para 2027",
+      "link": "https://www.lanacion.com.ar/economia/aparecio-el-parche-y-reflotan-el-programa-financiero-para-el-ano-electoral-nid21122026/",
+      "fecha": "2026-12-21T19:41:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "El plan de Burnham para abolir la Cámara de los Lores reaviva el debate sobre el futuro de la monarquía británica",
+      "link": "https://www.lanacion.com.ar/el-mundo/el-plan-de-burnham-para-abolir-la-camara-de-los-lores-reaviva-el-debate-sobre-el-futuro-de-la-nid21122026/",
+      "fecha": "2026-12-21T18:38:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Belgrano Cargas: cuatro ofertas, sin jugadores grandes y con la ausencia de las cerealeras y las mineras",
+      "link": "https://www.lanacion.com.ar/economia/belgrano-cargas-cuatro-ofertas-sin-jugadores-grandes-y-con-la-ausencia-de-las-cerealeras-y-las-nid21122026/",
+      "fecha": "2026-12-21T18:23:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, todos los invitados y el minuto a minuto",
+      "link": "https://www.lanacion.com.ar/espectaculos/mirtha-legrand-se-despide-de-la-tv-en-vivo-el-programa-especial-del-adios-a-la-television-todos-los-nid21122026/",
+      "fecha": "2026-12-21T20:13:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "Buenos Aires se prepara para 72 horas con lluvias antes de Navidad, según el último pronóstico del Servicio Meteorológico",
+      "link": "https://www.lanacion.com.ar/sociedad/buenos-aires-se-prepara-para-72-horas-con-lluvias-antes-de-navidad-segun-el-ultimo-pronostico-del-nid21122026/",
+      "fecha": "2026-12-21T20:11:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "La Nación",
+      "titulo": "Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Nochebuena",
+      "link": "https://www.lanacion.com.ar/sociedad/navidad-2026-en-vivo-clima-en-nochebuena-frases-y-recetas-en-la-cuenta-regresiva-para-nochebuena-nid21122026/",
+      "fecha": "2026-12-21T20:11:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "Infobae",
+      "titulo": "El PSOE opta por Patxi López y Juan Espadas para continuar como portavoces en Congreso y Senado",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/21/el-psoe-opta-por-patxi-lopez-y-juan-espadas-para-continuar-como-portavoces-en-congreso-y-senado/",
+      "fecha": "2026-12-21T20:01:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "Tras la arremetida de Gerardo Morales, el gobernador Sadir echó a todos sus funcionarios para depurar el Gobierno",
+      "link": "https://www.infobae.com/politica/2026/12/21/tras-la-arremetida-de-gerardo-morales-el-gobernador-sadir-echo-a-todos-sus-funcionarios-para-depurar-el-gobierno/",
+      "fecha": "2026-12-21T20:02:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy en Panamá: cotización de cierre del 21 de diciembre",
+      "link": "https://www.infobae.com/noticias/2026/12/21/precio-del-dolar-hoy-en-panama-cotizacion-de-cierre-del-21-de-diciembre/",
+      "fecha": "2026-12-21T20:01:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "Subsidio de desempleo en Colombia trae cambios con la Ley de Rescate del Gobierno y así lo podrán usar las cajas de compensación familiar",
+      "link": "https://www.infobae.com/colombia/2026/12/21/subsidio-de-desempleo-en-colombia-trae-cambios-con-la-ley-de-rescate-del-gobierno-y-asi-lo-podran-usar-las-cajas-de-compensacion-familiar/",
+      "fecha": "2026-12-21T20:10:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Subió el dólar: en medio de un escaso monto de operaciones en el mercado de cambios, la divisa cerró en $1.655 en el Banco Nación",
+      "link": "https://www.infobae.com/economia/2026/12/21/subio-el-dolar-con-un-escaso-monto-de-operaciones-en-el-mercado-de-cambios/",
+      "fecha": "2026-12-21T20:04:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy en Cuba: cotización de cierre del 21 de diciembre",
+      "link": "https://www.infobae.com/noticias/2026/12/21/precio-del-dolar-hoy-en-cuba-cotizacion-de-cierre-del-21-de-diciembre/",
+      "fecha": "2026-12-21T20:01:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "En otra señal de distensión con la CGT, el Gobierno destrabó $426.000 millones para financiar las obras sociales",
+      "link": "https://www.infobae.com/politica/2026/12/21/en-otra-senal-de-distension-con-la-cgt-el-gobierno-destrabo-426000-millones-para-financiar-las-obras-sociales/",
+      "fecha": "2026-12-21T19:43:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "Tras polémica en Punta Mita, gobierno de México prohibirá privatización de playas en Compostela",
+      "link": "https://www.infobae.com/mexico/2026/12/21/tras-polemica-en-punta-mita-gobierno-de-mexico-prohibira-privatizacion-de-playas-en-compostela/",
+      "fecha": "2026-12-21T19:34:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Cámara de Diputados suspende por 120 días sin sueldo a Heber López, del partido OBRAS, por conducir ebrio",
+      "link": "https://www.infobae.com/peru/2026/12/21/camara-de-diputados-suspende-por-120-dias-sin-sueldo-a-heber-lopez-del-partido-obras-por-conducir-ebrio/",
+      "fecha": "2026-12-21T19:31:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "Partidos políticos decidirán si bajan o no a sus candidatos en 2027 vinculados al narco, afirma Sheinbaum",
+      "link": "https://www.infobae.com/mexico/2026/12/21/partidos-politicos-decidiran-si-bajan-o-no-a-sus-candidatos-en-2027-vinculados-al-narco-afirma-sheinbaum/",
+      "fecha": "2026-12-21T20:00:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "El concejal del PP detenido en la ‘Operación Nemiña’, donde cayeron Sito Miñanco y Pérez Lago, renuncia a su acta en el Ayuntamiento de Ribeira",
+      "link": "https://www.infobae.com/espana/2026/12/21/el-concejal-del-pp-detenido-en-la-operacion-nemina-donde-cayeron-sito-minanco-y-perez-lago-renuncia-al-acta-en-el-ayuntamiento-de-ribeira/",
+      "fecha": "2026-12-21T19:31:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "Infobae",
+      "titulo": "Pasó casi 20 años preso por un asesinato y salió libre después de que un juez anulara su condena en Memphis",
+      "link": "https://www.infobae.com/estados-unidos/2026/12/21/paso-casi-20-anos-preso-por-un-asesinato-y-salio-libre-despues-de-que-un-juez-anulara-su-condena-en-memphis/",
+      "fecha": "2026-12-21T20:12:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "Infobae",
+      "titulo": "Colombia vs. Ghana: hora y dónde ver el partido por los dieciseisavos de final del Mundial 2026",
+      "link": "https://www.infobae.com/colombia/deportes/2026/07/02/colombia-vs-ghana-hora-y-donde-ver-el-partido-por-los-dieciseisavos-de-final-del-mundial-2026/",
+      "fecha": "2026-12-21T20:12:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "Infobae",
+      "titulo": "Una pelea por un pantalón terminó con un adolescente de 17 años muerto de un botellazo en Berisso",
+      "link": "https://www.infobae.com/sociedad/policiales/2026/12/20/una-pelea-por-un-pantalon-termino-con-un-adolescente-de-17-anos-muerto-de-un-botellazo-en-berisso/",
+      "fecha": "2026-12-21T20:12:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "Infobae",
+      "titulo": "Netanyahu dijo que Eisenkot canceló un ataque a gran escala contra Irán",
+      "link": "https://www.infobae.com/america/mundo/2026/12/21/netanyahu-dijo-que-eisenkot-cancelo-un-ataque-a-gran-escala-contra-iran-y-el-nuevo-gobierno-de-israel-lo-desmintio/",
+      "fecha": "2026-12-21T20:12:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "Infobae",
+      "titulo": "Franco Velazco anuncia inicio de acciones legales contra L1MAX a partir de una publicación en redes sociales que “busca ridiculizar” a Universitario",
+      "link": "https://www.infobae.com/peru/deportes/2026/12/21/franco-velazco-anuncia-inicio-de-acciones-legales-contra-l1max-a-partir-de-una-publicacion-en-redes-sociales-que-busca-ridiculizar-a-universitario/",
+      "fecha": "2026-12-21T20:12:06+00:00",
+      "resumen": ""
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Ucrania ataca de nuevo el puente de Kerch, que une Rusia con Crimea, y Rusia suspende el tráfico ferroviario por el puente.\",\"ids\":[\"F7\",\"F17\"]}",
+  "uso": {
+    "entrada": 5818,
+    "salida": 982
+  },
+  "dia": "2026-12-21",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.001073,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+      "fecha": "2026-12-21T10:01:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+      "link": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+      "fecha": "2026-12-20T23:39:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
+      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+      "fecha": "2026-12-21T13:33:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "fecha": "2026-12-20T20:59:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+      "fecha": "2026-12-21T17:47:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "What We Know About Iran’s Military Budget",
+      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+      "fecha": "2026-12-21T10:11:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Ukraine Launches New Strikes on Key Crimean Bridge",
+      "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "fecha": "2026-12-21T10:14:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+      "fecha": "2026-12-21T16:38:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
+      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
+      "fecha": "2026-12-21T19:37:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
+      "link": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+      "fecha": "2026-12-21T16:07:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump",
+      "link": "https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html",
+      "fecha": "2026-12-21T13:11:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "China Confirms 3 MERS Cases, Its First in More than a Decade",
+      "link": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+      "fecha": "2026-12-21T09:46:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "Musk and SpaceX Donate $20 Billion to Children’s Investment Accounts",
+      "link": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+      "fecha": "2026-12-21T20:02:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
+      "link": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+      "fecha": "2026-12-21T19:12:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "Frankie Valli, Sky-High Voice of the Four Seasons, Dies at 92",
+      "link": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html",
+      "fecha": "2026-12-21T19:01:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "Hampshire College Closes Down After a Final, Emotional Commencement",
+      "link": "https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html",
+      "fecha": "2026-12-21T18:51:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+      "link": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+      "fecha": "2026-12-21T13:49:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+      "link": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+      "fecha": "2026-12-21T16:50:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "link": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+      "fecha": "2026-12-21T15:07:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+      "link": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+      "fecha": "2026-12-21T14:31:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "China confirms first Mers virus cases since 2015, including one death",
+      "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+      "fecha": "2026-12-21T05:58:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "fecha": "2026-12-20T23:07:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+      "fecha": "2026-12-21T20:08:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "Escalating US threats against Cuba raise fears of surprise attack",
+      "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+      "fecha": "2026-12-21T10:00:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+      "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "fecha": "2026-12-21T02:00:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "New Jersey shooting death toll rises to four after grandmother dies in hospital",
+      "link": "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll",
+      "fecha": "2026-12-21T20:01:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
+      "link": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+      "fecha": "2026-12-21T20:00:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
+      "link": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+      "fecha": "2026-12-21T19:13:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "Hundreds of thousands lose power in Pacific north-west amid heavy rain and snow",
+      "link": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
+      "fecha": "2026-12-21T18:48:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "El País",
+      "titulo": "Una niña de 13 años desafía al régimen de Irán al entrar sin velo a un campo de fútbol",
+      "link": "https://elpais.com/internacional/2026-12-21/una-nina-de-13-anos-desafia-al-regimen-de-iran-al-entrar-sin-velo-a-un-campo-de-futbol.html",
+      "fecha": "2026-12-21T19:37:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "El País",
+      "titulo": "Kaliningrad, the exclave from which Russia puts pressure on NATO",
+      "link": "https://english.elpais.com/international/2026-12-21/kaliningrad-the-exclave-from-which-russia-puts-pressure-on-nato.html",
+      "fecha": "2026-12-21T14:49:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Kaliningrado, el enclave desde el que Rusia siembra incertidumbre y presiona a la OTAN",
+      "link": "https://elpais.com/internacional/2026-12-21/kaliningrado-el-enclave-desde-el-que-rusia-siembra-incertidumbre-y-presiona-a-la-otan.html",
+      "fecha": "2026-12-21T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "Irán se busca las vueltas para burlar el bloqueo económico estadounidense",
+      "link": "https://elpais.com/internacional/2026-12-21/iran-se-busca-las-vueltas-para-burlar-el-bloqueo-economico-estadounidense.html",
+      "fecha": "2026-12-21T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Los negocios oscuros de Jared Kushner, el yerno de Trump: de los fondos del Golfo a la industria de defensa",
+      "link": "https://elpais.com/us/2026-12-21/los-negocios-oscuros-de-jared-kushner-de-los-fondos-del-golfo-a-la-industria-de-defensa.html",
+      "fecha": "2026-12-21T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "El líder de Groenlandia revela que trazó un plan de contingencia por si Trump le capturaba al estilo de Maduro para tomar la isla",
+      "link": "https://elpais.com/us/2026-12-21/el-lider-de-groenlandia-revela-que-trazo-un-plan-de-contingencia-por-si-trump-le-capturaba-al-estilo-de-maduro-para-tomar-la-isla.html",
+      "fecha": "2026-12-21T18:45:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "Dos bebés mueren por hipotermia en Gaza, y ya son cinco en el último mes",
+      "link": "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html",
+      "fecha": "2026-12-21T17:47:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "La OMS vigila la aparición en China de tres casos de coronavirus MERS, uno de ellos fallecido",
+      "link": "https://elpais.com/salud-y-bienestar/2026-12-21/la-oms-vigila-la-aparicion-en-china-de-tres-casos-de-un-coronavirus-mers-uno-de-ellos-fallecido.html",
+      "fecha": "2026-12-21T11:06:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "Obrigadíssima, Brasil",
+      "link": "https://elpais.com/america/2026-12-21/obrigadissima-brasil.html",
+      "fecha": "2026-12-21T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Un oráculo para 2027: ¿seguiremos vistiendo, comiendo, viendo y haciendo lo mismo que en 2026?",
+      "link": "https://elpais.com/us/entretenimiento/2026-12-21/un-oraculo-para-2027-seguiremos-vistiendo-comiendo-viendo-y-haciendo-lo-mismo-que-en-2026.html",
+      "fecha": "2026-12-21T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "El Senado de EE UU bloquea por primera vez en 65 años la ley anual con las políticas de defensa",
+      "link": "https://elpais.com/us/2026-12-21/el-senado-de-ee-uu-bloquea-por-primera-vez-en-65-anos-la-ley-anual-con-las-politicas-de-defensa.html",
+      "fecha": "2026-12-21T15:37:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "Serbia pide ayuda a la UE para investigar la autoría de la explosión de la fábrica de Baric",
+      "link": "https://elpais.com/internacional/2026-12-21/un-equipo-de-investigadores-europeos-se-suma-a-las-pesquisas-de-la-explosion-mortal-de-la-fabrica-de-municion-en-serbia.html",
+      "fecha": "2026-12-21T11:49:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "El Santander rebaja otra vez el ERE en las filiales tecnológicas hasta los 1.730 empleados",
+      "link": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
+      "fecha": "2026-12-21T19:44:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "Varios sindicatos protestan contra el modelo de Milei, que admite que ha sido “un año difícil”",
+      "link": "https://elpais.com/argentina/2026-12-21/varios-sindicatos-protestan-contra-el-modelo-de-milei-que-admite-que-ha-sido-un-ano-dificil.html",
+      "fecha": "2026-12-21T19:26:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
+      "fecha": "2026-12-21T19:06:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "Muere otro migrante mexicano en custodia del ICE",
+      "link": "https://elpais.com/us/migracion/2026-12-21/muere-otro-migrante-mexicano-en-custodia-del-ice.html",
+      "fecha": "2026-12-21T19:04:53+00:00",
+      "resumen": ""
+    }
+  ]
+}
