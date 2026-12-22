@@ -1,0 +1,31 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Ley estadounidense sobre chips de IA abre un frente con aliados además de China\",\"bajada\":\"La ley, pendiente de la aprobación de Trump, genera críticas de China, Europa y Japón; los Países Bajos advierten por el impacto en ASML.\",\"reconstruccion\":\"Según el material, una legislación pendiente de la aprobación del presidente Trump dificultaría que otros países compren tecnología estadounidense avanzada, en particular chips de inteligencia artificial. El New York Times registra críticas de China, Europa y Japón. El País informa que la Unión Europea ve amenazada su soberanía económica por una ley que restringe exportaciones a China, y que los Países Bajos advierten del impacto sobre ASML, la tecnológica europea más valiosa.\",\"medios\":[{\"id\":\"F8\",\"encuadre\":\"El titular usa «backlash» y presenta a China, Europa y Japón como críticos en conjunto. El extracto plantea el asunto como acceso: la ley, a la espera de Trump, haría más difícil que los países compren tecnología estadounidense avanzada.\"},{\"id\":\"F33\",\"encuadre\":\"El titular emplea el lenguaje de la soberanía económica amenazada y asocia la ley con las exportaciones a China. El extracto concreta el efecto en un caso empresarial: los Países Bajos advierten sobre ASML, la tecnológica europea más valiosa.\"}],\"lectura_estrategica\":\"Interpretación: si la ley limita la compra de tecnología estadounidense por parte de terceros, los aliados pasan a ser destinatarios de controles, lo que encaja con el vocabulario de soberanía de la UE. Hipótesis: el reclamo aliado se canalizaría hacia exenciones o licencias más que hacia una confrontación abierta, porque quienes critican necesitan el acceso. Incertidumbre: los extractos no precisan el alcance ni si Trump firmará, y difieren en el foco: el NYT habla de países en general y El País de China.\",\"variables\":[\"Firma o veto de Trump sobre la legislación y texto final con su alcance\",\"Exenciones, licencias o listas de países aliados incluidas o negociadas en la norma\",\"Comunicaciones oficiales de la UE, Países Bajos y Japón, y su efecto en ASML\"],\"limites\":\"La muestra son dos titulares con extractos breves, sin texto completo, por lo que no permite evaluar el alcance de la ley ni el contenido de las reacciones.\"}",
+  "uso": {
+    "entrada": 2207,
+    "salida": 4618
+  },
+  "dia": "2026-12-22",
+  "modo": "intl",
+  "etapa": "informe",
+  "costo_usd": 0.050594,
+  "corpus": [
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+      "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+      "fecha": "2026-12-22T15:54:21+00:00",
+      "resumen": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology."
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "La UE ve amenazada su soberanía económica con la ley estadounidense que restringe las exportaciones a China",
+      "link": "https://elpais.com/internacional/2026-12-22/la-ue-ve-amenazada-su-soberania-economica-con-la-ley-estadounidense-que-restringe-las-exportaciones-a-china.html",
+      "fecha": "2026-12-22T12:28:34+00:00",
+      "resumen": "Países Bajos advierte del impacto sobre ASML, la tecnológica europea más valiosa"
+    }
+  ]
+}

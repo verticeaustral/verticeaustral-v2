@@ -1,0 +1,375 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"El Senado postergó el tratamiento del acuerdo comercial entre Argentina y Estados Unidos por falta de quórum, en la sesión del día.\",\"ids\":[\"F9\",\"F19\",\"F33\"]}",
+  "uso": {
+    "entrada": 6773,
+    "salida": 710
+  },
+  "dia": "2026-12-22",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.001032,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "Presupuesto 2027, EN VIVO: a qué hora vota Diputados y qué pasa con el Súper RIGI",
+      "link": "https://www.clarin.com/politica/diputados-hoy-vivo-votacion-presupuesto-2027-super-rigi_0_OGZrcZIvEO.html",
+      "fecha": "2026-12-22T11:51:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Cadena nacional de Javier Milei hoy, EN VIVO: a qué hora habla el Presidente y dónde verlo",
+      "link": "https://www.clarin.com/politica/javier-milei-medidas-vivo-hora-habla-presidente-cadena-nacional-admitir-2026-ano-duro_0_uPrFHyEcGD.html",
+      "fecha": "2026-12-22T10:31:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este martes 22 de diciembre",
+      "link": "https://www.clarin.com/economia/dolar-hoy-dolar-blue-vivo-cotizacion-riesgo-pais-ultimas-noticias-martes-22-diciembre_0_fS3aq4QRqJ.html",
+      "fecha": "2026-12-22T10:44:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Lula suma a Victoria Villarruel a su asunción el 5 de enero, pero sigue sin convocar a Milei",
+      "link": "https://www.clarin.com/politica/lula-suma-victoria-villarruel-asuncion-1-enero-sigue-convocar-milei_0_2k3eR68CS2.html",
+      "fecha": "2026-12-21T20:56:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Adiós a un programa clave en Nueva York: el gobierno federal confirma su cierre en marzo de 2027 y miles de familias deberán buscar alternativas",
+      "link": "https://www.clarin.com/estados-unidos/adios-programa-clave-nueva-york-gobierno-federal-confirma-cierre-marzo-2027-miles-familias-deberan-buscar-alternativas_0_JTc4T9kirC.html",
+      "fecha": "2026-12-22T17:13:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Ciudad: los ingresos de los cuentapropistas son los que más pierden frente a la inflación",
+      "link": "https://www.clarin.com/economia/ciudad-ingresos-cuentapropistas-pierden-frente-inflacion_0_Gq76CzXETa.html",
+      "fecha": "2026-12-22T14:23:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "Interna en Jujuy: el gobernador Sadir le pidió la renuncia a su gabinete por diferencias con Gerardo Morales",
+      "link": "https://www.clarin.com/politica/interna-jujuy-gobernador-sadir-pidio-renuncia-gabinete-diferencias-gerardo-morales_0_fpKADzigZx.html",
+      "fecha": "2026-12-22T13:27:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "YPF Luz espera recuperar antes de abril el primer proyecto aprobado bajo el RIGI, dañado por el granizo",
+      "link": "https://www.clarin.com/energia-y-mineria/ypf-luz-espera-recuperar-primer-trimestre-parque-solar-danado-granizo_0_DVgnwj8Cok.html",
+      "fecha": "2026-12-22T12:48:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Senado hoy, EN VIVO: se pospuso la sesión por el acuerdo comercial entre Argentina y Estados Unidos",
+      "link": "https://www.clarin.com/politica/senado-hoy-vivo-debate-votacion-acuerdo-comercial-argentina-estados-unidos_0_B03n2Abw0B.html",
+      "fecha": "2026-12-22T11:47:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Llegó la hora de flexibilizar el MERCOSUR sin desarmarlo",
+      "link": "https://www.clarin.com/economia/llego-hora-flexibilizar-mercosur-desarmarlo_0_3SuPbnUwMs.html",
+      "fecha": "2026-12-22T00:21:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "Cambios en el ARCA: el Gobierno oficializó la renuncia de Mariano Mengochea, jefe de la DGI",
+      "link": "https://www.clarin.com/politica/cambios-arca-gobierno-oficializo-renuncia-mariano-mengochea-jefe-dgi_0_r2Y0e8k8mp.html",
+      "fecha": "2026-12-21T23:56:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "En medio del paro parcial de la CGT, el Gobierno destrabó $ 426.000 millones para las obras sociales sindicales",
+      "link": "https://www.clarin.com/politica/medio-paro-parcial-cgt-gobierno-destrabo-426000-millones-obras-sociales-sindicales_0_l73enSzVh3.html",
+      "fecha": "2026-12-21T22:20:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Murió Alberto Poletti, el arquero del Estudiantes campeón del mundo que hizo historia en Old Trafford",
+      "link": "https://www.clarin.com/deportes/murio-alberto-poletti-arquero-estudiantes-campeon-mundo-hizo-historia-old-trafford_0_LhXleTMmbL.html",
+      "fecha": "2026-12-22T17:13:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "Timothée Chalamet sorprendió con un contundente discurso contra el avance de la inteligencia artificial: “No queremos morir”",
+      "link": "https://www.clarin.com/espectaculos/timothee-chalamet-sorprendio-contundente-discurso-avance-inteligencia-artificial-queremos-morir_0_NhN1U0yjWf.html",
+      "fecha": "2026-12-22T17:12:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "Corrupción en el fútbol: comienza la tasación a otra propiedad de los testaferros del tesorero de la AFA",
+      "link": "https://www.clarin.com/politica/corrupcion-futbol-comienza-tasacion-propiedad-testaferros-tesorero-afa_0_fC1aKAyjZP.html",
+      "fecha": "2026-12-22T17:11:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "Clarín",
+      "titulo": "La Corte declaró inconstitucional la maniobra de Gildo Insfrán para volver a ser candidato y no podrá ir por un nuevo mandato",
+      "link": "https://www.clarin.com/politica/corte-declaro-inconstitucional-maniobra-gildo-insfran-volver-candidato-podra-ir-nuevo-mandato_0_lkfqWFaW4l.html",
+      "fecha": "2026-12-22T17:04:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. en el día de la cadena nacional de Milei",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-bien-dijo-nid22122026/",
+      "fecha": "2026-12-22T17:38:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Diputados: el Gobierno busca convertir en ley el presupuesto 2027 y el Súper RIGI en una sesión con una agenda recargada",
+      "link": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-busca-convertir-en-ley-el-presupuesto-2027-y-el-super-rigi-en-una-sesion-con-nid22122026/",
+      "fecha": "2026-12-22T17:22:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "El Gobierno debió postergar en el Senado el tratamiento del acuerdo entre la Argentina y Estados Unidos",
+      "link": "https://www.lanacion.com.ar/politica/el-gobierno-debio-postergar-en-el-senado-el-tratamiento-del-acuerdo-entre-la-argentina-y-estados-nid22122026/",
+      "fecha": "2026-12-22T17:52:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "En el Gobierno creen que con el cambio de canciller en Brasil subirá la tensión entre Milei y Lula da Silva",
+      "link": "https://www.lanacion.com.ar/agencias/en-el-gobierno-creen-que-con-el-cambio-de-canciller-en-brasil-subira-la-tension-entre-milei-y-lula-nid22122026/",
+      "fecha": "2026-12-22T16:04:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "El acuerdo comercial con Estados Unidos: expertos advierten que es “asimétrico”, que dañará el Mercosur y condicionará el vínculo con China",
+      "link": "https://www.lanacion.com.ar/politica/el-acuerdo-comercial-con-estados-unidos-expertos-advierten-que-es-asimetrico-que-danara-el-mercosur-nid22122026/",
+      "fecha": "2026-12-22T16:00:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 22 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid22122026/",
+      "fecha": "2026-12-22T17:29:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "La Corte Suprema frenó el intento de Gildo Insfrán de ir por su noveno mandato en Formosa",
+      "link": "https://www.lanacion.com.ar/politica/la-corte-freno-el-intento-de-gildo-insfran-de-ir-por-su-noveno-mandato-en-formosa-nid22122026/",
+      "fecha": "2026-12-22T17:08:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "El diputado Guillermo Michel le solicitó al Gobierno que informe sobre una iniciativa europea que dejaría afuera a un biocombustible argentino",
+      "link": "https://www.lanacion.com.ar/economia/campo/el-diputado-guillermo-michel-le-solicito-al-gobierno-que-informe-sobre-una-iniciativa-europea-que-nid22122026/",
+      "fecha": "2026-12-22T17:40:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "La chicana de Claudio “Chiqui” Tapia al gobierno porteño por la organización de los partidos de fútbol en CABA",
+      "link": "https://www.lanacion.com.ar/deportes/futbol/la-chicana-de-claudio-chiqui-tapia-al-gobierno-porteno-por-la-organizacion-de-los-partidos-de-futbol-nid22122026/",
+      "fecha": "2026-12-22T17:25:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "“Son fruto del trabajo diario”: el gobierno porteño compartió los resultados de sus últimas evaluaciones de Lengua y Matemática",
+      "link": "https://www.lanacion.com.ar/sociedad/son-fruto-del-trabajo-diario-el-gobierno-porteno-compartio-los-resultados-de-sus-ultimas-nid21122026/",
+      "fecha": "2026-12-22T16:26:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Se recupera el Índice de Confianza en el Gobierno y vuelve casi al nivel de agosto",
+      "link": "https://www.lanacion.com.ar/politica/se-recupera-el-indice-de-confianza-en-el-gobierno-y-vuelve-casi-al-nivel-de-agosto-nid22122026/",
+      "fecha": "2026-12-22T16:26:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "Los puntos principales del acuerdo comercial con Estados Unidos que se iban a debatir en el Senado",
+      "link": "https://www.lanacion.com.ar/politica/los-puntos-principales-del-acuerdo-comercial-con-estados-unidos-que-se-iban-a-debatir-en-el-senado-nid22122026/",
+      "fecha": "2026-12-22T16:11:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "La Justicia condenó al neurocirujano Leopoldo Luque por la muerte de Diego Maradona",
+      "link": "https://www.lanacion.com.ar/seguridad/la-justicia-condeno-al-neurocirujano-leopoldo-luque-por-la-muerte-de-diego-maradona-nid22122026/",
+      "fecha": "2026-12-22T17:58:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "La Nación",
+      "titulo": "Allanan el estudio de Flavio Bolsonaro en Brasilia por la causa de lavado que precipitó su fuga a EE.UU.",
+      "link": "https://www.lanacion.com.ar/el-mundo/allanan-el-estudio-de-flavio-bolsonaro-en-brasilia-por-la-causa-de-lavado-que-precipito-su-fuga-a-nid22122026/",
+      "fecha": "2026-12-22T17:58:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "La Nación",
+      "titulo": "El riesgo país sube, pero se mantiene por debajo de los 800 puntos",
+      "link": "https://www.lanacion.com.ar/economia/las-acciones-y-los-bonos-argentinos-resisten-a-las-bajas-en-las-bolsas-globales-nid22122026/",
+      "fecha": "2026-12-22T17:57:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "La Nación",
+      "titulo": "Qué se sabe de los ciberataques a los supermercados Coto y La Anónima en la Argentina",
+      "link": "https://www.lanacion.com.ar/tecnologia/que-se-sabe-de-los-supuestos-ciberataques-a-los-supermercados-coto-y-la-anonima-en-la-argentina-nid22122026/",
+      "fecha": "2026-12-22T17:53:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "Súper martes del Gobierno: Milei siguió desde Olivos el traspié en el Senado y prepara la cadena nacional",
+      "link": "https://www.infobae.com/politica/2026/12/22/super-martes-del-gobierno-milei-siguio-desde-olivos-el-traspie-en-el-senado-y-prepara-la-cadena-nacional/",
+      "fecha": "2026-12-22T17:38:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "La Cámara de Diputados aprobó el Presupuesto 2027 con las modificaciones en las partidas universitarias",
+      "link": "https://www.infobae.com/politica/2026/12/22/diputados-en-vivo-el-oficialismo-logro-el-quorum-y-se-debate-para-aprobar-el-presupuesto-2027-y-el-super-rigi/",
+      "fecha": "2026-12-22T17:57:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Concluye el proceso de acreditación de diputados en el Congreso, con Feijóo, Abascal, Colau y Rufián entre los rezagados",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/22/concluye-el-proceso-de-acreditacion-de-diputados-en-el-congreso-con-feijoo-abascal-colau-y-rufian-entre-los-rezagados/",
+      "fecha": "2026-12-22T17:46:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "El TPS de unos 600.000 venezolanos sigue en suspenso: qué resolvió el Noveno Circuito y qué debe decidir ahora la Corte Suprema",
+      "link": "https://www.infobae.com/estados-unidos/2026/12/22/el-tps-de-unos-600000-venezolanos-sigue-en-suspenso-que-resolvio-el-noveno-circuito-y-que-debe-decidir-ahora-la-corte-suprema/",
+      "fecha": "2026-12-22T17:49:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy martes 22 de diciembre en México: peso mexicano tropieza en plena semana navideña",
+      "link": "https://www.infobae.com/mexico/2026/12/22/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-22-de-diciembre/",
+      "fecha": "2026-12-22T17:47:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "Argentina lanza licitación para construir su cuarta central nuclear de energía",
+      "link": "https://www.infobae.com/america/agencias/2026/12/22/argentina-lanza-licitacion-para-construir-su-cuarta-central-nuclear-de-energia/",
+      "fecha": "2026-12-22T17:46:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Juicio de los cuadernos: el Tribunal habilitó la feria y habrá cuatro audiencias la última semana de enero",
+      "link": "https://www.infobae.com/judiciales/2026/12/22/juicio-de-los-cuadernos-el-tribunal-escucha-testigos-en-la-previa-del-receso-de-verano/",
+      "fecha": "2026-12-22T17:49:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "Bono FEN de S/200 y S/500: ¿Cuándo se pagarán los apoyos económicos, según el MEF?",
+      "link": "https://www.infobae.com/peru/2026/12/22/bono-fen-de-s200-y-s500-cuando-se-pagaran-los-apoyos-economicos-segun-el-mef/",
+      "fecha": "2026-12-22T17:42:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "Cobrarán cuota de 3 mil 500 pesos a restaurantes en Acapulco por venta de cenas navideñas, denuncian comerciantes",
+      "link": "https://www.infobae.com/mexico/2026/12/22/cobraran-cuota-a-restaurantes-en-acapulco-por-venta-de-cenas-navidenas-denuncian-comerciantes/",
+      "fecha": "2026-12-22T17:39:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "Infobae",
+      "titulo": "Se sorteó el fixture de los torneos de Primera División de 2027: el Superclásico entre Boca y River será en la fecha 10",
+      "link": "https://www.infobae.com/deportes/2026/12/22/se-sortea-el-fixture-de-los-torneos-de-primera-division-de-2027-todo-lo-que-hay-que-saber/",
+      "fecha": "2026-12-22T17:58:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "Infobae",
+      "titulo": "Un médico muerto por dengue y papa a diez soles el kilo, las primeras señales de un fenómeno del Niño sin precedentes en Perú",
+      "link": "https://www.infobae.com/peru/2026/12/22/un-medico-muerto-por-dengue-y-papa-a-diez-soles-el-kilo-las-primeras-senales-de-un-fenomeno-del-nino-sin-precedentes-en-peru/",
+      "fecha": "2026-12-22T17:58:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "Infobae",
+      "titulo": "Hugo Camberos habla por primera vez sobre cómo vivió el estremecedor codazo de Omar Campos en la Final ante Cruz Azul",
+      "link": "https://www.infobae.com/mexico/deportes/2026/12/22/hugo-camberos-habla-por-primera-vez-sobre-como-vivio-el-estremecedor-codazo-de-omar-campos-en-la-final-ante-cruz-azul/",
+      "fecha": "2026-12-22T17:57:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "Infobae",
+      "titulo": "Fiscalía amplía imputación de cargos contra el exsenador Miguel Ángel Pinto por presunta violencia sexual",
+      "link": "https://www.infobae.com/colombia/2026/12/22/fiscalia-amplia-imputacion-de-cargos-contra-el-exsenador-miguel-angel-pinto-por-presunta-violencia-sexual/",
+      "fecha": "2026-12-22T17:57:15+00:00",
+      "resumen": ""
+    }
+  ]
+}

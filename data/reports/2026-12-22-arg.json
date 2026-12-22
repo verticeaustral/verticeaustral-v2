@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-22-arg",
+  "fecha": "2026-12-22",
+  "modo": "arg",
+  "version_editorial": 3,
+  "acontecimiento": "El Senado postergó el tratamiento del acuerdo comercial entre Argentina y Estados Unidos por falta de quórum, en la sesión del día.",
+  "generado": "2026-12-22T17:59:46.318213+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Senado posterga el acuerdo con Estados Unidos: sin quórum, el oficialismo cede tiempo",
+    "bajada": "El tratamiento quedó para más adelante; los medios difieren en si fue acuerdo político o falta de quórum del oficialismo.",
+    "reconstruccion": "La Nación informa que el oficialismo no logró quórum; Clarín, que la postergación se convino tras negociaciones con la oposición, con Villarruel pidiendo votar sin presiones ni apuros. Infobae suma que Milei siguió desde Olivos y prepara una cadena nacional.",
+    "lectura_estrategica": "Interpretación: la demora muestra el costo de llevar un acuerdo externo al recinto sin votos asegurados. Si los aliados no bajan, el quórum se vuelve un instrumento de negociación. Las versiones de Clarín y La Nación pueden convivir: una postergación negociada puede originarse en la falta de quórum. Hipótesis: el Gobierno usará la cadena nacional para reencuadrar el episodio mientras reordena apoyos. Incertidumbre: cuánto dura la demora y si habrá cambios para conseguir votos.",
+    "limites": "La muestra son tres titulares con extractos breves del mismo día, sin el texto de las notas ni del acuerdo, por lo que no permite verificar las causas de la postergación.",
+    "medios": [
+      {
+        "id": "F9",
+        "encuadre": "Clarín cubre en vivo y presenta la postergación como resultado de negociaciones entre oficialismo y oposición. Llama \"polémico\" al convenio y cita a Villarruel: votarlo \"sin presiones ni apuros\". El titular usa voz pasiva: \"se pospuso\"."
+      },
+      {
+        "id": "F19",
+        "encuadre": "La Nación pone al Gobierno como sujeto: \"debió postergar\" por falta de quórum. Enumera críticas opositoras, presión oficial y aliados que no quisieron bajar al recinto."
+      },
+      {
+        "id": "F33",
+        "encuadre": "Infobae habla de \"traspié\" dentro de un \"súper martes\" y centra la escena en Milei: Olivos, reunión de Gabinete, cadena nacional con brindis. El Senado aparece como un episodio de la agenda presidencial."
+      }
+    ],
+    "variables": [
+      "Fecha fijada para la nueva sesión del Senado sobre el acuerdo con Estados Unidos",
+      "Presencia o ausencia de los aliados del oficialismo en el recinto cuando se vuelva a convocar",
+      "Contenido de la cadena nacional de Milei y eventual mención al acuerdo comercial"
+    ],
+    "palabras": 316
+  },
+  "fuentes": [
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Senado hoy, EN VIVO: se pospuso la sesión por el acuerdo comercial entre Argentina y Estados Unidos",
+      "link": "https://www.clarin.com/politica/senado-hoy-vivo-debate-votacion-acuerdo-comercial-argentina-estados-unidos_0_B03n2Abw0B.html",
+      "fecha": "2026-12-22T11:47:34+00:00"
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "El Gobierno debió postergar en el Senado el tratamiento del acuerdo entre la Argentina y Estados Unidos",
+      "link": "https://www.lanacion.com.ar/politica/el-gobierno-debio-postergar-en-el-senado-el-tratamiento-del-acuerdo-entre-la-argentina-y-estados-nid22122026/",
+      "fecha": "2026-12-22T17:52:40+00:00"
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "Súper martes del Gobierno: Milei siguió desde Olivos el traspié en el Senado y prepara la cadena nacional",
+      "link": "https://www.infobae.com/politica/2026/12/22/super-martes-del-gobierno-milei-siguio-desde-olivos-el-traspie-en-el-senado-y-prepara-la-cadena-nacional/",
+      "fecha": "2026-12-22T17:38:46+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [
+    "reconstruccion: oración eliminada por cifra sin respaldo en el material"
+  ],
+  "uso": {
+    "usd": 0.038486,
+    "tokens": {
+      "entrada": 9245,
+      "salida": 3961
+    }
+  }
+}
