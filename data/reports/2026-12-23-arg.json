@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-23-arg",
+  "fecha": "2026-12-23",
+  "modo": "arg",
+  "version_editorial": 3,
+  "acontecimiento": "Identificación del sospechoso de enviar paquetes bomba a YPF y Parques Nacionales, con allanamientos a una organización anarquista en Avellaneda y pedido de captura por estar prófugo.",
+  "generado": "2026-12-23T17:55:32.862519+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Paquetes bomba en YPF y Parques Nacionales: allanamiento anarquista y sospechoso prófugo",
+    "bajada": "Los tres textos coinciden en el allanamiento y la búsqueda de un prófugo; varía el énfasis sobre el detenido y la conexión con otros ataques.",
+    "reconstruccion": "Se identificó al presunto autor de los paquetes bomba enviados a YPF y Parques Nacionales. Infobae lo nombra como Tomás Oscar Schenberger, de 39 años, oriundo de Pilar, y informa que se ordenó su captura. El martes por la noche, por orden del juez federal Ariel Lijo, se allanó una organización anarquista en Avellaneda, donde detuvieron a otro presunto involucrado. Clarín habla de posible conexión con otros ataques.",
+    "lectura_estrategica": "Interpretación: allanamiento y orden de captura indican una investigación con sospechoso individualizado, aunque el prófugo mantiene la incertidumbre. Hipótesis: YPF y Parques Nacionales como destinatarios podrían leerse como blancos corporativos e institucionales, pero el material no informa móvil ni autoría probada. Las diferencias sobre quién está detenido sugieren información en consolidación. Si se confirma un vínculo con otros ataques, el caso pasaría de hecho puntual a posible red; la señal sería una imputación conjunta.",
+    "limites": "Son tres titulares con extractos breves, sin texto completo ni fuentes oficiales, lo que impide verificar quién está detenido o la autoría.",
+    "medios": [
+      {
+        "id": "F10",
+        "encuadre": "Clarín enfatiza la identificación y la condición de prófugo, y anticipa fotos y notas de amenazas. El extracto, en frases cortas, usa el potencial: «habría conexión con otros ataques»."
+      },
+      {
+        "id": "F24",
+        "encuadre": "La Nación titula con «el detenido» y «el prófugo que armó el explosivo». El extracto dice que «el sospechoso fue apresado» en un «reducto anarquista», formulación que contrasta con los otros dos medios."
+      },
+      {
+        "id": "F43",
+        "encuadre": "Infobae prioriza datos formales: nombre, edad, origen, orden de captura, juez Lijo y momento del allanamiento. Usa «principal sospechoso» y «presunto involucrado», lenguaje de cautela judicial."
+      }
+    ],
+    "variables": [
+      "Concreción de la captura de Schenberger y su situación procesal ante el juez Lijo",
+      "Cantidad de detenidos confirmada oficialmente y su relación con el local allanado",
+      "Pruebas judiciales de conexión con los otros ataques que menciona Clarín"
+    ],
+    "palabras": 326
+  },
+  "fuentes": [
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Identificaron a quien envió los paquetes bomba a YPF y Parques Nacionales: las fotos y las notas de amenazas",
+      "link": "https://www.clarin.com/politica/identificaron-envio-paquetes-bomba-ypf-parques-fotos-notas-amenazas_0_SCvKx04TJI.html",
+      "fecha": "2026-12-23T15:22:46+00:00"
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Paquete bomba en YPF: quién es el detenido y qué se sabe del prófugo que armó el explosivo",
+      "link": "https://www.lanacion.com.ar/seguridad/paquete-bomba-en-ypf-quien-es-el-detenido-y-que-se-sabe-del-profugo-que-armo-el-explosivo-nid23122026/",
+      "fecha": "2026-12-23T17:03:47+00:00"
+    },
+    {
+      "id": "F43",
+      "portal": "Infobae",
+      "titulo": "Paquetes bomba en YPF y Parques Nacionales: ordenaron la captura del principal sospechoso",
+      "link": "https://www.infobae.com/judiciales/2026/12/23/paquetes-bomba-en-ypf-y-parques-nacionales-ordenaron-la-captura-del-principal-sospechoso/",
+      "fecha": "2026-12-23T17:32:02+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.058677,
+    "tokens": {
+      "entrada": 9257,
+      "salida": 6059
+    }
+  }
+}

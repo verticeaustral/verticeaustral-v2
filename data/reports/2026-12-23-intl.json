@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-23-intl",
+  "fecha": "2026-12-23",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "Primera reunión presencial entre el presidente Trump y el primer ministro israelí Gadi Eisenkot en Mar-a-Lago (Florida), en la que se abordaron Irán y Gaza.",
+  "generado": "2026-12-23T17:55:32.862519+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Eisenkot y Trump proyectan unidad sobre Irán, con plazos abiertos",
+    "bajada": "En su primer encuentro en Mar-a-Lago, Trump combinó una advertencia a Teherán con la ausencia de un plan inmediato de acción.",
+    "reconstruccion": "Trump recibió en Mar-a-Lago, Florida, al primer ministro israelí Gadi Eisenkot, en el primer encuentro desde que Benjamin Netanyahu fue desplazado del poder. Según los titulares, hablaron de Irán y Gaza, y en privado también de la ayuda estadounidense. Antes de la reunión, Netanyahu acusó a Eisenkot de frenar un ataque a Irán.",
+    "lectura_estrategica": "Interpretación: advertir en público sin fijar plazos mantiene la presión sobre Irán y evita que Washington quede atado a una fecha. Hipótesis: Eisenkot busca ganar confianza en Washington y distanciarse de Netanyahu, cuya acusación suma presión interna sobre cualquier postergación. Queda incierto si la ayuda estadounidense y Gaza condicionan esa cautela; el material no lo aclara.",
+    "limites": "Se dispone solo de cuatro titulares y extractos, dos del mismo medio, sin el texto completo ni las declaraciones literales de los participantes.",
+    "medios": [
+      {
+        "id": "F1",
+        "encuadre": "El lenguaje es de disuasión y alineamiento entre ambos líderes."
+      },
+      {
+        "id": "F7",
+        "encuadre": "El énfasis está en el estilo y en la relación bilateral."
+      },
+      {
+        "id": "F18",
+        "encuadre": "Menciona además conversaciones privadas sobre ayuda estadounidense y presenta la visita como la primera desde la salida de Netanyahu."
+      },
+      {
+        "id": "F32",
+        "encuadre": "Anticipa la reunión con Gaza e Irán como temas, pero destaca que Netanyahu «roba protagonismo» al acusar a Eisenkot de frenar un ataque «contundente» que había dejado aprobado."
+      }
+    ],
+    "variables": [
+      "Declaraciones de Trump o de Teherán sobre consecuencias concretas o plazos de una acción contra Irán",
+      "Respuesta de Eisenkot o su gobierno a la acusación de Netanyahu sobre el ataque frenado",
+      "Anuncios sobre ayuda estadounidense a Israel o decisiones sobre Gaza posteriores a la reunión"
+    ],
+    "palabras": 276
+  },
+  "fuentes": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+      "fecha": "2026-12-23T13:32:55+00:00"
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "fecha": "2026-12-23T16:14:08+00:00"
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+      "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "fecha": "2026-12-23T00:57:38+00:00"
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Trump y el primer ministro israelí hablarán de Gaza y la guerra de Irán en su reunión en Florida",
+      "link": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
+      "fecha": "2026-12-22T18:54:08+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [
+    "reconstruccion: oración eliminada por cita sin respaldo en el material",
+    "encuadre F1: oración eliminada por cita sin respaldo en el material",
+    "encuadre F7: oración eliminada por cita sin respaldo en el material",
+    "encuadre F18: oración eliminada por cita sin respaldo en el material"
+  ],
+  "uso": {
+    "usd": 0.031773,
+    "tokens": {
+      "entrada": 8750,
+      "salida": 3367
+    }
+  }
+}

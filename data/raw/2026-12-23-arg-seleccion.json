@@ -1,0 +1,391 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Identificación del sospechoso de enviar paquetes bomba a YPF y Parques Nacionales, con allanamientos a una organización anarquista en Avellaneda y pedido de captura por estar prófugo.\",\"ids\":[\"F10\",\"F24\",\"F43\"]}",
+  "uso": {
+    "entrada": 6851,
+    "salida": 780
+  },
+  "dia": "2026-12-23",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.001075,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "Presupuesto 2027: el Consejo Universitario celebró el aumento de fondos, pero le exigió a Milei que cumpla la ley de financiamiento",
+      "link": "https://www.clarin.com/politica/presupuesto-2027-consejo-universitario-celebro-aumento-fondos-exigio-milei-cumpla-ley-financiamiento_0_ZfPUckCu7V.html",
+      "fecha": "2026-12-23T14:29:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Los bonistas quieren cobrar y adelante de ellos, en la fila, asoma uno con coronita: el FMI",
+      "link": "https://www.clarin.com/economia/bonistas-quieren-cobrar-adelante-fila-asoma-coronita-fmi_0_Nj9dKyS18l.html",
+      "fecha": "2026-12-22T23:27:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Un juez criticado por la Corte Suprema integrará el tribunal que debe resolver una causa clave contra Tapia y Toviggino",
+      "link": "https://www.clarin.com/politica/juez-criticado-corte-suprema-integrara-tribunal-debe-resolver-causa-clave-tapia-toviggino_0_bwCkuA6Bos.html",
+      "fecha": "2026-12-23T15:31:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Javier Milei, EN VIVO: a qué hora es la entrevista del Presidente con Pedro Rosemblat",
+      "link": "https://www.clarin.com/politica/javier-milei-vivo-cadena-nacional-presidente-da-entrevista-streaming-opositor_0_doR8rsI5ra.html",
+      "fecha": "2026-12-23T11:37:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este miércoles 23 de diciembre",
+      "link": "https://www.clarin.com/economia/dolar-hoy-dolar-blue-vivo-cotizacion-riesgo-pais-ultimas-noticias-miercoles-23-diciembre_0_AdTx2hzS8q.html",
+      "fecha": "2026-12-23T10:53:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Por cadena nacional, Milei buscó mostrar solidez financiera para el año electoral: \"Contamos con un muro a prueba de desestabilizaciones cambiarias\"",
+      "link": "https://www.clarin.com/politica/cadena-nacional-milei-busco-mostrar-solidez-financiera-ano-electoral-contamos-muro-prueba-desestabilizaciones-cambiarias_0_jDzCbObrZ9.html",
+      "fecha": "2026-12-23T02:26:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "Créditos UVA: la Corte Suprema avaló límites al aumento de las cuotas en los préstamos hipotecarios",
+      "link": "https://www.clarin.com/economia/creditos-uva-corte-suprema-avalo-limites-aumento-cuotas-prestamos-hipotecarios_0_fQj75BWZgp.html",
+      "fecha": "2026-12-23T16:57:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "\"Te juego\": Patricia Bullrich desafía a Javier Milei y diseña con su mesa chica la estrategia para 2027",
+      "link": "https://www.clarin.com/politica/juego-patricia-bullrich-desafia-javier-milei-disena-mesa-chica-estrategia-2027_0_SxjNPEVpU1.html",
+      "fecha": "2026-12-23T15:59:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Lo que dejó la cadena de Milei: moderación autoimpuesta, provocaciones al kirchnerismo y pronósticos repetidos",
+      "link": "https://www.clarin.com/politica/dejo-cadena-milei-moderacion-autoimpuesta-provocaciones-kirchnerismo-pronosticos-repetidos_0_A25k2QdzqU.html",
+      "fecha": "2026-12-23T15:56:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Identificaron a quien envió los paquetes bomba a YPF y Parques Nacionales: las fotos y las notas de amenazas",
+      "link": "https://www.clarin.com/politica/identificaron-envio-paquetes-bomba-ypf-parques-fotos-notas-amenazas_0_SCvKx04TJI.html",
+      "fecha": "2026-12-23T15:22:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "El Gobierno declaró la emergencia agropecuaria en Entre Ríos por las inundaciones ocasionadas por las crecidas del Paraná y Paraguay",
+      "link": "https://www.clarin.com/rural/gobierno-declaro-emergencia-agropecuaria-rios-inundaciones-ocasionadas-crecidas-parana-paraguay_0_Hg6HLfxz0r.html",
+      "fecha": "2026-12-23T14:20:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Intento de atentado en YPF: allanan en Avellaneda la casa de un sospechoso de haber plantado el paquete bomba",
+      "link": "https://www.clarin.com/politica/intento-atentado-ypf-allanan-avellaneda-casa-sospechoso-plantado-paquete-bomba_0_0DRfOTQYqN.html",
+      "fecha": "2026-12-23T01:33:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Chile: el presidente Kast echó al jefe de petrolera estatal chilena por nexos con la minera que contaminó el río Mapocho",
+      "link": "https://www.clarin.com/mundo/chile-presidente-kast-echo-jefe-petrolera-estatal-chilena-nexos-minera-contamino-rio-mapocho_0_GrxqpgHznQ.html",
+      "fecha": "2026-12-23T17:09:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "Avengers en números: los millones detrás del fenómeno mundial de Marvel",
+      "link": "https://www.clarin.com/espectaculos/avengers-numeros-millones-detras-fenomeno-mundial-marvel_0_1Q0drDcqBx.html",
+      "fecha": "2026-12-23T17:09:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "Polémica por los \"lobos terribles\" con una investigación que plantea dudas sobre la ingeniería genética de los animales: quién tiene razón",
+      "link": "https://www.clarin.com/estados-unidos/polemica-lobos-terribles-investigacion-plantea-dudas-ingenieria-genetica-animales-razon_0_syKSMxURJ0.html",
+      "fecha": "2026-12-23T17:05:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "Clarín",
+      "titulo": "Salario mínimo: los estados y ciudades de Estados Unidos que aumentarán el pago por hora en 2027",
+      "link": "https://www.clarin.com/estados-unidos/salario-minimo-estados-ciudades-estados-unidos-aumentaran-pago-hora-2027_0_x6KDAHCZNB.html",
+      "fecha": "2026-12-23T17:01:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "Clarín",
+      "titulo": "James Matthew Barrie, escritor escocés y creador de Peter Pan, sobre la infancia y la madurez: \"Todos los niños, excepto uno, crecen\"",
+      "link": "https://www.clarin.com/internacional/james-matthew-barrie-escritor-escoces-creador-peter-pan-infancia-madurez-ninos-excepto-crecen_0_k3WetSDG6n.html",
+      "fecha": "2026-12-23T16:59:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este miércoles 23 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid23122026/",
+      "fecha": "2026-12-23T17:35:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "La Rural celebró el fallo de la Corte Suprema por el predio de Palermo, pero aún queda una disputa judicial pendiente",
+      "link": "https://www.lanacion.com.ar/economia/campo/la-rural-celebro-el-fallo-de-la-corte-suprema-por-el-predio-de-palermo-pero-aun-queda-una-disputa-nid23122026/",
+      "fecha": "2026-12-23T16:18:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "Encuesta: retrocedió un 17% la confianza del campo y para la mitad de los productores las políticas de Milei para el sector no cumplieron sus expectativas",
+      "link": "https://www.lanacion.com.ar/economia/campo/encuesta-retrocedio-un-17-la-confianza-del-campo-y-para-la-mitad-de-los-productores-las-politicas-de-nid23122026/",
+      "fecha": "2026-12-23T15:15:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "A qué hora es la entrevista de Javier Milei con Pedro Rosemblat hoy",
+      "link": "https://www.lanacion.com.ar/politica/a-que-hora-es-la-entrevista-de-javier-milei-con-pedro-rosemblat-hoy-nid23122026/",
+      "fecha": "2026-12-23T17:41:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento” en la previa a su entrevista con Pedro Rosemblat",
+      "link": "https://www.lanacion.com.ar/politica/las-medidas-de-javier-milei-en-vivo-el-presidente-dijo-que-2027-sera-un-ano-de-crecimiento-nid23122026/",
+      "fecha": "2026-12-23T17:33:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "Entrevista de Javier Milei y Pedro Rosemblat, EN VIVO: hora, temas y dónde verla",
+      "link": "https://www.lanacion.com.ar/politica/entrevista-de-javier-milei-y-pedro-rosemblat-en-vivo-hora-temas-y-donde-verla-nid23122026/",
+      "fecha": "2026-12-23T17:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Paquete bomba en YPF: quién es el detenido y qué se sabe del prófugo que armó el explosivo",
+      "link": "https://www.lanacion.com.ar/seguridad/paquete-bomba-en-ypf-quien-es-el-detenido-y-que-se-sabe-del-profugo-que-armo-el-explosivo-nid23122026/",
+      "fecha": "2026-12-23T17:03:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "En el Gobierno creen que el nuevo video de Patricia Bullrich pasa desapercibido por el fin de año",
+      "link": "https://www.lanacion.com.ar/politica/en-el-gobierno-creen-que-el-nuevo-video-de-patricia-bullrich-pasa-desapercibido-por-el-fin-de-ano-nid23122026/",
+      "fecha": "2026-12-23T16:16:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "RIGI: aprobaron un proyecto por US$1068 millones para el desarrollo de dos áreas de Vaca Muerta",
+      "link": "https://www.lanacion.com.ar/economia/rigi-aprobaron-un-proyecto-por-us1068-millones-para-el-desarrollo-de-dos-areas-de-vaca-muerta-nid23122026/",
+      "fecha": "2026-12-23T16:02:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Así es el “muro” de 120.000 millones de dólares para evitar corridas cambiarias en 2027",
+      "link": "https://www.lanacion.com.ar/economia/como-se-compone-el-blindaje-por-us120000-millones-que-anuncio-javier-milei-en-la-cadena-nacional-nid23122026/",
+      "fecha": "2026-12-23T17:38:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "Un megaoperativo en ocho estados de Brasil desbarata un presunto plan de ataques para la asunción de Lula",
+      "link": "https://www.lanacion.com.ar/el-mundo/un-megaoperativo-en-ocho-estados-de-brasil-desbarata-un-presunto-plan-de-ataques-para-la-asuncion-de-nid23122026/",
+      "fecha": "2026-12-23T15:41:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "Desafiante video de Patricia Bullrich ante el año electoral, con una sugestiva alusión al 10 de diciembre: “Nos vemos en 2027″",
+      "link": "https://www.lanacion.com.ar/politica/otro-desafiante-video-de-bullrich-en-medio-de-la-interna-y-ante-el-ano-electoral-nos-vemos-en-2027-nid23122026/",
+      "fecha": "2026-12-23T15:24:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "La Nación",
+      "titulo": "La casa de casi US$4 millones que Tini Stoessel y Rodrigo De Paul tienen en Miami: ¿está cerca de la de Messi?",
+      "link": "https://www.lanacion.com.ar/propiedades/casas-y-departamentos/la-casa-de-casi-us4-millones-que-tini-stoessel-y-rodrigo-de-paul-tienen-en-miami-cerca-de-la-de-nid23122026/",
+      "fecha": "2026-12-23T17:51:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "La Nación",
+      "titulo": "Guillermo Barros Schelotto fue presentado como nuevo entrenador de Racing",
+      "link": "https://www.lanacion.com.ar/deportes/futbol/racing/guillermo-barros-schelotto-fue-presentado-como-nuevo-entrenador-de-racing-nid23122026/",
+      "fecha": "2026-12-23T17:49:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "La Nación",
+      "titulo": "“El enemigo de mi enemigo”: buscan virus en aguas servidas para frenar superbacterias y evitar amputaciones",
+      "link": "https://www.lanacion.com.ar/sociedad/el-enemigo-de-mi-enemigo-buscan-virus-en-aguas-servidas-para-frenar-superbacterias-y-evitar-nid23122026/",
+      "fecha": "2026-12-23T17:49:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "La Nación",
+      "titulo": "A qué hora es la superluna de este miércoles y desde dónde se verá",
+      "link": "https://www.lanacion.com.ar/lifestyle/a-que-hora-es-la-superluna-de-este-miercoles-y-desde-donde-se-vera-nid23122026/",
+      "fecha": "2026-12-23T17:49:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "La Nación",
+      "titulo": "Google, en medio de una polémica tras admitir que el uso de IA en las búsquedas perjudica el tráfico web",
+      "link": "https://www.lanacion.com.ar/economia/IA/google-en-medio-de-una-polemica-tras-admitir-que-el-uso-de-ia-en-las-busquedas-perjudica-el-trafico-nid23122026/",
+      "fecha": "2026-12-23T17:49:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Así ha sido el primer día de cole en el Congreso: tres horas de ‘gloria’ para Vox, diputados peleándose por el mejor sillón y variedad de ‘outfits’",
+      "link": "https://www.infobae.com/espana/2026/12/23/asi-ha-sido-el-primer-dia-de-cole-en-el-congreso-tres-horas-de-gloria-para-vox-diputados-peleandose-por-el-mejor-sillon-y-variedad-de-outfits/",
+      "fecha": "2026-12-23T17:22:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Las vacaciones del Gabinete: Milei seguirá activo y los funcionarios tendrán un plazo definido para tomarse descanso",
+      "link": "https://www.infobae.com/politica/2026/12/23/las-vacaciones-del-gabinete-milei-seguira-activo-y-los-funcionarios-tendran-un-plazo-definido-para-tomarse-descanso/",
+      "fecha": "2026-12-23T17:16:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "Felipe VI recibe a Cayetana Álvarez de Toledo tras su elección como presidenta del Congreso de los Diputados",
+      "link": "https://www.infobae.com/espana/2026/12/23/felipe-vi-recibe-a-cayetana-alvarez-de-toledo-tras-su-eleccion-como-presidenta-del-congreso-de-los-diputados/",
+      "fecha": "2026-12-23T17:11:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "Murió el monseñor Julio César Vidal Ortiz, que participó en el proceso de paz con las extintas Autodefensas Unidas de Colombia en el gobierno de Álvaro Uribe: esto es lo que se sabe",
+      "link": "https://www.infobae.com/colombia/2026/12/23/murio-el-monsenor-julio-cesar-vidal-ortiz-que-participo-en-el-proceso-de-paz-con-las-extintas-autodefensas-unidas-de-colombia-esto-es-lo-que-se-sabe/",
+      "fecha": "2026-12-23T17:51:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "El Gobierno francés adelantó las elecciones presidenciales de 2027",
+      "link": "https://www.infobae.com/america/mundo/2026/12/23/el-gobierno-frances-adelanto-las-elecciones-presidenciales-de-2027/",
+      "fecha": "2026-12-23T17:51:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "Entrevista a Milei de Pedro Rosemblat, en vivo: a qué hora es, cómo verla y qué temas abordará",
+      "link": "https://www.infobae.com/politica/2026/12/23/entrevista-a-milei-de-pedro-rosemblat-en-vivo-a-que-hora-es-como-verla-y-que-temas-abordara/",
+      "fecha": "2026-12-23T17:49:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "El Rey, ante su primer mensaje de Navidad con un Gobierno en funciones y otro distinto en camino",
+      "link": "https://www.infobae.com/america/agencias/2026/12/23/el-rey-ante-su-primer-mensaje-de-navidad-con-un-gobierno-en-funciones-y-otro-distinto-en-camino/",
+      "fecha": "2026-12-23T17:45:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "Infobae",
+      "titulo": "“Perdió la sorpresa”: el Gobierno le baja el tono al video de Bullrich y asegura que busca llamar la atención",
+      "link": "https://www.infobae.com/politica/2026/12/23/perdio-la-sorpresa-el-gobierno-le-baja-el-tono-al-video-de-bullrich-y-asegura-que-busca-llamar-la-atencion/",
+      "fecha": "2026-12-23T17:45:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "Infobae",
+      "titulo": "Paquetes bomba en YPF y Parques Nacionales: ordenaron la captura del principal sospechoso",
+      "link": "https://www.infobae.com/judiciales/2026/12/23/paquetes-bomba-en-ypf-y-parques-nacionales-ordenaron-la-captura-del-principal-sospechoso/",
+      "fecha": "2026-12-23T17:32:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "Infobae",
+      "titulo": "El Gobierno de Perú descarta dar el indulto al expresidente Toledo y deja las cautelares en manos de la Justicia",
+      "link": "https://www.infobae.com/america/agencias/2026/12/23/el-gobierno-de-peru-descarta-dar-el-indulto-al-expresidente-toledo-y-deja-las-cautelares-en-manos-de-la-justicia/",
+      "fecha": "2026-12-23T17:30:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "Infobae",
+      "titulo": "Las 5 tradiciones navideñas más curiosas del mundo: de leer libros en Islandia a quemar zapatos en Grecia",
+      "link": "https://www.infobae.com/tendencias/2026/12/20/las-navidades-que-rompen-con-el-imaginario-clasico-5-rituales-de-diciembre-alrededor-del-mundo/",
+      "fecha": "2026-12-23T17:50:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "Infobae",
+      "titulo": "Nueva denuncia contra Rtvc por supuesto ‘derroche’ en fiesta de cumpleaños del sistema de medios: habría costado más de $330 millones en solo 3 horas",
+      "link": "https://www.infobae.com/colombia/2026/12/23/nueva-denuncia-contra-rtvc-por-supuesto-derroche-en-fiesta-de-cumpleanos-del-sistema-de-medios-habria-costado-mas-de-330-millones-en-solo-3-horas/",
+      "fecha": "2026-12-23T17:50:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F47",
+      "portal": "Infobae",
+      "titulo": "Hallaron muerto a un rabino israelí en un hotel de Balvanera: investigan las circunstancias de su muerte",
+      "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/hallaron-muerto-a-un-rabino-israeli-en-un-hotel-de-balvanera-investigan-las-circunstancias-de-su-muerte/",
+      "fecha": "2026-12-23T17:49:53+00:00",
+      "resumen": ""
+    }
+  ]
+}

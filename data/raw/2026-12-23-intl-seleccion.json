@@ -1,0 +1,391 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Primera reunión presencial entre el presidente Trump y el primer ministro israelí Gadi Eisenkot en Mar-a-Lago (Florida), en la que se abordaron Irán y Gaza.\",\"ids\":[\"F1\",\"F7\",\"F18\",\"F32\"]}",
+  "uso": {
+    "entrada": 6179,
+    "salida": 806
+  },
+  "dia": "2026-12-23",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.001021,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+      "fecha": "2026-12-23T13:32:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+      "link": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+      "fecha": "2026-12-23T17:22:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Russia Attacks Ukraine Ahead of Christmas Truce",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "fecha": "2026-12-23T16:43:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html",
+      "fecha": "2026-12-22T20:17:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+      "link": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+      "fecha": "2026-12-23T16:24:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "Here’s How the United States Is Ruling Venezuela",
+      "link": "https://www.nytimes.com/article/venezuela-government-us-trump.html",
+      "fecha": "2026-12-23T13:52:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "fecha": "2026-12-23T16:14:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
+      "link": "https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html",
+      "fecha": "2026-12-23T11:00:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+      "fecha": "2026-12-23T03:39:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "In Congress, Trump’s Republican Trifecta Limps to the Finish",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html",
+      "fecha": "2026-12-22T22:24:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Eisenkot to Give Trump Symbolic Gifts in Their First Meeting",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-trump-gift.html",
+      "fecha": "2026-12-22T20:44:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Trump Will Sign Farm Bill Into Law After SNAP Cuts Delayed Its Passage",
+      "link": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+      "fecha": "2026-12-23T17:41:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+      "fecha": "2026-12-23T17:33:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
+      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
+      "fecha": "2026-12-23T17:30:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "fecha": "2026-12-23T17:25:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
+      "fecha": "2026-12-23T17:23:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "fecha": "2026-12-23T14:22:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+      "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "fecha": "2026-12-23T00:57:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+      "link": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+      "fecha": "2026-12-23T16:12:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+      "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "fecha": "2026-12-23T17:21:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "'We are suffering': parts of south-west Brazil submerged by flooding - video",
+      "link": "https://www.theguardian.com/world/video/2026/dec/23/we-are-suffering-parts-of-south-west-brazil-submerged-by-flooding-video",
+      "fecha": "2026-12-23T15:20:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+      "link": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+      "fecha": "2026-12-23T11:55:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "fecha": "2026-12-23T17:14:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "Family values: Trump sons’ business dealings in Democrats’ sights in 2027",
+      "link": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
+      "fecha": "2026-12-23T13:00:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+      "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+      "fecha": "2026-12-23T11:00:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "link": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "fecha": "2026-12-22T18:01:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
+      "link": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
+      "fecha": "2026-12-23T16:23:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+      "fecha": "2026-12-23T13:35:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "Woman arrested after two alleged bleach attacks on New York subway",
+      "link": "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest",
+      "fecha": "2026-12-23T17:43:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "The Guardian",
+      "titulo": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+      "link": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+      "fecha": "2026-12-23T17:41:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "The Guardian",
+      "titulo": "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+      "fecha": "2026-12-23T17:38:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Trump y el primer ministro israelí hablarán de Gaza y la guerra de Irán en su reunión en Florida",
+      "link": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
+      "fecha": "2026-12-22T18:54:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "Trump afirma que EE UU e Israel no tienen “planes inmediatos” de lanzar nuevos ataques sobre Irán",
+      "link": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html",
+      "fecha": "2026-12-23T01:02:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
+      "link": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html",
+      "fecha": "2026-12-23T17:47:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Andréi Kurkov, escritor: “En Ucrania, la literatura es terapia, motivación, documentación y contrapropaganda”",
+      "link": "https://elpais.com/cultura/2026-12-23/andrei-kurkov-escritor-en-ucrania-la-literatura-es-terapia-motivacion-documentacion-y-contrapropaganda.html",
+      "fecha": "2026-12-23T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "Andrey Kurkov, writer: ‘In Ukraine, literature is therapy, motivation, documentation and counterpropaganda’",
+      "link": "https://english.elpais.com/culture/2026-12-23/andrey-kurkov-writer-in-ukraine-literature-is-therapy-motivation-documentation-and-counterpropaganda.html",
+      "fecha": "2026-12-23T16:43:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "US Congress opens new chapter in standoff with China over chips used in AI",
+      "link": "https://english.elpais.com/usa/2026-12-23/us-congress-opens-new-chapter-in-standoff-with-china-over-chips-used-in-ai.html",
+      "fecha": "2026-12-23T11:51:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "La guerra en Ucrania acelera el rumbo proeuropeo de Moldavia",
+      "link": "https://elpais.com/internacional/2026-12-23/la-guerra-en-ucrania-acelera-el-rumbo-proeuropeo-de-moldavia.html",
+      "fecha": "2026-12-23T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Finlandia derriba una aeronave no tripulada que había entrado en el país por la frontera con Rusia",
+      "link": "https://elpais.com/internacional/2026-12-23/finlandia-derriba-una-aeronave-no-tripulada-que-habia-entrado-en-el-pais-por-la-frontera-con-rusia.html",
+      "fecha": "2026-12-23T15:50:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "La sospecha de que Rusia está detrás de la explosión en Belgrado mantiene en alerta a la UE",
+      "link": "https://elpais.com/internacional/2026-12-23/la-sospecha-de-que-rusia-esta-detras-de-la-explosion-en-belgrado-mantiene-en-alerta-a-la-ue.html",
+      "fecha": "2026-12-23T12:36:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "China asegura que el activista prodemocracia hongkonés encarcelado Jimmy Lai recibe atención médica adecuada",
+      "link": "https://elpais.com/internacional/2026-12-23/china-asegura-que-el-activista-prodemocracia-hongkones-encarcelado-jimmy-lai-recibe-atencion-medica-adecuada.html",
+      "fecha": "2026-12-23T11:23:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "China exhibe su control sobre las materias primas estratégicas para fabricar chips multando a dos empresas de Japón",
+      "link": "https://elpais.com/internacional/2026-12-23/china-exhibe-su-control-sobre-las-materias-primas-estrategicas-para-fabricar-chips-multando-a-dos-empresas-niponas.html",
+      "fecha": "2026-12-23T10:38:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "Sin contacto con mujeres y con tiempo para estudiar la Torá: las brigadas del ejército de Israel para integrar a los ultraortodoxos",
+      "link": "https://elpais.com/internacional/2026-12-23/sin-contacto-con-mujeres-y-con-tiempo-para-estudiar-la-tora-las-brigadas-del-ejercito-de-israel-para-integrar-a-los-ultraortodoxos.html",
+      "fecha": "2026-12-23T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "La Lista Estudiantil de Serbia elige a un exgobernador del banco central como candidato a primer ministro",
+      "link": "https://elpais.com/internacional/2026-12-23/la-lista-estudiantil-de-serbia-elige-a-un-exgobernador-del-banco-central-como-candidato-a-primer-ministro.html",
+      "fecha": "2026-12-23T17:42:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la asignación por grupo parlamentario",
+      "link": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+      "fecha": "2026-12-23T17:38:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "El País",
+      "titulo": "Francia adelanta una semana las presidenciales para que no coincidan con el Primero de Mayo",
+      "link": "https://elpais.com/internacional/2026-12-23/francia-adelanta-una-semana-las-presidenciales-para-que-no-coincidan-con-el-primero-de-mayo.html",
+      "fecha": "2026-12-23T17:26:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F47",
+      "portal": "El País",
+      "titulo": "Vinicius: cinco goles, tres asistencias y cero puntos desde agosto",
+      "link": "https://elpais.com/deportes/futbol/2026-12-23/vinicius-cinco-goles-tres-asistencias-y-cero-puntos-desde-agosto.html",
+      "fecha": "2026-12-23T16:58:02+00:00",
+      "resumen": ""
+    }
+  ]
+}
