@@ -1,0 +1,367 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Javier Milei fue entrevistado por el streamer Pedro Rosemblat en Casa Rosada, en una entrevista de más de dos horas transmitida en vivo, y luego Rosemblat dio sus impresiones sobre el encuentro.\",\"ids\":[\"F6\",\"F7\",\"F23\"]}",
+  "uso": {
+    "entrada": 6542,
+    "salida": 619
+  },
+  "dia": "2026-12-24",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.000964,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "Javier Milei y sus medidas, EN VIVO: todas la novedades del Gobierno, minuto a minuto",
+      "link": "https://www.clarin.com/politica/javier-milei-medidas-vivo-todas-novedades-gobierno-minuto-minuto_0_JOK7A3xr2J.html",
+      "fecha": "2026-12-24T11:00:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "El Gobierno resigna ingresos en los impuestos a los combustibles para contener la inflación",
+      "link": "https://www.clarin.com/economia/gobierno-resigna-ingresos-impuestos-combustibles-contener-inflacion_0_iyeCcP9g9c.html",
+      "fecha": "2026-12-23T21:20:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este jueves 24 de diciembre",
+      "link": "https://www.clarin.com/economia/dolar-hoy-dolar-blue-vivo-cotizacion-riesgo-pais-ultimas-noticias-jueves-24-diciembre_0_y9O6ZdH4oS.html",
+      "fecha": "2026-12-24T10:34:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Para sostener el superávit, el Gobierno atrasó el pago de US$ 500 millones en subsidios a las petroleras",
+      "link": "https://www.clarin.com/energia-y-mineria/sostener-superavit-gobierno-atraso-pago-us-500-millones-subsidios-petroleras_0_w4VuC3HRSw.html",
+      "fecha": "2026-12-24T09:00:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Entrevista a Milei por el streamer Rosemblat: similitudes y diferencias con el polémico reportaje a Santiago Abascal en la televisión pública española",
+      "link": "https://www.clarin.com/politica/entrevista-milei-streamer-rosemblat-similitudes-diferencias-polemico-reportaje-santiago-abascal-television-publica-espanola_0_qtWQiDr7Rp.html",
+      "fecha": "2026-12-24T00:15:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "De Thatcher a Karina y Kicillof: el ping pong de nombres de Javier Milei en la entrevista con Pedro Rosemblat",
+      "link": "https://www.clarin.com/politica/mano-mano-pedro-rosemblat-frases-fuertes-javier-milei-kicillof-cristina-kirchner-margaret-thatcher-peron_0_dXoQr1O6fN.html",
+      "fecha": "2026-12-23T23:58:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "La reacción de Pedro Rosemblat tras entrevistar a Javier Milei: \"Sabíamos que era una parada difícil\"",
+      "link": "https://www.clarin.com/politica/reaccion-pedro-rosemblat-entrevistar-javier-milei-sabiamos-parada-dificil_0_XRO4HlxN1l.html",
+      "fecha": "2026-12-23T23:56:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "Las extrañas conexiones en el intento de robo al auto del juez Rosatti: la Cámara del Crimen rechazó excarcelar a los sospechosos",
+      "link": "https://www.clarin.com/politica/extranas-conexiones-intento-robo-auto-juez-rosatti-camara-crimen-rechazo-excarcelar-sospechosos_0_orjSbixELD.html",
+      "fecha": "2026-12-24T12:52:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Paritarias: la agroindustria y el gremio aceitero acordaron actualización salarial para 2027",
+      "link": "https://www.clarin.com/rural/paritarias-agroindustria-gremio-aceitero-acordaron-actualizacion-salarial-2027_0_CdCqW7pOZX.html",
+      "fecha": "2026-12-24T11:30:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Una oficina de la ONU cuestionó la ley de salud mental que tiene media sanción: los puntos que más critica",
+      "link": "https://www.clarin.com/sociedad/oficina-onu-cuestiono-ley-salud-mental-media-sancion-puntos-critica_0_Gy6Az4jI6x.html",
+      "fecha": "2026-12-24T09:00:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "\"Háganse cargo\", la indignación y el reclamo de Gustavo Sáenz tras un nuevo apagón en el NOA",
+      "link": "https://www.clarin.com/politica/haganse-cargo-indignacion-reclamo-gustavo-saenz-nuevo-apagon-noa_0_bYX9XwQY4E.html",
+      "fecha": "2026-12-24T03:46:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Lubrax factura 517 millones de dólares gracias a alianzas con montadoras en Latinoamérica",
+      "link": "https://www.clarin.com/informacion-general/lubrax-factura-517-millones-dolares-gracias-alianzas-montadoras-latinoamerica_0_BGSR7UA7zq.html",
+      "fecha": "2026-12-24T16:50:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Insólito accidente en Palermo: una pileta cayó desde un tercer piso de un edificio e hirió en la cabeza a un vecino",
+      "link": "https://www.clarin.com/ciudades/insolito-accidente-palermo-pileta-cayo-tercer-piso-edificio-hirio-cabeza-vecino_0_qsqO2tQKNN.html",
+      "fecha": "2026-12-24T16:48:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "La psicología dice que las personas que se sienten incómodas al abrir regalos delante de otros a menudo aprendieron desde temprana edad que sus reacciones estaban siendo observadas",
+      "link": "https://www.clarin.com/estados-unidos/psicologia-dice-personas-sienten-incomodas-abrir-regalos-delante-menudo-aprendieron-temprana-edad-reacciones-observadas_0_qnIA3j2oYL.html",
+      "fecha": "2026-12-24T16:35:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "La banda del peaje: un ex policía santafesino y un ex jefe comunal detrás de 842 kilos de cocaína y un tiroteo de película",
+      "link": "https://www.clarin.com/policiales/banda-peaje-ex-policia-santafesino-ex-jefe-comunal-detras-842-kilos-cocaina-tiroteo-pelicula_0_sFCcGd4NSV.html",
+      "fecha": "2026-12-24T16:35:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "Clarín",
+      "titulo": "Cayó un policía bonaerense acusado de vender armas ilegales e integrar una banda que robaba vehículos de correos privados",
+      "link": "https://www.clarin.com/policiales/cayo-policia-bonaerense-acusado-vender-armas-ilegales-integrar-banda-robaba-vehiculos-correos-privados_0_EJ0HaaSgvy.html",
+      "fecha": "2026-12-24T16:33:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 24 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid24122026/",
+      "fecha": "2026-12-24T17:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Agua, frío y gas de Vaca Muerta: la carta argentina para entrar en el negocio millonario que desató la IA",
+      "link": "https://www.lanacion.com.ar/economia/agua-frio-y-gas-de-vaca-muerta-la-carta-argentina-para-entrar-en-el-negocio-millonario-que-desato-la-nid24122026/",
+      "fecha": "2026-12-24T15:09:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
+      "fecha": "2026-12-24T17:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "De Vaca Muerta a Tamaulipas, la nueva obra energética que Techint hará en México",
+      "link": "https://www.lanacion.com.ar/economia/de-vaca-muerta-a-tamaulipas-la-nueva-obra-energetica-que-techint-hara-en-mexico-nid24122026/",
+      "fecha": "2026-12-24T14:45:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Contratos de hasta cinco años para menores de 18: cómo impactará la reforma de la FIFA en el fútbol argentino",
+      "link": "https://www.lanacion.com.ar/deportes/futbol/contratos-de-hasta-cinco-anos-para-menores-de-18-como-impactara-la-reforma-de-la-fifa-en-el-futbol-nid24122026/",
+      "fecha": "2026-12-24T14:13:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Tras el cortocircuito por el índice de pobreza de la UCA, la Iglesia le envió un saludo de Navidad a Milei y pidió diálogo",
+      "link": "https://www.lanacion.com.ar/politica/tras-el-cortocircuito-por-el-indice-de-pobreza-de-la-uca-la-iglesia-le-envio-un-saludo-de-navidad-a-nid24122026/",
+      "fecha": "2026-12-24T14:10:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "La entrevista completa de Milei con Pedro Rosemblat: más de dos horas de cruces, definiciones y polémicas",
+      "link": "https://www.lanacion.com.ar/politica/entrevista-de-javier-milei-y-pedro-rosemblat-en-vivo-hora-temas-y-donde-verla-nid23122026/",
+      "fecha": "2026-12-24T13:29:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Pichetto presentó un proyecto para prohibir los autos chinos en la Argentina y se cruzó con importadores: “no tiene conocimiento”",
+      "link": "https://www.lanacion.com.ar/autos/pichetto-presento-un-proyecto-para-prohibir-los-autos-chinos-en-la-argentina-y-se-cruzo-con-nid23122026/",
+      "fecha": "2026-12-24T17:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Los bancos se suman al asueto del 31 de diciembre tras el reclamo del gremio",
+      "link": "https://www.lanacion.com.ar/economia/los-bancos-se-suman-al-asueto-del-31-de-diciembre-tras-el-reclamo-de-la-bancaria-nid24122026/",
+      "fecha": "2026-12-24T15:56:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "En su mensaje de fin de año, Macri dijo que Pro debe ser el “garante” del cambio, pero evitó anticipar la estrategia electoral de 2027",
+      "link": "https://www.lanacion.com.ar/politica/en-su-mensaje-de-fin-de-ano-macri-dijo-que-pro-debe-ser-el-garante-del-cambio-pero-evito-anticipar-nid24122026/",
+      "fecha": "2026-12-24T15:50:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Reid Wiseman, comandante de Artemis II, y una reflexión sobre el futuro de la misión: “El mayor honor”",
+      "link": "https://www.lanacion.com.ar/el-mundo/reid-wiseman-comandante-de-artemis-ii-sobre-las-proximas-misiones-estoy-ansioso-por-ver-continuar-nid24122026/",
+      "fecha": "2026-12-24T15:15:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "Video: El rescate con vida de 26 operarios atrapados durante dos días en una mina inundada en Bolivia",
+      "link": "https://www.lanacion.com.ar/el-mundo/video-el-rescate-con-vida-de-26-operarios-atrapados-durante-dos-dias-en-una-mina-inundada-en-bolivia-nid24122026/",
+      "fecha": "2026-12-24T14:53:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "Revés judicial para Juan Grabois en la Cámara de Casación Penal por la toma del Instituto Perón",
+      "link": "https://www.lanacion.com.ar/politica/reves-judicial-para-juan-grabois-en-la-camara-de-casacion-penal-por-la-toma-del-instituto-peron-nid24122026/",
+      "fecha": "2026-12-24T17:37:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "La Nación",
+      "titulo": "El mensaje de Meloni a los italianos para esta Navidad: “Valorar lo que realmente importa”",
+      "link": "https://www.lanacion.com.ar/el-mundo/el-mensaje-de-meloni-a-los-italianos-para-esta-navidad-valorar-lo-que-realmente-importa-nid24122026/",
+      "fecha": "2026-12-24T17:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "La Nación",
+      "titulo": "Elsa Pataky, referente fitness: “A los 50 ganás en madurez, pero perdés en vitalidad”",
+      "link": "https://www.lanacion.com.ar/lifestyle/elsa-pataky-referente-fitness-a-los-50-ganas-en-madurez-pero-perdes-en-vitalidad-nid24122026/",
+      "fecha": "2026-12-24T17:26:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "La Nación",
+      "titulo": "Dueña de un food truck desde hace 12 años, sobre las redadas del ICE en California: “Trabajando aquí nunca había visto un diciembre tan pobre”",
+      "link": "https://www.lanacion.com.ar/estados-unidos/california/duena-de-un-food-truck-desde-hace-12-anos-sobre-las-redadas-del-ice-en-california-trabajando-aqui-nid24122026/",
+      "fecha": "2026-12-24T17:26:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "Peso mexicano tropieza en Nochebuena, pero apunta a romper su mala racha: el precio del dólar hoy jueves 24 de diciembre en México",
+      "link": "https://www.infobae.com/mexico/2026/12/24/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-24-de-diciembre/",
+      "fecha": "2026-12-24T17:36:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "Robó más de USD 433.000 del Gobierno de EEUU y gastó parte del dinero en un Rolls-Royce y casinos",
+      "link": "https://www.infobae.com/estados-unidos/2026/12/24/robo-mas-de-usd-433000-del-gobierno-de-eeuu-y-gasto-parte-del-dinero-en-un-rolls-royce-y-casinos/",
+      "fecha": "2026-12-24T17:09:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Las remesas familiares a El Salvador alcanzan un máximo de USD 9,289.5 millones hasta noviembre",
+      "link": "https://www.infobae.com/el-salvador/2026/12/24/las-remesas-familiares-a-el-salvador-alcanzan-un-maximo-de-usd-92895-millones-hasta-noviembre/",
+      "fecha": "2026-12-24T17:27:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Economía de República Dominicana crece 4.8 % de enero a noviembre de 2026 y supera su propia meta macroeconómica",
+      "link": "https://www.infobae.com/republica-dominicana/2026/12/24/economia-de-republica-dominicana-crece-48-de-enero-a-noviembre-de-2026-y-supera-su-propia-meta-macroeconomica/",
+      "fecha": "2026-12-24T17:24:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "El verdadero objetivo del ciberataque a Interbank: hacerse con las llaves que controlan todas las transacciones, según la SBS",
+      "link": "https://www.infobae.com/peru/2026/12/24/el-verdadero-objetivo-del-ciberataque-a-interbank-hacerse-con-las-llaves-que-controlan-todas-las-transacciones-segun-la-sbs/",
+      "fecha": "2026-12-24T17:14:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "Así han sido las felicitaciones navideñas de Sánchez y Feijóo en redes: del guiño a las lenguas cooficiales al deseo de que “lo mejor esté siempre por llegar”",
+      "link": "https://www.infobae.com/espana/2026/12/24/asi-han-sido-las-felicitaciones-navidenas-de-sanchez-y-feijoo-en-redes-del-guino-a-las-lenguas-cooficiales-al-deseo-de-que-lo-mejor-este-siempre-por-llegar/",
+      "fecha": "2026-12-24T16:42:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Miraflores en alerta: socavón de gran magnitud amenaza con colapsar en la bajada de Armendáriz",
+      "link": "https://www.infobae.com/peru/2026/12/23/miraflores-en-alerta-socavon-de-gran-magnitud-amenaza-con-colapsar-en-la-bajada-de-armendariz/",
+      "fecha": "2026-12-24T17:40:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "Osinergmin intensifica la fiscalización eléctrica en Lima y alerta que la demanda creció hasta 24% por el Fenómeno El Niño",
+      "link": "https://www.infobae.com/peru/2026/12/24/osinergmin-intensifica-la-fiscalizacion-electrica-en-lima-y-alerta-que-la-demanda-crecio-hasta-24-por-el-fenomeno-el-nino/",
+      "fecha": "2026-12-24T17:40:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "Una explosión en la cocina de un restaurante dejó cuatro heridos, en la vía entre Cali y Yumbo: esto se sabe",
+      "link": "https://www.infobae.com/colombia/2026/12/24/una-explosion-en-la-cocina-de-un-restaurante-dejo-cuatro-heridos-en-la-via-entre-cali-y-yumbo-esto-se-sabe/",
+      "fecha": "2026-12-24T17:39:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "Infobae",
+      "titulo": "Mi pobre angelito: cómo una película estrenada hace 36 años se convirtió en una tradición navideña en México",
+      "link": "https://www.infobae.com/mexico/2026/12/24/mi-pobre-angelito-como-una-pelicula-estrenada-hace-36-anos-se-convirtio-en-una-tradicion-navidena-en-mexico/",
+      "fecha": "2026-12-24T17:39:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "Infobae",
+      "titulo": "Universitario fichó a joven delantero de la Liga 1: este será su plan para el 2027",
+      "link": "https://www.infobae.com/peru/deportes/2026/12/24/universitario-ficho-a-joven-delantero-de-la-liga-1-este-sera-su-plan-para-el-2027/",
+      "fecha": "2026-12-24T17:38:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "Infobae",
+      "titulo": "Quién es el boxeador argentino que atropelló y mató a un vendedor ambulante mientras conducía alcoholizado en Brasil",
+      "link": "https://www.infobae.com/deportes/2026/12/24/quien-es-el-boxeador-argentino-que-atropello-y-mato-a-un-vendedor-ambulante-mientras-conducia-alcoholizado-en-brasil/",
+      "fecha": "2026-12-24T17:37:21+00:00",
+      "resumen": ""
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-24-intl",
+  "fecha": "2026-12-24",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "Rusia y Ucrania violan la tregua navideña de 48 horas acordada por Moscú y Kiev, con bombardeos y acusaciones mutuas de infracciones mientras Zelenski pide extender el alto el fuego.",
+  "generado": "2026-12-24T17:47:29.564957+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Tregua navideña en Ucrania: ataque previo, violaciones parciales y pedido de extensión",
+    "bajada": "Un ataque ruso precedió al primer alto el fuego de 48 horas, y Zelenski denuncia infracciones menores mientras propone prolongarlo dos semanas.",
+    "reconstruccion": "Según los titulares, Rusia atacó Kiev y otras ciudades horas antes de que comenzara, a la medianoche del miércoles al jueves, el primero de tres altos el fuego de 48 horas acordados por Moscú y Kiev. El País habla de al menos 15 muertos; el NYT, de cortes de electricidad en la capital. Ya en vigor la tregua, Zelenski acusó a Moscú de bombardeos de artillería y municiones lanzadas desde drones, sin misiles, y pidió extenderla dos semanas. El material no recoge acusaciones rusas.",
+    "lectura_estrategica": "Interpretación: la tregua opera como un régimen de baja intensidad más que como un cese total, ya que Zelenski descarta misiles pero denuncia artillería y drones. Violar en parte tiene un costo reducido mientras cada bando pueda atribuir la infracción al otro y conservar la forma del acuerdo. El pedido de dos semanas traslada la decisión a Moscú y vuelve visible cualquier negativa. Hipótesis: el ataque previo a la medianoche buscó producir daño antes de la restricción; el material no lo confirma. Señal útil: si la distinción entre misiles y fuego de menor escala persiste.",
+    "limites": "La muestra son tres titulares con extractos breves, sin versión rusa ni datos verificados de daños, por lo que no permite evaluar el cumplimiento real de la tregua.",
+    "medios": [
+      {
+        "id": "F1",
+        "encuadre": "El titular presenta un ataque ruso «ahead of Christmas Truce». El extracto enumera daños: Kiev y otras ciudades, muertos sin cifra y apagón en la capital. El foco está en el impacto sobre población e infraestructura civil."
+      },
+      {
+        "id": "F20",
+        "encuadre": "Seguimiento en vivo que afirma la violación rusa, pero con la salvedad de Zelenski de que la mayor parte está «calm». Distingue misiles ausentes de artillería y drones, y suma el pedido de dos semanas y el canje de 251 cuerpos."
+      },
+      {
+        "id": "F32",
+        "encuadre": "El titular usa «bombardea» y fija al menos 15 muertos. El extracto pone el acento en el calendario: el ataque ocurre horas antes del primero de tres altos el fuego de 48 horas, con la medianoche como umbral."
+      }
+    ],
+    "variables": [
+      "Ataques con misiles sobre ciudades ucranianas durante las 48 horas y en los dos altos el fuego restantes",
+      "Respuesta oficial rusa al pedido de Zelenski de extender la tregua a dos semanas",
+      "Denuncias de infracciones de ambos bandos y su verificación por fuentes independientes"
+    ],
+    "palabras": 401
+  },
+  "fuentes": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Russia Attacks Ukraine Ahead of Christmas Truce",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "fecha": "2026-12-24T08:58:13+00:00"
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+      "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "fecha": "2026-12-24T14:06:53+00:00"
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
+      "link": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html",
+      "fecha": "2026-12-23T18:00:18+00:00"
+    }
+  ],
+  "avisos": [
+    "extensión 401 palabras (objetivo 350); se publica igual"
+  ],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.03011,
+    "tokens": {
+      "entrada": 8154,
+      "salida": 3082
+    }
+  }
+}
