@@ -1,0 +1,303 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":false,\"acontecimiento\":\"\",\"ids\":[]}",
+  "uso": {
+    "entrada": 5625,
+    "salida": 717
+  },
+  "dia": "2026-12-25",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.000921,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "Javier Milei habilitó las vacaciones de sus ministros: pidió \"razonabilidad\" y él y Karina seguirán activos durante el verano",
+      "link": "https://www.clarin.com/politica/javier-milei-habilito-vacaciones-ministros-pidio-razonabilidad-karina-seguiran-activos-verano_0_ZAlNn9WtdK.html",
+      "fecha": "2026-12-25T12:57:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Antes de fin de año, el BCRA reforzó la intervención en el dólar futuro y la cobertura cambiaria alcanzó un récord en casi tres años",
+      "link": "https://www.clarin.com/economia/fin-ano-bcra-reforzo-intervencion-dolar-futuro-cobertura-cambiaria-alcanzo-record-anos_0_H0XSIV6pdC.html",
+      "fecha": "2026-12-25T09:00:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Javier Milei y sus medidas, EN VIVO: el Presidente compartió saludos por Navidad y todas la novedades, minuto a minuto",
+      "link": "https://www.clarin.com/politica/javier-milei-medidas-vivo-presidente-compartio-saludos-navidad-todas-novedades-minuto-minuto_0_rvhB5veJ8I.html",
+      "fecha": "2026-12-25T12:28:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Una nueva encuesta en Provincia midió 5 escenarios para gobernador y 5 para presidente: resultados sorpresivos",
+      "link": "https://www.clarin.com/politica/nueva-encuesta-provincia-midio-5-escenarios-gobernador-5-presidente-resultados-sorpresivos_0_OskeNP5NO6.html",
+      "fecha": "2026-12-25T09:00:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Los depósitos privados en dólares superaron los US$ 45.000 millones, el pico más alto desde la convertibilidad",
+      "link": "https://www.clarin.com/economia/depositos-privados-dolares-superaron-us-45000-millones-pico-alto-convertibilidad_0_kmvM2IcPKh.html",
+      "fecha": "2026-12-24T21:14:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Chile envió una nota diplomática a la Argentina por los ejercicios de Gendarmería en Campos de Hielo Sur",
+      "link": "https://www.clarin.com/politica/chile-envio-nota-diplomatica-argentina-ejercicios-gendarmeria-campos-hielo-sur_0_d36kFAVqk5.html",
+      "fecha": "2026-12-24T17:52:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "Hildegarda de Bingen, santa alemana y filósofa alemana en la Edad Media: \"El entendimiento se halla en el alma como el verdor de las ramas\"",
+      "link": "https://www.clarin.com/internacional/hildegarda-bingen-santa-alemana-filosofa-alemana-edad-media-entendimiento-halla-alma-verdor-ramas_0_KYyF7kwPUd.html",
+      "fecha": "2026-12-25T16:42:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "De las telenovelas a la pobreza extrema: quién es Miguel Ángel Robles Hércules, el actor venezolano que fue hallado en situación de calle en Colombia",
+      "link": "https://www.clarin.com/internacional/telenovelas-pobreza-extrema-miguel-angel-robles-hercules-actor-venezolano-hallado-situacion-calle-colombia_0_DU6rzvludJ.html",
+      "fecha": "2026-12-25T16:39:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Los 100 mejores futbolistas del mundo según The Guardian: Messi volvió al top 10 y hay otros nueve argentinos, de Nico Paz a Leandro Paredes",
+      "link": "https://www.clarin.com/deportes/100-mejores-futbolistas-mundo-the-guardian-messi-volvio-top-10-argentinos-nico-paz-leandro-paredes_0_ynQWJzw11M.html",
+      "fecha": "2026-12-25T16:37:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "La generación de diciembre de 2001",
+      "link": "https://www.clarin.com/opinion/generacion-diciembre-2001_0_cUDzEkuVMx.html",
+      "fecha": "2026-12-25T16:34:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "El rey Carlos encabezó el tradicional paseo navideño de la familia real británica junto a Kate Middleton, el príncipe Guillermo y sus tres hijos",
+      "link": "https://www.clarin.com/internacional/carlos-iii-encabezo-tradicional-paseo-navideno-familia-real-britanica-junto-kate-middleton-principe-guillermo-hijos_0_hwsVSIRRjc.html",
+      "fecha": "2026-12-25T16:32:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Un zurdazo y a la lona: el demoledor nocaut de Cédric Doumbé a Jake Paul en Dubái que volvió a castigar la mandíbula que le había fracturado Anthony Joshua",
+      "link": "https://www.clarin.com/deportes/zurdazo-lona-demoledor-nocaut-cedric-doumbe-jake-paul-dubai-volvio-castigar-mandibula-fracturado-anthony-joshua_0_3EASNsxmVk.html",
+      "fecha": "2026-12-25T16:10:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "La Nación",
+      "titulo": "Milei aseguró que la inflación se acerca a su “inevitable final” y pidió reafirmar el rumbo en 2027",
+      "link": "https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/",
+      "fecha": "2026-12-25T16:15:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 25 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid25122026/",
+      "fecha": "2026-12-25T17:13:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "La Nación",
+      "titulo": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-realineamiento-con-eeuu-va-a-provocar-que-recuperemos-las-nid25122026/",
+      "fecha": "2026-12-25T14:53:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "La Nación",
+      "titulo": "El conocimiento es la riqueza que la Argentina va a multiplicar",
+      "link": "https://www.lanacion.com.ar/opinion/el-conocimiento-es-la-riqueza-que-la-argentina-va-a-multiplicar-nid25122026/",
+      "fecha": "2026-12-25T15:06:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "La esposa de Bruce Willis reveló que el actor ya no puede decir su recordada frase de Duro de matar: “Ironía dolorosa”",
+      "link": "https://www.lanacion.com.ar/espectaculos/la-esposa-de-bruce-willis-revelo-que-el-actor-ya-no-puede-decir-su-recordada-frase-de-duro-de-matar-nid25122026/",
+      "fecha": "2026-12-25T17:28:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Comodoro Rivadavia y una Navidad en alerta: se registraron múltiples incendios simultáneos provocados por pirotecnia",
+      "link": "https://www.lanacion.com.ar/sociedad/comodoro-rivadavia-y-una-navidad-en-alerta-se-registraron-multiples-incendios-simultaneos-provocados-nid25122026/",
+      "fecha": "2026-12-25T17:28:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "Daniel López Rosetti, médico clínico y cardiólogo, sobre el trabajo: “Trabajamos mucho más y peor”",
+      "link": "https://www.lanacion.com.ar/sociedad/daniel-lopez-rosetti-medico-clinico-y-cardiologo-sobre-el-trabajo-trabajamos-mucho-mas-y-peor-nid25122026/",
+      "fecha": "2026-12-25T17:26:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "Wanda Nara sorprendió a los niños del Hospital Garrahan e hizo un pedido especial: “Que no nos falte empatía”",
+      "link": "https://www.lanacion.com.ar/espectaculos/wanda-nara-sorprendio-a-los-ninos-del-hospital-garrahan-para-navidad-e-hizo-un-pedido-especial-que-nid25122026/",
+      "fecha": "2026-12-25T17:23:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Alerta en el río Paraná: cuál es la situación en Rosario, Santa Fe y Corrientes hoy, 25 de diciembre",
+      "link": "https://www.lanacion.com.ar/sociedad/altura-de-los-rios-en-la-argentina-segun-prefectura-esta-es-la-situacion-y-los-niveles-de-alerta-hoy-nid25122026/",
+      "fecha": "2026-12-25T17:22:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "El plan de Maserati para renacer tras años de crisis: socios chinos, un ex-Ferrari al mando y un nuevo deportivo",
+      "link": "https://www.lanacion.com.ar/autos/el-plan-de-maserati-para-renacer-tras-anos-de-crisis-socios-chinos-un-ex-ferrari-al-mando-y-un-nuevo-nid25122026/",
+      "fecha": "2026-12-25T17:21:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "Un hombre alcoholizado perdió el control de su camioneta, se incrustó en una plaza en Recoleta y fue detenido",
+      "link": "https://www.lanacion.com.ar/seguridad/un-hombre-alcoholizado-perdio-el-control-de-su-camioneta-se-incrusto-en-una-plaza-en-recoleta-y-fue-nid25122026/",
+      "fecha": "2026-12-25T17:17:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Qué se sabe sobre el joven que fue diagnosticado con hantavirus en San Martín de los Andes y está internado en terapia intensiva",
+      "link": "https://www.lanacion.com.ar/sociedad/que-se-sabe-sobre-el-joven-que-fue-diagnosticado-con-hantavirus-en-san-martin-de-los-andes-y-esta-nid25122026/",
+      "fecha": "2026-12-25T17:13:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "Infobae",
+      "titulo": "Así subirán los precios en Temu, Shein y Amazon en Colombia con la entrada de la reforma de rescate fiscal: todo saldrá más caro",
+      "link": "https://www.infobae.com/colombia/2026/12/25/asi-subiran-los-precios-en-temu-shein-y-amazon-en-colombia-con-la-entrada-de-la-reforma-de-rescate-fiscal-todo-saldra-mas-caro/",
+      "fecha": "2026-12-25T17:31:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "Infobae",
+      "titulo": "Colombia no registra deuda vigente con el FMI, pero negocia una línea de financiamiento de USD 15.000 millones",
+      "link": "https://www.infobae.com/colombia/2026/12/25/colombia-no-registra-deuda-vigente-con-el-fmi-pero-negocia-una-linea-de-financiamiento-de-usd-15000-millones/",
+      "fecha": "2026-12-25T16:32:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "Infobae",
+      "titulo": "Palestina pide a Milei que no \"tergiverse\" la historia al tachar este a los palestinos de \"neonazis\"",
+      "link": "https://www.infobae.com/america/agencias/2026/12/25/palestina-pide-a-milei-que-no-tergiverse-la-historia-al-tachar-este-a-los-palestinos-de-neonazis/",
+      "fecha": "2026-12-25T17:15:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "Infobae",
+      "titulo": "Usuarios denuncian cargos por IVA en Amazon antes de que empiece a regir la Ley de Rescate Económico",
+      "link": "https://www.infobae.com/colombia/2026/12/25/usuarios-denuncian-cargos-por-iva-en-amazon-antes-de-que-empiece-a-regir-la-ley-de-rescate-economico/",
+      "fecha": "2026-12-25T17:36:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "Infobae",
+      "titulo": "Nuevo horario laboral en el sector público: ¿Qué sectores del Estado trabajarán de 7:00 a 15:00 horas desde enero 2027?",
+      "link": "https://www.infobae.com/peru/2026/12/25/nuevo-horario-laboral-en-el-sector-publico-que-sectores-del-estado-trabajaran-de-700-a-1500-horas-desde-enero-2027/",
+      "fecha": "2026-12-25T17:22:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "Infobae",
+      "titulo": "Tacna en emergencia por falta de agua: 28 distritos se verán afectados por déficit hídrico debido al Fenómeno El Niño",
+      "link": "https://www.infobae.com/peru/2026/12/25/tacna-en-emergencia-por-falta-de-agua-28-distritos-se-veran-afectados-por-deficit-hidrico-debido-al-fenomeno-el-nino/",
+      "fecha": "2026-12-25T17:20:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "Infobae",
+      "titulo": "Habla representante de empresa de seguridad señalada por la Procuraduría de ‘acaparar’ más de 26.000 millones en contratos con el Estado: \"No hay ninguna irregularidad\"",
+      "link": "https://www.infobae.com/colombia/2026/12/25/habla-representante-de-empresa-de-seguridad-senalada-por-la-procuraduria-de-acaparar-mas-de-26000-millones-en-contratos-con-el-estado-no-hay-ninguna-irregularidad/",
+      "fecha": "2026-12-25T16:35:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "El estudio que revela dos estrategias reproductivas entre aves: por qué machos y hembras exploran nidos ajenos",
+      "link": "https://www.infobae.com/america/ciencia-america/2026/12/25/el-estudio-que-revela-dos-estrategias-reproductivas-entre-aves-por-que-machos-y-hembras-exploran-nidos-ajenos/",
+      "fecha": "2026-12-25T17:48:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "Fuerzas especiales de la GN y Ejército desmantelan campamento de Los Chapitos en Concordia: aseguran armas y vehículos",
+      "link": "https://www.infobae.com/mexico/2026/12/25/fuerzas-especiales-de-la-gn-y-ejercito-desmantelan-campamento-de-los-chapitos-en-concordia-aseguran-armas-y-vehiculos/",
+      "fecha": "2026-12-25T17:47:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "Piero Hincapié reconoce la superioridad de México ante Ecuador en el Mundial 2026",
+      "link": "https://www.infobae.com/mexico/deportes/2026/12/25/piero-hincapie-reconoce-la-superioridad-de-mexico-ante-ecuador-en-el-mundial-2026/",
+      "fecha": "2026-12-25T17:46:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Mercado de fichajes de la Liga BetPlay - EN VIVO: minuto a minuto del movimiento de la bolsa de jugadores el 25 de diciembre",
+      "link": "https://www.infobae.com/colombia/deportes/2026/12/25/mercado-de-fichajes-de-la-liga-betplay-en-vivo-minuto-a-minuto-del-movimiento-de-la-bolsa-de-jugadores-el-25-de-diciembre/",
+      "fecha": "2026-12-25T17:46:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "El Niño provoca inundaciones y deslizamientos en ocho provincias de Ecuador en Navidad",
+      "link": "https://www.infobae.com/america/agencias/2026/12/25/el-nino-provoca-inundaciones-y-deslizamientos-en-ocho-provincias-de-ecuador-en-navidad/",
+      "fecha": "2026-12-25T17:46:04+00:00",
+      "resumen": ""
+    }
+  ]
+}

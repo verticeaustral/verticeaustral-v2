@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-25-intl",
+  "fecha": "2026-12-25",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "El presidente Trump anunció que firmará el proyecto de ley bipartidista que restringe el acceso de China a chips avanzados de inteligencia artificial, pese a sus reservas sobre el riesgo de una guerra comercial.",
+  "generado": "2026-12-25T17:49:19.086488+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Trump promulga el control de chips de IA hacia China pese a sus propias reservas",
+    "bajada": "El presidente dijo que no vetará la ley bipartidista, aunque admite que puede traer problemas y escalar la disputa comercial con Pekín.",
+    "reconstruccion": "El jueves, Donald Trump dijo a periodistas que firmará la ley aprobada por el Congreso que endurece las restricciones a la exportación de chips avanzados de inteligencia artificial hacia China. Según los extractos, había advertido que la norma podía derivar en una guerra comercial y que causaría “muchos problemas”, pero descartó vetarla. The Guardian añade que una decisión sobre acción militar en Cuba llegaría en unas semanas.",
+    "lectura_estrategica": "Interpretación: la firma sugiere que el consenso bipartidista del Congreso limita el margen del Ejecutivo, que acepta un costo que él mismo reconoce. Hipótesis: Pekín responderá con medidas comerciales o con presión sobre insumos propios, y la magnitud dependerá de cómo se aplique la norma. Es un juego de ganancias relativas en tecnología, pero con pérdidas absolutas posibles para ambos si la disputa escala. Incertidumbre: el material no detalla el alcance de las restricciones ni los plazos.",
+    "limites": "La muestra son tres titulares con extractos breves, sin el texto de la ley ni voces de China, de la industria o del Congreso.",
+    "medios": [
+      {
+        "id": "F4",
+        "encuadre": "Pone el acento en la tensión entre la decisión y las reservas del presidente (“despite his reservations”). Recuerda su advertencia previa de que la ley, bipartidista, podría llevar a una guerra comercial. Tono factual."
+      },
+      {
+        "id": "F19",
+        "encuadre": "Usa “crackdown” para describir la medida y subraya que el presidente no vetará un proyecto aprobado por el Congreso. Incorpora en el extracto una referencia a una decisión sobre acción militar en Cuba."
+      },
+      {
+        "id": "F32",
+        "encuadre": "Habla de una “batalla por los semiconductores con Pekín” y cita la frase de que habrá “muchos problemas”. El lenguaje enmarca la ley como un frente de conflicto, más que como una regulación técnica."
+      }
+    ],
+    "variables": [
+      "Respuesta oficial de China: aranceles, controles a exportaciones o reclamos formales tras la firma",
+      "Texto final y cronograma de aplicación de las restricciones, con licencias y excepciones",
+      "Reacción de las empresas de semiconductores estadounidenses ante la pérdida de acceso al mercado chino"
+    ],
+    "palabras": 348
+  },
+  "fuentes": [
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+      "fecha": "2026-12-24T23:34:00+00:00"
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "fecha": "2026-12-25T00:33:24+00:00"
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Trump firmará la ley que restringe el comercio de chips para inteligencia artificial con China",
+      "link": "https://elpais.com/us/2026-12-24/trump-asegura-que-firmara-la-ley-que-restringe-el-comercio-de-chips-para-inteligencia-artificial-con-china.html",
+      "fecha": "2026-12-24T19:20:27+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.014814,
+    "tokens": {
+      "entrada": 8013,
+      "salida": 1474
+    }
+  }
+}

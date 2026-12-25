@@ -1,9 +1,10 @@
 {
-  "fecha": "2026-12-24",
-  "ejecutado": "2026-12-24T17:47:29.564957+00:00",
+  "fecha": "2026-12-25",
+  "ejecutado": "2026-12-25T17:49:19.086488+00:00",
   "modos": {
     "arg": {
-      "estado": "publicado",
+      "estado": "sin_muestra",
+      "detalle": "La etapa de selección no encontró un hecho común",
       "feeds": [
         {
           "portal": "Clarín",
@@ -15,25 +16,25 @@
           "portal": "Clarín",
           "url": "https://www.clarin.com/rss/politica/",
           "ok": true,
-          "n": 10
+          "n": 7
         },
         {
           "portal": "Clarín",
           "url": "https://www.clarin.com/rss/economia/",
           "ok": true,
-          "n": 10
+          "n": 4
         },
         {
           "portal": "Clarín",
           "url": "https://www.clarin.com/rss/sociedad/",
           "ok": true,
-          "n": 10
+          "n": 7
         },
         {
           "portal": "La Nación",
           "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/",
           "ok": true,
-          "n": 88
+          "n": 75
         },
         {
           "portal": "Infobae",
@@ -50,19 +51,19 @@
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
           "ok": true,
-          "n": 16
+          "n": 19
         },
         {
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
           "ok": true,
-          "n": 17
+          "n": 18
         },
         {
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
           "ok": true,
-          "n": 11
+          "n": 6
         },
         {
           "portal": "New York Times",
@@ -74,49 +75,49 @@
           "portal": "New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/Americas.xml",
           "ok": true,
-          "n": 6
+          "n": 4
         },
         {
           "portal": "The Guardian",
           "url": "https://www.theguardian.com/world/rss",
           "ok": true,
-          "n": 26
+          "n": 23
         },
         {
           "portal": "The Guardian",
           "url": "https://www.theguardian.com/politics/rss",
           "ok": true,
-          "n": 8
+          "n": 7
         },
         {
           "portal": "The Guardian",
           "url": "https://www.theguardian.com/business/rss",
           "ok": true,
-          "n": 1
+          "n": 0
         },
         {
           "portal": "The Guardian",
           "url": "https://www.theguardian.com/world/americas/rss",
           "ok": true,
-          "n": 5
+          "n": 3
         },
         {
           "portal": "El País",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
           "ok": true,
-          "n": 84
+          "n": 70
         },
         {
           "portal": "El País",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
           "ok": true,
-          "n": 12
+          "n": 6
         },
         {
           "portal": "El País",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
           "ok": true,
-          "n": 67
+          "n": 56
         }
       ]
     }

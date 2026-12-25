@@ -1,0 +1,367 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"El presidente Trump anunció que firmará el proyecto de ley bipartidista que restringe el acceso de China a chips avanzados de inteligencia artificial, pese a sus reservas sobre el riesgo de una guerra comercial.\",\"ids\":[\"F4\",\"F19\",\"F32\"]}",
+  "uso": {
+    "entrada": 5616,
+    "salida": 556
+  },
+  "dia": "2026-12-25",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.00084,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+      "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+      "fecha": "2026-12-25T05:01:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "fecha": "2026-12-24T18:10:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay",
+      "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+      "fecha": "2026-12-25T17:39:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+      "fecha": "2026-12-24T23:34:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+      "fecha": "2026-12-24T18:49:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+      "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+      "fecha": "2026-12-25T15:49:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Trump Is Helping Exactly One Type of Struggling American",
+      "link": "https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html",
+      "fecha": "2026-12-25T14:32:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+      "fecha": "2026-12-25T05:01:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "fecha": "2026-12-24T23:06:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "U.S. and China Extend Trade Truce to July",
+      "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+      "fecha": "2026-12-24T19:32:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "fecha": "2026-12-25T17:47:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Diesel Prices Dip Below $5 for First Time in Months",
+      "link": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+      "fecha": "2026-12-24T19:15:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "King Charles Warns of A.I. Dangers in Christmas Address",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+      "fecha": "2026-12-25T17:33:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.",
+      "link": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
+      "fecha": "2026-12-25T17:30:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+      "fecha": "2026-12-25T15:50:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "The Guardian",
+      "titulo": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "fecha": "2026-12-25T02:59:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
+      "link": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+      "fecha": "2026-12-25T12:00:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+      "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "fecha": "2026-12-25T11:58:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "fecha": "2026-12-25T00:33:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups",
+      "link": "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos",
+      "fecha": "2026-12-25T08:00:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "fecha": "2026-12-25T05:00:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "fecha": "2026-12-25T14:57:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
+      "fecha": "2026-12-25T05:00:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-year-political-cartoons-nigel-farage-rise-ai",
+      "fecha": "2026-12-25T07:00:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "Alarm at US building new Jerusalem embassy on Palestinian land",
+      "link": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+      "fecha": "2026-12-25T06:00:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+      "fecha": "2026-12-25T17:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+      "link": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+      "fecha": "2026-12-25T16:49:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+      "link": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+      "fecha": "2026-12-25T15:30:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "fecha": "2026-12-25T15:10:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "The Guardian",
+      "titulo": "Potent US Christmas storm knocks out power and disrupts travel",
+      "link": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+      "fecha": "2026-12-25T15:00:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "El País",
+      "titulo": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+      "link": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+      "fecha": "2026-12-25T11:52:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Trump firmará la ley que restringe el comercio de chips para inteligencia artificial con China",
+      "link": "https://elpais.com/us/2026-12-24/trump-asegura-que-firmara-la-ley-que-restringe-el-comercio-de-chips-para-inteligencia-artificial-con-china.html",
+      "fecha": "2026-12-24T19:20:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
+      "link": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
+      "fecha": "2026-12-25T10:54:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
+      "link": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
+      "fecha": "2026-12-25T09:32:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Maia Sandu, presidenta de Moldavia: “Rusia continuará siendo una fuente de inestabilidad durante muchos años”",
+      "link": "https://elpais.com/internacional/2026-12-25/maia-sandu-presidenta-de-moldavia-rusia-continuara-siendo-una-fuente-de-inestabilidad-durante-muchos-anos.html",
+      "fecha": "2026-12-25T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "De las 50.000 bombillas del árbol del Rockefeller Center a las fiestas en guerra de Ucrania: las luces de Navidad por el mundo",
+      "link": "https://elpais.com/videos/2026-12-25/de-las-50000-bombillas-del-arbol-del-rockefeller-center-a-las-fiestas-en-guerra-de-ucrania-las-luces-de-navidad-por-el-mundo.html",
+      "fecha": "2026-12-25T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "Javier Milei busca suavizar su discurso tras su año más complicado y con la mirada puesta en la campaña de 2027",
+      "link": "https://elpais.com/argentina/2026-12-25/javier-milei-busca-suavizar-su-discurso-tras-su-ano-mas-complicado-y-con-la-mirada-puesta-en-la-campana-de-2027.html",
+      "fecha": "2026-12-25T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "El prodigio secreto",
+      "link": "https://elpais.com/opinion/2026-12-25/el-prodigio-secreto.html",
+      "fecha": "2026-12-25T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "FC Krasava, el equipo ruso de fútbol que renació en el exilio tras criticar la guerra: “No importa el resultado, importa qué dirás a tus hijos”",
+      "link": "https://elpais.com/deportes/2026-12-25/fc-krasava-el-equipo-ruso-de-futbol-que-renacio-en-el-exilio-tras-criticar-la-guerra-no-importa-el-resultado-importa-que-diras-a-tus-hijos.html",
+      "fecha": "2026-12-25T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "Pérez Llorca asegura que pedirá a Feijóo lo mismo que a Sánchez para mejorar la financiación autonómica valenciana",
+      "link": "https://elpais.com/espana/comunidad-valenciana/2026-12-25/perez-llorca-asegura-que-pedira-a-feijoo-lo-mismo-que-a-sanchez-para-mejorar-la-financiacion-autonomica-valenciana.html",
+      "fecha": "2026-12-25T16:10:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "Detenidos cuatro integrantes de Los Mayitos en Sinaloa",
+      "link": "https://elpais.com/mexico/2026-12-25/detenidos-cuatro-integrantes-de-los-mayos-en-sinaloa.html",
+      "fecha": "2026-12-25T15:47:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "El PP y el PSOE cierran filas con el discurso del Rey",
+      "link": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
+      "fecha": "2026-12-25T14:37:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "La tormenta que golpea el noreste de EE UU deja a miles sin electricidad y obliga a cancelar más de 300 vuelos en Navidad",
+      "link": "https://elpais.com/us/2026-12-25/la-tormenta-que-golpea-el-noreste-de-ee-uu-deja-a-miles-sin-electricidad-y-obliga-a-cancelar-mas-de-250-vuelos-en-navidad.html",
+      "fecha": "2026-12-25T14:03:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
+      "link": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+      "fecha": "2026-12-25T13:45:59+00:00",
+      "resumen": ""
+    }
+  ]
+}
