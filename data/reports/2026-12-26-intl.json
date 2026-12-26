@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-26-intl",
+  "fecha": "2026-12-26",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "Rusia reanuda los bombardeos sobre Kiev y otras ciudades ucranianas tras terminar la primera tregua navideña, con al menos un muerto y heridos en la capital.",
+  "generado": "2026-12-26T16:52:46.798613+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Tras la primera tregua navideña, Rusia vuelve a atacar Kiev y otras ciudades",
+    "bajada": "Los tres medios coinciden en que los ataques se reanudaron al vencer la tregua de 48 horas; difieren en el alcance geográfico y en el balance de víctimas.",
+    "reconstruccion": "Al terminar una tregua navideña de 48 horas, Rusia lanzó ataques sobre Kiev. Según The Guardian, que cita al alcalde, murió una persona y al menos doce resultaron heridas. El País informa de al menos cuatro muertos en ataques sobre Kiev, Zaporiyia y Donetsk. El New York Times indica que la tregua fue negociada por la administración Trump y era la primera de tres previstas para las fiestas. The Guardian agrega que Moscú ignoró los pedidos de extenderla.",
+    "lectura_estrategica": "Hipótesis: el calendario de tres treguas funciona como prueba de si alguna de las partes ve ventaja en pausas breves. Si Moscú reanudó los ataques sin extender la primera, la mediación de Washington parece tener poca capacidad de imponer costos en ese plazo; es una interpretación, porque el material no explica los motivos de ningún bando. Las dos treguas restantes permitirán ver si la pauta se repite. La diferencia en las cifras de muertos puede deberse al alcance geográfico de cada informe y a la hora de publicación.",
+    "limites": "El análisis se apoya en tres titulares con extractos parciales, sin acceso al texto completo, a las fuentes oficiales ni a la posición de Moscú o Kiev más allá de lo citado.",
+    "medios": [
+      {
+        "id": "F3",
+        "encuadre": "El titular usa el verbo «Hammers», que presenta el ataque como contundente. El extracto pone el foco en la mediación: la tregua fue negociada por la administración Trump y era la primera de tres previstas."
+      },
+      {
+        "id": "F21",
+        "encuadre": "Atribuye el dato al alcalde y cuantifica el daño: un muerto y al menos doce heridos. Marca la inmediatez con «shortly after» y señala que Moscú ignoró los pedidos de prolongar la tregua."
+      },
+      {
+        "id": "F27",
+        "encuadre": "Usa «reanuda» y habla de «primera fase» de tregua, lo que presenta el hecho como un tramo de un proceso. Amplía el alcance a Kiev, Zaporiyia y Donetsk y eleva el balance a al menos cuatro muertos."
+      }
+    ],
+    "variables": [
+      "Si se cumplen, se acortan o se cancelan las dos treguas navideñas restantes",
+      "Balance oficial de víctimas y ciudades atacadas en las próximas 48 horas",
+      "Declaraciones de Washington, Moscú y Kiev sobre extender o renegociar las pausas"
+    ],
+    "palabras": 381
+  },
+  "fuentes": [
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "fecha": "2026-12-26T13:11:02+00:00"
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "fecha": "2026-12-26T14:39:23+00:00"
+    },
+    {
+      "id": "F27",
+      "portal": "El País",
+      "titulo": "Rusia reanuda los bombardeos sobre Ucrania tras concluir la primera fase de tregua navideña",
+      "link": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+      "fecha": "2026-12-26T15:07:36+00:00"
+    }
+  ],
+  "avisos": [
+    "extensión 381 palabras (objetivo 350); se publica igual"
+  ],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.028888,
+    "tokens": {
+      "entrada": 7666,
+      "salida": 2774
+    }
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":false,\"acontecimiento\":\"\",\"ids\":[]}",
+  "uso": {
+    "entrada": 5240,
+    "salida": 538
+  },
+  "dia": "2026-12-26",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.000793,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "Milei elogia a los zurdos y Obama le llama la atención al progresismo ¿qué está pasando?",
+      "link": "https://www.clarin.com/economia/milei-elogia-zurdos-obama-llama-atencion-progresismo-pasando_0_iVhbHYIlg9.html",
+      "fecha": "2026-12-26T09:00:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "El Gobierno, sus inconsistencias y su dificultad para alinear a los aliados",
+      "link": "https://www.clarin.com/economia/gobierno-inconsistencias-dificultad-alinear-aliados_0_RpaVkfnLpw.html",
+      "fecha": "2026-12-26T01:37:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Milei enfrenta la prueba más dura para cualquier político",
+      "link": "https://www.clarin.com/politica/milei-enfrenta-prueba-dura-cualquier-politico_0_ffzc8jkwfz.html",
+      "fecha": "2026-12-25T21:44:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Milei: aire triunfal, operativo reelección y las piezas que mueven otros",
+      "link": "https://www.clarin.com/politica/milei-aire-triunfal-operativo-reeleccion-piezas-mueven_0_staL4CVOA4.html",
+      "fecha": "2026-12-25T20:53:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "La falsa entrevista de Rosemblat a Milei",
+      "link": "https://www.clarin.com/sociedad/falsa-entrevista-rosemblat-milei_0_Gnuvg0PtJ7.html",
+      "fecha": "2026-12-25T19:46:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "¿Será 2027 un año electoral atípico como el que busca el gobierno?",
+      "link": "https://www.clarin.com/economia/2027-ano-electoral-atipico-busca-gobierno_0_TcPgcksewA.html",
+      "fecha": "2026-12-26T13:00:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "Milei, EN VIVO: un juez declaró inconstitucional la prohibición de incluir tasas municipales en las facturas de servicios",
+      "link": "https://www.clarin.com/politica/javier-milei-vivo-juez-federal-declaro-inconstitucional-resolucion-prohibe-incluir-tasas-municipales-facturas-servicios_0_VzPh3RrtCs.html",
+      "fecha": "2026-12-26T11:24:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "Tras las críticas de Milei y en la previa al año electoral, Villarruel dio un mensaje navideño y habló de “momentos de incertidumbre”",
+      "link": "https://www.clarin.com/politica/criticas-milei-previa-ano-electoral-villarruel-dio-mensaje-navideno-hablo-momentos-incertidumbre_0_mh3Oxfjp8V.html",
+      "fecha": "2026-12-25T19:46:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Nueva encuesta: cómo está la pelea para gobernador en una de los provincias más anti K del país",
+      "link": "https://www.clarin.com/politica/nueva-encuesta-pelea-gobernador-provincias-anti-k-pais_0_BnoJJYgUWf.html",
+      "fecha": "2026-12-26T09:00:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Los apagones masivos en el Norte ya afectaron a al menos 10 provincias y crece el reclamo de gobernadores a Nación",
+      "link": "https://www.clarin.com/energia-y-mineria/apagones-masivos-norte-afectaron-10-provincias-crece-reclamo-gobernadores-gobierno_0_ERSgQQt74Z.html",
+      "fecha": "2026-12-25T20:13:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "Quiniela de la Provincia: resultado del sorteo de la Primera de hoy, sábado 26 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-primera-hoy-sabado-26-diciembre_0_aYEHWanNTH.html",
+      "fecha": "2026-12-26T15:45:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Quiniela de Córdoba: resultado del sorteo de la Primera de hoy, sábado 26 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-primera-hoy-sabado-26-diciembre_0_1QkiDEOHtE.html",
+      "fecha": "2026-12-26T15:45:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "MasterChef Celebrity prepara el repechaje: quiénes buscan una segunda oportunidad y qué famosos se suman",
+      "link": "https://www.clarin.com/espectaculos/masterchef-celebrity-prepara-repechaje-buscan-segunda-oportunidad-famosos-suman_0_DIHhTNFowh.html",
+      "fecha": "2026-12-26T15:45:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "¿Cómo está Miguel Ángel Robles hoy 26 de diciembre? Sin parte médico, recibió ayuda y prepara el reencuentro con su esposa",
+      "link": "https://www.clarin.com/estados-unidos/miguel-angel-robles-hoy-26-diciembre-parte-medico-recibio-ayuda-prepara-reencuentro-esposa_0_kOEhFHrppa.html",
+      "fecha": "2026-12-26T15:33:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "Lanús: una abuela entregó a la Policía a sus nietos mellizos de nueve años tras reconocerlos en el robo de una camioneta",
+      "link": "https://www.clarin.com/policiales/lanus-abuela-entrego-policia-nietos-mellizos-anos-reconocerlos-robo-camioneta_0_0Kwg2YNm9A.html",
+      "fecha": "2026-12-26T15:12:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 26 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-sabado-26-de-diciembre-nid26122026/",
+      "fecha": "2026-12-26T10:03:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "El Banco Central lanza una moneda conmemorativa de las Cataratas del Iguazú: cuánto cuesta y cómo conseguirla",
+      "link": "https://www.lanacion.com.ar/economia/el-banco-central-lanza-una-moneda-conmemorativa-de-las-cataratas-del-iguazu-cuanto-cuesta-y-como-nid26122026/",
+      "fecha": "2026-12-26T06:22:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Cómo se gestó la mayor inversión de la historia de la minería en la Argentina",
+      "link": "https://www.lanacion.com.ar/economia/negocios/como-se-gesto-la-mayor-inversion-de-la-historia-de-la-mineria-en-la-argentina-nid26122026/",
+      "fecha": "2026-12-26T16:03:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "Caputo se convirtió en el ministro de Economía que más duró en el cargo en 20 años",
+      "link": "https://www.lanacion.com.ar/economia/caputo-se-convirtio-en-el-ministro-de-economia-que-mas-duro-en-el-cargo-en-20-anos-nid26122026/",
+      "fecha": "2026-12-26T15:23:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "RIGI: en 2026 se aprobaron 32 proyectos por una inversión total de US$131.467 millones",
+      "link": "https://www.lanacion.com.ar/economia/rigi-en-2026-se-aprobaron-32-proyectos-por-una-inversion-total-de-us131467-millones-nid26122026/",
+      "fecha": "2026-12-26T15:06:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Qué se sabe de la internación de Jimena Barón",
+      "link": "https://www.lanacion.com.ar/espectaculos/que-se-sabe-de-la-internacion-de-jimena-baron-nid26122026/",
+      "fecha": "2026-12-26T16:48:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar las redes sociales de manera responsable”",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/martin-quiroz-abogado-de-inmigracion-sobre-el-nuevo-requisito-del-uscis-hay-que-manejar-las-redes-nid20122026/",
+      "fecha": "2026-12-26T16:39:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "Temporada: un dato clave en el puerto de Punta del Este anticipa el ritmo del movimiento turístico",
+      "link": "https://www.lanacion.com.ar/sociedad/sin-amarras-la-ocupacion-plena-del-puerto-de-punta-del-este-anticipa-un-buen-movimiento-turistico-nid26122026/",
+      "fecha": "2026-12-26T16:37:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedidos de asilo en EE.UU.",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/noticias-del-uscis-hoy-un-informe-revela-el-estancamiento-en-el-procesamiento-de-los-pedidos-de-nid20122026/",
+      "fecha": "2026-12-26T16:36:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "El permiso de trabajo EAD ya no es automático para los inmigrantes y el Uscis aplica una regla final del DHS",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/el-permiso-de-trabajo-ead-ya-no-es-automatico-para-los-inmigrantes-y-el-uscis-aplica-una-regla-final-nid20122026/",
+      "fecha": "2026-12-26T16:35:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "El ICE envió una lista al IRS y obtuvo las direcciones de casi 47.000 personas, según revelación de un informe en EE.UU.",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/el-ice-envio-una-lista-al-irs-y-obtuvo-las-direcciones-de-casi-47000-personas-segun-revelacion-de-un-nid22122026/",
+      "fecha": "2026-12-26T16:34:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "La ley firmada por Trump que otorga fondos clave para el control migratorio y las operaciones del ICE y la CBP en EE.UU.",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/la-ley-firmada-por-trump-que-otorga-fondos-clave-para-el-control-migratorio-y-las-operaciones-del-nid24122026/",
+      "fecha": "2026-12-26T16:33:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "Infobae",
+      "titulo": "Lula dice que tiene casi definido su gabinete pero guardará anuncios para Año Nuevo",
+      "link": "https://www.infobae.com/america/agencias/2026/12/26/lula-dice-que-tiene-casi-definido-su-gabinete-pero-guardara-anuncios-para-ano-nuevo/",
+      "fecha": "2026-12-26T16:45:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "Infobae",
+      "titulo": "Gobierno chileno abre bocatomas de agua y autoriza el riego tras derrames en río Mapocho",
+      "link": "https://www.infobae.com/america/agencias/2026/12/26/gobierno-chileno-abre-bocatomas-de-agua-y-autoriza-el-riego-tras-derrames-en-rio-mapocho/",
+      "fecha": "2026-12-26T16:31:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "Infobae",
+      "titulo": "Apagón en el aeropuerto Jorge Chávez: terminal aéreo terminó a oscuras por falta de energía y varios servicios se vieron afectados",
+      "link": "https://www.infobae.com/peru/2026/12/26/apagon-en-el-aeropuerto-jorge-chavez-terminal-aereo-termino-a-oscuras-por-falta-de-energia-y-varios-servicios-se-vieron-afectados/",
+      "fecha": "2026-12-26T15:56:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "Infobae",
+      "titulo": "Morena expresa respaldo a Cuba: condena bloqueo económico y amenazas de intervención militar",
+      "link": "https://www.infobae.com/mexico/2026/12/26/morena-expresa-respaldo-a-cuba-condena-bloqueo-economico-y-amenazas-de-intervencion-militar/",
+      "fecha": "2026-12-26T16:46:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "Ángel Isidoro Rodríguez Sáez, “El Divino”: el banquero esotérico que compró Banpaís a los 34 años y venció a la justicia mexicana",
+      "link": "https://www.infobae.com/mexico/2026/12/26/angel-isidoro-rodriguez-saez-el-divino-el-banquero-esoterico-que-compro-banpais-a-los-34-anos-y-vencio-a-la-justicia-mexicana/",
+      "fecha": "2026-12-26T16:46:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "México, el país más letal para la prensa en 2026 con 1 de cada 4 asesinatos en el mundo",
+      "link": "https://www.infobae.com/america/agencias/2026/12/26/mexico-el-pais-mas-letal-para-la-prensa-en-2026-con-1-de-cada-4-asesinatos-en-el-mundo/",
+      "fecha": "2026-12-26T16:46:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "Niño se toma muy en serio su papel de Niño Dios y parece una figura de yeso durante festival navideño",
+      "link": "https://www.infobae.com/mexico/2026/12/26/nino-se-toma-muy-en-serio-su-papel-de-nino-dios-y-parece-una-figura-de-yeso-durante-festival-navideno/",
+      "fecha": "2026-12-26T16:46:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Macron, sobre Sudán: Abiy Ahmed me ha asegurado que Etiopía no es parte de este conflicto",
+      "link": "https://www.infobae.com/america/agencias/2026/12/26/macron-sobre-sudan-abiy-ahmed-me-ha-asegurado-que-etiopia-no-es-parte-de-este-conflicto/",
+      "fecha": "2026-12-26T16:46:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Comprobar Super Once: los resultados ganadores del Sorteo 4 de este 26 diciembre",
+      "link": "https://www.infobae.com/espana/2026/12/26/comprobar-super-once-los-resultados-ganadores-del-sorteo-4-de-este-26-diciembre/",
+      "fecha": "2026-12-26T16:46:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+      "link": "https://www.infobae.com/america/agencias/2026/12/26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico/",
+      "fecha": "2026-12-26T16:45:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "Cruz Azul reprograma su partido amistoso ante la Jaiba Brava: estas son las verdaderas razones",
+      "link": "https://www.infobae.com/mexico/deportes/2026/12/26/cruz-azul-reprograma-su-partido-amistoso-ante-la-jaiba-brava-estas-son-las-verdaderas-razones/",
+      "fecha": "2026-12-26T16:45:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Previa del Barça - Real Madrid",
+      "link": "https://www.infobae.com/america/agencias/2026/12/26/previa-del-barca-real-madrid/",
+      "fecha": "2026-12-26T16:45:28+00:00",
+      "resumen": ""
+    }
+  ]
+}
