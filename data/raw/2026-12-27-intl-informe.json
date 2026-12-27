@@ -1,0 +1,39 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Israel elimina al jefe militar de Hezbolá cerca de Beirut y abre una incógnita sobre la respuesta\",\"bajada\":\"Los tres medios describen el mismo ataque contra Bilal Abu Issa; difieren en la fuente de la confirmación y en cuánto subrayan su carácter inédito y su contexto regional.\",\"reconstruccion\":\"Según los tres medios, un ataque israelí cerca de Beirut, al sur de la capital, mató a Bilal Abu Issa, jefe militar de Hezbolá. El New York Times, en su primera versión, cita al ejército israelí y señala que el grupo no había comentado. The Guardian informa que Hezbolá confirmó la muerte y lo presenta como el primer golpe a un dirigente de ese rango bajo el nuevo liderazgo israelí. El País lo ubica como el de mayor entidad en un año y menciona otro ataque en Gaza.\",\"medios\":[{\"id\":\"F11\",\"encuadre\":\"Titular con verbo neutro, \\\"Targets\\\", y atribución al ejército israelí. El extracto aclara que Hezbolá no había comentado. Es la versión más temprana y la más cauta: habla de un ataque, no de una muerte confirmada.\"},{\"id\":\"F18\",\"encuadre\":\"Titular y extracto con la confirmación de Hezbolá como fuente de la muerte. Destaca que es el primer ataque de este tipo bajo el \\\"nuevo liderazgo\\\" israelí y describe al grupo como respaldado por Irán.\"},{\"id\":\"F29\",\"encuadre\":\"Usa \\\"mata\\\" y \\\"asesinato\\\" en titular y extracto. Pondera la magnitud con la frase \\\"mayor entidad en un año\\\" y añade en el extracto otro ataque en Gaza que mató a un alto mando de Hamás.\"}],\"lectura_estrategica\":\"Interpretación: el ataque indica que Israel mantiene la presión sobre la cúpula de Hezbolá, y la mención de un nuevo liderazgo sugiere un posible cambio de ritmo o de umbral. Hipótesis: Hezbolá debe elegir entre responder y exponerse a una escalada, o absorber el golpe y reorganizar su mando. La confirmación del propio grupo reduce el margen para la ambigüedad. Si el golpe en Beirut y el de Gaza responden a una misma pauta, el frente libanés y el palestino podrían quedar más ligados. El material no permite saber qué buscaba Israel.\",\"variables\":[\"Si Hezbolá anuncia represalias o lanza ataques contra territorio israelí en los días siguientes.\",\"Si se repiten ataques israelíes contra otros mandos de Hezbolá o en zonas cercanas a Beirut.\",\"Quién es designado sucesor de Abu Issa y cómo lo comunica Hezbolá.\"],\"limites\":\"La muestra son tres titulares con extractos breves, sin cuerpo de nota, reacciones oficiales ni datos sobre el contexto previo, por lo que no permite evaluar motivaciones ni consecuencias.\"}",
+  "uso": {
+    "entrada": 2395,
+    "salida": 1069
+  },
+  "dia": "2026-12-27",
+  "modo": "intl",
+  "etapa": "informe",
+  "costo_usd": 0.01548,
+  "corpus": [
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Israel Targets Senior Hezbollah Leader in Lebanon",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+      "fecha": "2026-12-26T22:26:50+00:00",
+      "resumen": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment."
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "fecha": "2026-12-27T05:40:00+00:00",
+      "resumen": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant gr"
+    },
+    {
+      "id": "F29",
+      "portal": "El País",
+      "titulo": "Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
+      "link": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+      "fecha": "2026-12-26T22:39:30+00:00",
+      "resumen": "El asesinato de Bilal Abu Issa es el de mayor entidad contra la milicia libanesa en un año. Un alto mando de Hamás y otras nueve personas mueren en otro ataque israelí en Gaza"
+    }
+  ]
+}

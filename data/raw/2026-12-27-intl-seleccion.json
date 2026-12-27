@@ -1,0 +1,335 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Israel bombardeó cerca de Beirut y mató a Bilal Abu Issa, jefe militar de Hezbolá.\",\"ids\":[\"F11\",\"F18\",\"F29\"]}",
+  "uso": {
+    "entrada": 5237,
+    "salida": 349
+  },
+  "dia": "2026-12-27",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.000698,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "How Ukraine Is Fighting Russia Around the World",
+      "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+      "fecha": "2026-12-27T10:01:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Secret Report Found Air Force Was Unprepared for Iran War",
+      "link": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+      "fecha": "2026-12-27T15:53:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+      "fecha": "2026-12-26T18:51:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+      "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+      "fecha": "2026-12-27T15:36:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "Trump Officials Advance Effort to Disempower Inspectors General",
+      "link": "https://www.nytimes.com/2026/12/27/us/politics/inspectors-general-trump-mason.html",
+      "fecha": "2026-12-27T10:01:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+      "link": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+      "fecha": "2026-12-27T08:03:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "fecha": "2026-12-26T17:51:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Will Serbia’s New Government Take On Russia?",
+      "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+      "fecha": "2026-12-27T16:54:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+      "fecha": "2026-12-27T08:00:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "fecha": "2026-12-27T07:17:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Israel Targets Senior Hezbollah Leader in Lebanon",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+      "fecha": "2026-12-26T22:26:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "fecha": "2026-12-26T20:45:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+      "link": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+      "fecha": "2026-12-27T16:44:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.",
+      "link": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
+      "fecha": "2026-12-27T16:09:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "The Guardian",
+      "titulo": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+      "link": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+      "fecha": "2026-12-26T22:47:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "The Guardian",
+      "titulo": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+      "link": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+      "fecha": "2026-12-27T12:00:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+      "link": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
+      "fecha": "2026-12-27T06:00:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "fecha": "2026-12-27T05:40:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+      "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "fecha": "2026-12-27T17:13:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "fecha": "2026-12-27T12:44:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Gunshots at one of the biggest US malls prompts large police response",
+      "link": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
+      "fecha": "2026-12-27T17:14:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "Michigan governor says she would like meet the men who plotted to kidnap her",
+      "link": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
+      "fecha": "2026-12-27T16:55:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
+      "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "fecha": "2026-12-27T16:48:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+      "link": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
+      "fecha": "2026-12-27T16:38:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london",
+      "fecha": "2026-12-27T16:20:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
+      "link": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
+      "fecha": "2026-12-27T16:00:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "El País",
+      "titulo": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html",
+      "fecha": "2026-12-27T11:41:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "El País",
+      "titulo": "2026, el año en el que Rusia estiró las líneas rojas de Europa",
+      "link": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html",
+      "fecha": "2026-12-27T04:45:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "El País",
+      "titulo": "Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
+      "link": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+      "fecha": "2026-12-26T22:39:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "El País",
+      "titulo": "Israel pugna por cambiar de rumbo",
+      "link": "https://elpais.com/internacional/2026-12-27/israel-pugna-por-cambiar-de-rumbo.html",
+      "fecha": "2026-12-27T07:37:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "El País",
+      "titulo": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
+      "link": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
+      "fecha": "2026-12-27T04:45:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "El fantasma de Epstein persigue a Trump hasta el final de su mandato",
+      "link": "https://elpais.com/us/2026-12-27/el-fantasma-de-epstein-persigue-a-trump-hasta-el-final-de-su-mandato.html",
+      "fecha": "2026-12-27T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "La presión persistente de Putin",
+      "link": "https://elpais.com/opinion/2026-12-27/la-presion-persistente-de-putin.html",
+      "fecha": "2026-12-27T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Un incendio en una residencia de ancianos deja 14 muertos en el sur de Brasil",
+      "link": "https://elpais.com/america/2026-12-26/un-incendio-en-una-residencia-de-ancianos-deja-14-muertos-en-el-sur-de-brasil.html",
+      "fecha": "2026-12-26T19:08:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
+      "link": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
+      "fecha": "2026-12-27T04:45:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
+      "link": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
+      "fecha": "2026-12-27T04:45:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "Al menos 40 muertos, la mayoría mujeres,en varias estampidas durante el reparto de arroz en Nigeria por Navidad",
+      "link": "https://elpais.com/internacional/2026-12-27/varios-muertos-la-mayoria-mujeresen-varias-estampidas-durante-el-reparto-de-arroz-en-nigeria-por-navidad.html",
+      "fecha": "2026-12-27T17:21:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "¿Qué hará el ciclismo en 2027 después de un 2026 con poca rebelión, muchas caídas y equipos sin líder?",
+      "link": "https://elpais.com/deportes/ciclismo/2026-12-27/que-hara-el-ciclismo-en-2027-despues-de-un-2026-con-poca-rebelion-muchas-caidas-y-equipos-sin-lider.html",
+      "fecha": "2026-12-27T15:30:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Los equipos de emergencia tratan de reflotar una embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil",
+      "link": "https://elpais.com/espana/2026-12-27/los-equipos-de-emergencia-tratan-de-reflotar-una-embarcacion-de-recreo-encallada-en-lanzarote-con-1500-litros-de-gasoil.html",
+      "fecha": "2026-12-27T14:44:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "Rescate de extrema dificultad de un montañero, suspendido en una cuerda, y del cuerpo sin vida de su padre en Sierra Nevada",
+      "link": "https://elpais.com/espana/2026-12-27/rescate-de-extrema-dificultad-de-un-montanero-suspendido-en-una-cuerda-y-del-cuerpo-sin-vida-de-su-padre-en-sierra-nevada.html",
+      "fecha": "2026-12-27T12:48:18+00:00",
+      "resumen": ""
+    }
+  ]
+}

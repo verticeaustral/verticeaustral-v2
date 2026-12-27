@@ -1,0 +1,343 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"El embajador de Estados Unidos, Peter Lamelas, envió un mensaje de respaldo a Javier Milei tras reunirse con Donald Trump y Marco Rubio.\",\"ids\":[\"F2\",\"F30\"]}",
+  "uso": {
+    "entrada": 6048,
+    "salida": 1154
+  },
+  "dia": "2026-12-27",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.001182,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "Esteban Domecq, economista: “La gente le pedirá a Milei bajar la inflación y a la vez subir la actividad, dos objetivos que entrarán en tensión”",
+      "link": "https://www.clarin.com/economia/esteban-domecq-economista-gente-pedira-milei-bajar-inflacion-vez-subir-actividad-objetivos-entraran-tension_0_IFk77GQgTT.html",
+      "fecha": "2026-12-27T09:00:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Nuevo guiño de Peter Lamelas a Milei tras reunirse con Trump y Marco Rubio: “Una Argentina fuerte, libre, soberana y próspera es una excelente noticia para EE.UU”",
+      "link": "https://www.clarin.com/politica/nuevo-guino-peter-lamelas-milei-reunirse-trump-marco-rubio-argentina-fuerte-libre-soberana-prospera-excelente-noticia-eeuu_0_TVl2GKN18S.html",
+      "fecha": "2026-12-27T15:02:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Javier Milei y sus medidas, EN VIVO: Karina Milei y una comitiva oficial evalúan el impacto de El Niño en Corrientes",
+      "link": "https://www.clarin.com/politica/javier-milei-medidas-vivo-karina-milei-comitiva-oficial-evaluan-impacto-nino-corrientes_0_e7vpk1iVOZ.html",
+      "fecha": "2026-12-27T12:05:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Milei avanza sobre el corazón de la Justicia: qué lugares le interesan pensando en un segundo mandato",
+      "link": "https://www.clarin.com/politica/milei-avanza-corazon-justicia-lugares-interesan-pensando-segundo-mandato_0_kjcjlfmNkb.html",
+      "fecha": "2026-12-26T22:37:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Con la mira electoral: Kicillof acelera obras hidráulicas para blindar a la Provincia frente a las tormentas de El Niño y reclama fondos a Milei",
+      "link": "https://www.clarin.com/politica/mira-electoral-kicillof-acelera-obras-hidraulicas-blindar-provincia-frente-tormentas-nino-reclama-fondos-milei_0_HGKW26g1HL.html",
+      "fecha": "2026-12-26T20:46:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "La fe libertaria, las dudas por un año duro y un misterio: ¿quién le puede ganar a Milei?",
+      "link": "https://www.clarin.com/politica/fe-libertaria-dudas-ano-duro-misterio-puede-ganar-milei_0_vFE7Zj8wEH.html",
+      "fecha": "2026-12-27T10:00:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "Una nueva encuesta midió tres balotajes: Milei vs. Kicillof, Milei vs. Massa y Bullrich vs. Kicillof",
+      "link": "https://www.clarin.com/politica/nueva-encuesta-midio-balotajes-milei-vs-kicillof-milei-vs-massa-bullrich-vs-kicillof_0_zHJ1gAIK3M.html",
+      "fecha": "2026-12-27T09:00:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "El Gobierno cubrió 200 vacantes judiciales en 2026 y va por 100 cargos más en el año electoral",
+      "link": "https://www.clarin.com/politica/gobierno-cubrio-200-vacantes-judiciales-2026-va-100-cargos-ano-electoral_0_XDNirHiqfF.html",
+      "fecha": "2026-12-26T22:09:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Candidatos \"light\" en provincias aliadas, foco en 5 distritos y el fantasma de Neuquén: la estrategia del Gobierno en las provincias mete ruido entre los libertarios",
+      "link": "https://www.clarin.com/politica/estrategia-gobierno-provincias-mete-ruido-libertarios-quejas_0_yikxb5ZU9A.html",
+      "fecha": "2026-12-26T20:43:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Súper Niño en Argentina, EN VIVO: tormentas en las zonas inundadas del Litoral y hay alerta por crecida del Río de la Plata",
+      "link": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-alertas-nuevas-tormentas-litoral-afecta-zonas-inundadas-crecidas_0_WFVFrWs47d.html",
+      "fecha": "2026-12-27T14:12:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "Argentina, entre los pocos países sin déficit fiscal: ¿alcanza?",
+      "link": "https://www.clarin.com/economia/deuda-publica-argentina-sapo-pozo_0_wUxqTePjnx.html",
+      "fecha": "2026-12-27T09:00:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Caída mortal en alta montaña: rescatan a un joven de 18 años y recuperan el cuerpo de su padre",
+      "link": "https://www.clarin.com/internacional/caida-mortal-alta-montana-rescatan-joven-18-anos-recuperan-cuerpo-padre_0_bbj6fj8GoP.html",
+      "fecha": "2026-12-27T16:56:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Leonardo da Vinci, genio del Renacimiento: \"Los hombres geniales empiezan grandes obras, los hombres trabajadores las terminan\"",
+      "link": "https://www.clarin.com/internacional/leonardo-da-vinci-genio-renacimiento-hombres-geniales-empiezan-grandes-obras-hombres-trabajadores-terminan_0_YwHku424H3.html",
+      "fecha": "2026-12-27T16:52:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "Mauro Icardi reveló el sexo del bebé que espera con La China Suárez con una romántica foto",
+      "link": "https://www.clarin.com/fama/mauro-icardi-revelo-sexo-bebe-espera-china-suarez-romantica-foto_0_8SWHvJgC8q.html",
+      "fecha": "2026-12-27T16:17:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "Rating del sábado: con Mirtha repetida y sin Andy, ¿qué fue lo más visto de un día con números alarmantes?",
+      "link": "https://www.clarin.com/espectaculos/rating-sabado-mirtha-repetida-andy-visto-dia-numeros-alarmantes_0_9LQPnY30LR.html",
+      "fecha": "2026-12-27T16:15:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "Clarín",
+      "titulo": "El mensaje de Silvio Rodríguez que se viralizó ante una posible invasión de Estados Unidos a Cuba: “Mucha gente prefiere morir antes que rendirse”",
+      "link": "https://www.clarin.com/mundo/mensaje-silvio-rodriguez-viralizo-posible-invasion-estados-unidos-cuba-mucha-gente-prefiere-morir-rendirse_0_hsCXb6H3EC.html",
+      "fecha": "2026-12-27T16:02:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "La nueva ley aprobada por el Congreso que busca prohibir los autos chinos en Estados Unidos",
+      "link": "https://www.lanacion.com.ar/estados-unidos/washington/la-nueva-ley-aprobada-por-el-congreso-que-busca-prohibir-los-autos-chinos-en-estados-unidos-nid27122026/",
+      "fecha": "2026-12-27T13:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua",
+      "link": "https://www.lanacion.com.ar/sociedad/karina-milei-visito-corrientes-se-complica-la-situacion-en-las-provincias-del-litoral-con-las-nid27122026/",
+      "fecha": "2026-12-27T17:15:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "Confirmado: este es el precio con el que abre el dólar el lunes 28 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/confirmado-este-es-el-precio-con-el-que-abre-el-dolar-el-lunes-28-de-diciembre-nid26122026/",
+      "fecha": "2026-12-27T11:56:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "La estrategia oficialista: Javier Milei busca acordar con gobernadores aliados un calendario electoral favorable",
+      "link": "https://www.lanacion.com.ar/politica/la-estrategia-oficialista-javier-milei-busca-acordar-con-gobernadores-aliados-un-calendario-nid27122026/",
+      "fecha": "2026-12-27T10:12:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 27 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-domingo-27-de-diciembre-nid27122026/",
+      "fecha": "2026-12-27T09:04:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Previo a Año Nuevo: ¿el 31 de diciembre es feriado o día no laborable en la Argentina?",
+      "link": "https://www.lanacion.com.ar/feriados/2026/previo-a-ano-nuevo-el-31-de-diciembre-es-feriado-o-dia-no-laborable-en-la-argentina-nid27122026/",
+      "fecha": "2026-12-27T15:42:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "A cuánto llega la jubilación mínima en enero de 2027",
+      "link": "https://www.lanacion.com.ar/economia/a-cuanto-llega-la-jubilacion-minima-en-enero-de-2027-nid23122026/",
+      "fecha": "2026-12-27T12:22:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono",
+      "link": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-enero-2027-con-el-aumento-y-el-bono-nid16122026/",
+      "fecha": "2026-12-27T12:22:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Horóscopo chino 2027: qué le depara a cada signo en el año de la Cabra de Fuego",
+      "link": "https://www.lanacion.com.ar/horoscopo/horoscopo-chino-2027/horoscopo-chino-2027-que-le-depara-a-cada-signo-en-el-ano-de-la-cabra-de-fuego-nid23122026/",
+      "fecha": "2026-12-27T12:17:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "Viento, lluvia y nieve: el fenómeno que pasará frente a Nueva York después de la tormenta de Navidad en EEUU",
+      "link": "https://www.lanacion.com.ar/estados-unidos/nueva-york/viento-lluvia-y-nieve-el-fenomeno-que-pasara-frente-a-nueva-york-despues-de-la-tormenta-de-navidad-nid27122026/",
+      "fecha": "2026-12-27T17:20:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Rescataron a un adolescente de 15 años que fue atropellado por el tren San Martín en Devoto",
+      "link": "https://www.lanacion.com.ar/sociedad/rescataron-a-un-adolescente-de-15-anos-que-fue-atropellado-por-el-tren-san-martin-en-devoto-nid27122026/",
+      "fecha": "2026-12-27T17:17:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "Mariano Recalde propuso que el subte de la ciudad de Buenos Aires sea gratis",
+      "link": "https://www.lanacion.com.ar/politica/mariano-recalde-propuso-que-el-subte-de-la-ciudad-de-buenos-aires-sea-gratis-nid27122026/",
+      "fecha": "2026-12-27T17:03:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sentimos: “En un segundo puede pasarte algo que modifique tu historia”",
+      "link": "https://www.lanacion.com.ar/lnmas/pilar-sordo-aborda-la-diferencia-entre-el-tiempo-que-marca-el-reloj-y-el-que-sentimos-en-un-segundo-nid28122026/",
+      "fecha": "2026-12-27T17:00:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "Infobae",
+      "titulo": "Nuevo guiño de Peter Lamelas a Javier Milei luego de reunirse con Donald Trump y Marco Rubio",
+      "link": "https://www.infobae.com/politica/2026/12/27/nuevo-guino-de-peter-lamelas-a-javier-milei-luego-de-reunirse-con-donald-trump-y-marco-rubio/",
+      "fecha": "2026-12-27T17:10:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "Infobae",
+      "titulo": "Bono FEN de S/200 y S/500: diferencias, requisitos y quiénes pueden recibir ambos beneficios",
+      "link": "https://www.infobae.com/peru/2026/12/26/bono-fen-de-s200-y-s500-diferencias-requisitos-y-quienes-pueden-recibir-ambos-beneficios/",
+      "fecha": "2026-12-27T17:13:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "Mineras pagarán hasta S/0,3966 por metro cúbico de agua en zonas con escasez desde 2027",
+      "link": "https://www.infobae.com/peru/2026/12/27/mineras-pagaran-hasta-s03966-por-metro-cubico-de-agua-en-zonas-con-escasez-desde-2027/",
+      "fecha": "2026-12-27T17:08:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "México reafirma su respaldo a la soberanía de Cuba y a la paz regional",
+      "link": "https://www.infobae.com/mexico/2026/12/27/mexico-reafirma-su-respaldo-a-la-soberania-de-cuba-y-a-la-paz-regional/",
+      "fecha": "2026-12-27T16:43:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "El régimen de Irán advirtió que continuará con su programa nuclear “con más fuerza que antes”",
+      "link": "https://www.infobae.com/america/mundo/2026/12/27/el-regimen-de-iran-advirtio-que-continuara-con-su-programa-nuclear-con-mas-fuerza-que-antes/",
+      "fecha": "2026-12-27T16:26:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "El vestido con el que Lily Collins se despidió de Emily en París: flores, corsé negro y una decisión de último momento",
+      "link": "https://www.infobae.com/tendencias/2026/12/27/el-vestido-con-el-que-lily-collins-se-despidio-de-emily-en-paris-flores-corse-negro-y-una-decision-de-ultimo-momento/",
+      "fecha": "2026-12-27T17:20:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Descubren 79 nuevas especies de moscas en Costa Rica tras más de cuatro décadas de investigación",
+      "link": "https://www.infobae.com/america/medio-ambiente/2026/12/27/descubren-79-nuevas-especies-de-moscas-en-costa-rica-tras-mas-de-cuatro-decadas-de-investigacion/",
+      "fecha": "2026-12-27T17:19:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "Autos 0 km sin vender: cuántos son y qué podría pasar con los fabricados en 2025",
+      "link": "https://www.infobae.com/economia/2026/12/27/autos-2025-sin-vender-cuantos-son-y-que-podria-pasar-con-vehiculos-que-en-pocos-dias-dejaran-de-ser-0-km/",
+      "fecha": "2026-12-27T17:19:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "Johnny Rockets dejará Perú este 31 de diciembre tras una década de operaciones: ¿qué dijo la empresa?",
+      "link": "https://www.infobae.com/peru/2026/12/27/johnny-rockets-dejara-peru-este-31-de-diciembre-tras-una-decada-de-operaciones-que-dijo-la-empresa/",
+      "fecha": "2026-12-27T17:17:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Atole de chocolate y anís estrella sin harina ni azúcar: receta fácil",
+      "link": "https://www.infobae.com/mexico/2026/12/27/atole-de-chocolate-y-anis-estrella-sin-harina-ni-azucar-receta-facil/",
+      "fecha": "2026-12-27T17:17:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "Un oficial israelí es imputado tras ganar 46.000 euros en Polymarket con apuestas sobre la guerra contra Irán",
+      "link": "https://www.infobae.com/america/agencias/2026/12/27/un-oficial-israeli-es-imputado-tras-ganar-46000-euros-en-polymarket-con-apuestas-sobre-la-guerra-contra-iran/",
+      "fecha": "2026-12-27T17:15:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "Sudán declara a Etiopía \"Estado agresor\" por los ataques lanzados desde su territorio",
+      "link": "https://www.infobae.com/america/agencias/2026/12/27/sudan-declara-a-etiopia-estado-agresor-por-los-ataques-lanzados-desde-su-territorio/",
+      "fecha": "2026-12-27T17:15:36+00:00",
+      "resumen": ""
+    }
+  ]
+}
