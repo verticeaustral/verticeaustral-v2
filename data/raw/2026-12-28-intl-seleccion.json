@@ -1,0 +1,383 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Estados Unidos lanzó ataques militares contra una instalación militar cubana en La Habana, que Trump presentó como un ataque de precisión para eliminar un programa de drones y misiles, y que Cuba describió como un golpe limitado.\",\"ids\":[\"F8\",\"F27\",\"F42\"]}",
+  "uso": {
+    "entrada": 5850,
+    "salida": 412
+  },
+  "dia": "2026-12-28",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.000791,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+      "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+      "fecha": "2026-12-28T08:31:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
+      "link": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html",
+      "fecha": "2026-12-28T01:08:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+      "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+      "fecha": "2026-12-28T21:29:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Russia Frees Beach Soccer Star to Return to Brazil",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+      "fecha": "2026-12-28T20:37:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+      "link": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+      "fecha": "2026-12-28T12:09:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
+      "fecha": "2026-12-28T19:55:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Lawmakers Warn Trump Against Military Action in Cuba",
+      "link": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+      "fecha": "2026-12-28T01:13:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "fecha": "2026-12-28T21:28:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+      "fecha": "2026-12-28T19:55:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
+      "fecha": "2026-12-28T19:30:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
+      "link": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
+      "fecha": "2026-12-28T18:52:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Trump’s Strikes on Cuba Are a Cold War Trap",
+      "link": "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html",
+      "fecha": "2026-12-28T18:10:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+      "fecha": "2026-12-28T21:28:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes",
+      "link": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
+      "fecha": "2026-12-28T21:23:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "Trump’s Attack on Cuba Is Illegal and Undisciplined",
+      "link": "https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html",
+      "fecha": "2026-12-28T21:04:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "The Guardian",
+      "titulo": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+      "link": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+      "fecha": "2026-12-28T18:00:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+      "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "fecha": "2026-12-28T17:16:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+      "link": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+      "fecha": "2026-12-28T06:40:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "fecha": "2026-12-28T21:19:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "fecha": "2026-12-28T19:50:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+      "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+      "fecha": "2026-12-28T19:30:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "The Guardian view on Trump and Cuba: this president is normalising rogue state behaviour | Editorial",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour",
+      "fecha": "2026-12-28T18:29:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+      "fecha": "2026-12-28T18:20:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "First Thing: Trump says US has attacked Cuba",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+      "fecha": "2026-12-28T14:01:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "Now Trump’s gangsters have come for Cuba. But this new shakedown is far riskier than he thinks | Simon Tisdall",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
+      "fecha": "2026-12-28T13:05:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+      "link": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "fecha": "2026-12-28T11:09:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "US launches ‘precision strike’ against Cuba, Trump says",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+      "fecha": "2026-12-28T10:49:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+      "fecha": "2026-12-28T20:59:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "From blockade to bombs: how Trump’s raid brought US-Cuban tensions to the brink of conflict",
+      "link": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba",
+      "fecha": "2026-12-28T20:03:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "The Guardian",
+      "titulo": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "fecha": "2026-12-28T20:02:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "El País",
+      "titulo": "China insta a EE UU a detener un ataque a Cuba que “amenaza la paz y seguridad en América Latina”",
+      "link": "https://elpais.com/internacional/2026-12-28/china-insta-a-ee-uu-a-detener-un-ataque-a-cuba-que-amenaza-la-paz-y-seguridad-en-america-latina.html",
+      "fecha": "2026-12-28T15:15:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "América Latina, dividida por el ataque a Cuba: Argentina y Colombia lo defienden, Brasil y México lo condenan",
+      "link": "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html",
+      "fecha": "2026-12-28T12:36:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "La guerra de Irán mueve el dominio petrolero hacia América",
+      "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-guerra-de-iran-mueve-el-dominio-petrolero-hacia-america.html",
+      "fecha": "2026-12-28T04:45:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "El año en que temblaron las dictaduras en América Latina, menos una",
+      "link": "https://elpais.com/america/2026-12-28/el-ano-en-que-temblaron-las-dictaduras-en-america-latina-menos-una.html",
+      "fecha": "2026-12-28T08:12:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Trump dice que no firmará la ley que restringe la exportación de chips, pero tampoco impedirá que entre en vigor",
+      "link": "https://elpais.com/us/2026-12-27/trump-dice-que-no-firmara-la-ley-que-restringe-la-exportacion-de-chips-pero-tampoco-impedira-que-entre-en-vigor.html",
+      "fecha": "2026-12-27T22:15:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+      "link": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+      "fecha": "2026-12-28T21:17:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "Trump ataca Cuba: así es la reconstrucción visual del bombardeo a la isla mientras la mayoría dormía",
+      "link": "https://elpais.com/videos/2026-12-28/trump-ataca-cuba-asi-es-la-reconstruccion-visual-del-bombardeo-a-la-isla-mientras-la-mayoria-dormia.html",
+      "fecha": "2026-12-28T16:59:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "Trump mantiene su amenaza contra el régimen de Cuba: “No hemos terminado”",
+      "link": "https://elpais.com/us/2026-12-28/trump-mantiene-su-amenaza-contra-el-regimen-de-cuba-no-hemos-terminado.html",
+      "fecha": "2026-12-28T16:19:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Trump reprocha la respuesta de Sheinbaum al ataque a Cuba: “Que se fije en sus propios problemas”",
+      "link": "https://elpais.com/mexico/2026-12-28/trump-reprocha-la-respuesta-de-sheinbaum-al-ataque-a-cuba-que-se-fije-en-sus-propios-problemas.html",
+      "fecha": "2026-12-28T15:45:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "El exilio cubano en Miami, rendido ante el ataque a la isla: “Trump les va a meter mano”",
+      "link": "https://elpais.com/us/2026-12-28/el-exilio-cubano-en-miami-celebra-el-ataque-que-se-vaya-ya-la-dictadura.html",
+      "fecha": "2026-12-28T15:11:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso: “EE UU no necesita otra guerra”",
+      "link": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+      "fecha": "2026-12-28T14:53:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "Así ha sido el ataque relámpago de Trump sobre Cuba: cazas F-35 y 32 bombas sobre el puerto de La Habana",
+      "link": "https://elpais.com/us/2026-12-28/asi-ha-sido-el-ataque-relampago-de-trump-sobre-cuba-cazas-f-35-y-32-bombas-sobre-el-puerto-de-la-habana.html",
+      "fecha": "2026-12-28T13:38:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "La libertad de un presunto agresor sexual alarma a Valverde del Camino (Huelva)",
+      "link": "https://elpais.com/sociedad/2026-12-28/investigado-un-joven-de-19-anos-por-agresion-sexual-a-cuatro-menores-en-valverde-del-camino-huelva.html",
+      "fecha": "2026-12-28T20:53:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "Cupón diario de la ONCE: comprobar sorteo del lunes 28 de diciembre",
+      "link": "https://elpais.com/sorteos/2026-12-28/cupon-diario-de-la-once-comprobar-sorteo-del-lunes-28-de-diciembre.html",
+      "fecha": "2026-12-28T20:48:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "Carlsen ahonda su crisis al no renovar el oro en el Mundial Rápido",
+      "link": "https://elpais.com/ajedrez/actualidad/2026-12-28/carlsen-ahonda-su-crisis-al-no-renovar-el-oro-en-el-mundial-rapido.html",
+      "fecha": "2026-12-28T19:56:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "El País",
+      "titulo": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox",
+      "link": "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html",
+      "fecha": "2026-12-28T19:43:54+00:00",
+      "resumen": ""
+    }
+  ]
+}

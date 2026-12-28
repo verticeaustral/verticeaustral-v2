@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-28-intl",
+  "fecha": "2026-12-28",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "Estados Unidos lanzó ataques militares contra una instalación militar cubana en La Habana, que Trump presentó como un ataque de precisión para eliminar un programa de drones y misiles, y que Cuba describió como un golpe limitado.",
+  "generado": "2026-12-28T21:32:44.545208+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Ataque estadounidense en La Habana: precisión según Trump, golpe limitado según Cuba, escalada según la prensa",
+    "bajada": "Los tres medios describen el mismo ataque a una instalación militar cubana, pero difieren en cómo lo califican: amenaza directa, escalada o operación acotada.",
+    "reconstruccion": "Cuba afirmó que no representaba peligro, lo describió como un \"golpe limitado\" con un herido y prometió defender su soberanía. El Guardian recuerda un bloqueo petrolero y sanciones previas; El País menciona cazas F-35 y 32 bombas sobre el puerto.",
+    "lectura_estrategica": "Interpretación: el ataque aparece dentro de una presión sostenida sobre La Habana, con sanciones y bloqueo petrolero previos, y el NYT lo ubica en una campaña por derribar al gobierno. La calificación de \"limitado\" por parte de Cuba podría reducir el costo de una respuesta inmediata. Hipótesis: ambos gobiernos podrían preferir encuadres acotados para dejar margen de maniobra. Queda abierto si habrá nuevos ataques y qué capacidad real de respuesta tiene Cuba. Incertidumbre central: la existencia y el alcance del programa de drones y misiles no surgen verificados del material.",
+    "limites": "El análisis se basa en tres titulares y extractos truncados, sin verificar de forma independiente el alcance del daño, el programa militar cubano ni las declaraciones citadas.",
+    "medios": [
+      {
+        "id": "F8",
+        "encuadre": "Formato de seguimiento en vivo. Habla de \"dramatic escalation\" en una campaña para derribar al gobierno comunista."
+      },
+      {
+        "id": "F27",
+        "encuadre": "Titula con la fórmula \"precision strike\" atribuida a Trump. El extracto agrega el contexto del bloqueo petrolero y las sanciones, que según el texto devastaron la salud y los servicios públicos cubanos."
+      },
+      {
+        "id": "F42",
+        "encuadre": "Lo llama \"ataque relámpago\" y aporta detalle operativo: cazas F-35, 32 bombas, puerto de La Habana. Presenta en paralelo las dos calificaciones, \"ataque de precisión\" y \"golpe limitado\", con un herido."
+      }
+    ],
+    "variables": [
+      "Nuevos ataques estadounidenses o amenazas explícitas de Trump contra autoridades cubanas tras este episodio",
+      "Respuesta cubana concreta, militar o diplomática, más allá de la declaración de defensa de la soberanía",
+      "Cambios en el bloqueo petrolero y las sanciones, y su efecto en los servicios públicos cubanos"
+    ],
+    "palabras": 323
+  },
+  "fuentes": [
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "fecha": "2026-12-28T21:28:22+00:00"
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "US launches ‘precision strike’ against Cuba, Trump says",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+      "fecha": "2026-12-28T10:49:45+00:00"
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "Así ha sido el ataque relámpago de Trump sobre Cuba: cazas F-35 y 32 bombas sobre el puerto de La Habana",
+      "link": "https://elpais.com/us/2026-12-28/asi-ha-sido-el-ataque-relampago-de-trump-sobre-cuba-cazas-f-35-y-32-bombas-sobre-el-puerto-de-la-habana.html",
+      "fecha": "2026-12-28T13:38:06+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [
+    "reconstruccion: oración eliminada por cifra sin respaldo en el material",
+    "reconstruccion: oración eliminada por cita sin respaldo en el material",
+    "encuadre F8: oración eliminada por cita sin respaldo en el material"
+  ],
+  "uso": {
+    "usd": 0.016619,
+    "tokens": {
+      "entrada": 8314,
+      "salida": 1502
+    }
+  }
+}

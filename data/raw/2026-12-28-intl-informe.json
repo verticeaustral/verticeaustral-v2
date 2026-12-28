@@ -1,0 +1,39 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Ataque estadounidense en La Habana: precisión según Trump, golpe limitado según Cuba, escalada según la prensa\",\"bajada\":\"Los tres medios describen el mismo ataque a una instalación militar cubana, pero difieren en cómo lo califican: amenaza directa, escalada o operación acotada.\",\"reconstruccion\":\"El 28 de diciembre, Estados Unidos atacó una instalación militar cubana en La Habana. Trump habló de un \\\"ataque de precisión\\\" para \\\"eliminar\\\" el programa cubano de drones y misiles y sostuvo que Washington enfrentaba una amenaza \\\"directa\\\". Cuba afirmó que no representaba peligro, lo describió como un \\\"golpe limitado\\\" con un herido y prometió defender su soberanía. El Guardian recuerda un bloqueo petrolero y sanciones previas; El País menciona cazas F-35 y 32 bombas sobre el puerto.\",\"medios\":[{\"id\":\"F8\",\"encuadre\":\"Formato de seguimiento en vivo. Habla de \\\"dramatic escalation\\\" en una campaña para derribar al gobierno comunista. Contrapone la tesis de amenaza \\\"directa\\\" de Trump con la negativa cubana y su promesa de defender la soberanía.\"},{\"id\":\"F27\",\"encuadre\":\"Titula con la fórmula \\\"precision strike\\\" atribuida a Trump. El extracto agrega el contexto del bloqueo petrolero y las sanciones, que según el texto devastaron la salud y los servicios públicos cubanos.\"},{\"id\":\"F42\",\"encuadre\":\"Lo llama \\\"ataque relámpago\\\" y aporta detalle operativo: cazas F-35, 32 bombas, puerto de La Habana. Presenta en paralelo las dos calificaciones, \\\"ataque de precisión\\\" y \\\"golpe limitado\\\", con un herido.\"}],\"lectura_estrategica\":\"Interpretación: el ataque aparece dentro de una presión sostenida sobre La Habana, con sanciones y bloqueo petrolero previos, y el NYT lo ubica en una campaña por derribar al gobierno. La calificación de \\\"limitado\\\" por parte de Cuba podría reducir el costo de una respuesta inmediata. Hipótesis: ambos gobiernos podrían preferir encuadres acotados para dejar margen de maniobra. Queda abierto si habrá nuevos ataques y qué capacidad real de respuesta tiene Cuba. Incertidumbre central: la existencia y el alcance del programa de drones y misiles no surgen verificados del material.\",\"variables\":[\"Nuevos ataques estadounidenses o amenazas explícitas de Trump contra autoridades cubanas tras este episodio\",\"Respuesta cubana concreta, militar o diplomática, más allá de la declaración de defensa de la soberanía\",\"Cambios en el bloqueo petrolero y las sanciones, y su efecto en los servicios públicos cubanos\"],\"limites\":\"El análisis se basa en tres titulares y extractos truncados, sin verificar de forma independiente el alcance del daño, el programa militar cubano ni las declaraciones citadas.\"}",
+  "uso": {
+    "entrada": 2464,
+    "salida": 1090
+  },
+  "dia": "2026-12-28",
+  "modo": "intl",
+  "etapa": "informe",
+  "costo_usd": 0.015828,
+  "corpus": [
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "fecha": "2026-12-28T21:28:22+00:00",
+      "resumen": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its "
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "US launches ‘precision strike’ against Cuba, Trump says",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+      "fecha": "2026-12-28T10:49:45+00:00",
+      "resumen": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – latest updates Donald Trump has said the ⁠US ​military launched a p"
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "Así ha sido el ataque relámpago de Trump sobre Cuba: cazas F-35 y 32 bombas sobre el puerto de La Habana",
+      "link": "https://elpais.com/us/2026-12-28/asi-ha-sido-el-ataque-relampago-de-trump-sobre-cuba-cazas-f-35-y-32-bombas-sobre-el-puerto-de-la-habana.html",
+      "fecha": "2026-12-28T13:38:06+00:00",
+      "resumen": "El presidente de EE UU asegura que ha lanzado un “ataque de precisión”. Las autoridades cubanas hablan de “golpe limitado” que ha causado un herido"
+    }
+  ]
+}

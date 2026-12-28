@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-28-arg",
+  "fecha": "2026-12-28",
+  "modo": "arg",
+  "version_editorial": 3,
+  "acontecimiento": "Estados Unidos lanzó una intervención militar contra Cuba, y el presidente Javier Milei respaldó públicamente la ofensiva antes de viajar a Mar-a-Lago.",
+  "generado": "2026-12-28T21:32:44.545208+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Cuba como prueba del alineamiento argentino con la doctrina de seguridad de Trump",
+    "bajada": "El respaldo de Milei a la operación estadounidense coincide con la cumbre en Mar-a-Lago, mientras Colombia se concentra en proteger a sus ciudadanos en la isla.",
+    "reconstruccion": "Javier Milei lo respaldó públicamente y habló de una \"obligación moral\" de apoyar la liberación del pueblo cubano de la \"tiranía comunista\". Esa noche viajaba a Mar-a-Lago, a la cumbre del Escudo de las Américas creado por Trump, con los presidentes de Panamá, República Dominicana y Honduras. Colombia pidió a sus ciudadanos en la isla evitar zonas estratégicas y reducir desplazamientos no esenciales; no recibió reportes de afectados.",
+    "lectura_estrategica": "Hipótesis: Milei busca ubicarse dentro del esquema de seguridad que Trump promueve en el hemisferio, a cambio de cercanía política con Washington. Los tres presidentes que lo acompañan en Mar-a-Lago sugieren un bloque reducido. Interpretación: al plantear el apoyo como obligación moral, el Gobierno reduce su margen para matizarlo si la operación se prolonga o produce víctimas civiles. Colombia muestra, por ahora, una reacción de cautela consular. Se desconocen el alcance militar del operativo y las posiciones de otros países sudamericanos.",
+    "limites": "La muestra son tres titulares con extractos breves, sin el texto completo de las notas ni datos sobre la operación, por lo que no permite evaluar su alcance ni otras coberturas.",
+    "medios": [
+      {
+        "id": "F3",
+        "encuadre": "Destaca el carácter inédito para la Argentina: Milei sería el primer presidente que respalda una intervención militar estadounidense en Cuba. El extracto suma la cumbre, los acompañantes y los mensajes sobre la \"libertad\" de los cubanos, entrecomillada."
+      },
+      {
+        "id": "F20",
+        "encuadre": "Formato de cobertura en vivo centrado en las decisiones del Presidente. El titular reproduce su frase sobre la \"obligación moral\" y la \"tiranía comunista\"; el extracto menciona reacciones de la oposición y de funcionarios, sin describir la operación militar."
+      },
+      {
+        "id": "F35",
+        "encuadre": "Enfoque consular y de seguridad de los ciudadanos: Colombia recomienda evitar zonas estratégicas y reducir desplazamientos. Llama \"operativo\" a la acción estadounidense, a diferencia de \"intervención militar\" en Clarín, e informa que no hay colombianos afectados reportados."
+      }
+    ],
+    "variables": [
+      "Duración y alcance declarado de las operaciones militares estadounidenses en Cuba",
+      "Declaraciones finales de la cumbre del Escudo de las Américas y países que las suscriban",
+      "Posición de la oposición argentina y de gobiernos sudamericanos frente al operativo"
+    ],
+    "palabras": 370
+  },
+  "fuentes": [
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Javier Milei es el primer presidente argentino que respalda una intervención militar de Estados Unidos en Cuba",
+      "link": "https://www.clarin.com/politica/javier-milei-primer-presidente-argentino-respalda-intervencion-militar-estados-unidos-cuba_0_hoBvmkyJEQ.html",
+      "fecha": "2026-12-28T18:50:16+00:00"
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía comunista constituye una obligación moral”, dijo el Presidente",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-se-refirio-al-gobierno-de-cuba-como-delincuentes-nid28122026/",
+      "fecha": "2026-12-28T21:30:51+00:00"
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Colombia pidió a sus ciudadanos en Cuba evitar zonas estratégicas tras el operativo de Estados Unidos: la Cancillería dio un balance de afectados",
+      "link": "https://www.infobae.com/colombia/2026/12/28/colombia-pidio-a-sus-ciudadanos-en-cuba-evitar-zonas-estrategicas-tras-el-operativo-de-estados-unidos-la-cancilleria-dio-un-balance-de-afectados/",
+      "fecha": "2026-12-28T20:32:59+00:00"
+    }
+  ],
+  "avisos": [
+    "extensión 370 palabras (objetivo 350); se publica igual"
+  ],
+  "reparaciones": [
+    "reconstruccion: oración eliminada por cifra sin respaldo en el material"
+  ],
+  "uso": {
+    "usd": 0.034636,
+    "tokens": {
+      "entrada": 8897,
+      "salida": 3667
+    }
+  }
+}
