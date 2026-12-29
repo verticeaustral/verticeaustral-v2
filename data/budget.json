@@ -1,9 +1,9 @@
 {
-  "gastado_usd": 1.018339,
+  "gastado_usd": 1.049478,
   "ajuste_manual_usd": 0.0,
-  "llamadas_total": 66,
-  "tokens_entrada": 284302,
-  "tokens_salida": 81286,
+  "llamadas_total": 70,
+  "tokens_entrada": 301558,
+  "tokens_salida": 84809,
   "dias": {
     "2026-12-10": {
       "llamadas": 5,
@@ -72,6 +72,10 @@
     "2026-12-28": {
       "llamadas": 4,
       "usd": 0.051255
+    },
+    "2026-12-29": {
+      "llamadas": 4,
+      "usd": 0.031139
     }
   },
   "historial": [
@@ -668,6 +672,42 @@
       "entrada": 2464,
       "salida": 1090,
       "usd": 0.015828
+    },
+    {
+      "dia": "2026-12-29",
+      "modo": "arg",
+      "etapa": "seleccion",
+      "modelo": "claude-haiku-5-5",
+      "entrada": 6319,
+      "salida": 773,
+      "usd": 0.001018
+    },
+    {
+      "dia": "2026-12-29",
+      "modo": "arg",
+      "etapa": "informe",
+      "modelo": "claude-sonnet-5-5",
+      "entrada": 2350,
+      "salida": 935,
+      "usd": 0.01405
+    },
+    {
+      "dia": "2026-12-29",
+      "modo": "intl",
+      "etapa": "seleccion",
+      "modelo": "claude-haiku-5-5",
+      "entrada": 6193,
+      "salida": 788,
+      "usd": 0.001013
+    },
+    {
+      "dia": "2026-12-29",
+      "modo": "intl",
+      "etapa": "informe",
+      "modelo": "claude-sonnet-5-5",
+      "entrada": 2394,
+      "salida": 1027,
+      "usd": 0.015058
     }
   ],
   "nota": "gastado_usd arranca en 0.25 como estimación de las 4 consultas previas. Si la consola de Anthropic muestra otro total, sumá la diferencia en ajuste_manual_usd."

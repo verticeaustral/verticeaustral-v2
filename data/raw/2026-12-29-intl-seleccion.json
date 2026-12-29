@@ -1,0 +1,407 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Ataque militar de Estados Unidos, ordenado por Trump, contra instalaciones militares en La Habana, Cuba.\",\"ids\":[\"F8\",\"F23\",\"F41\"]}",
+  "uso": {
+    "entrada": 6193,
+    "salida": 788
+  },
+  "dia": "2026-12-29",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.001013,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+      "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+      "fecha": "2026-12-28T22:09:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+      "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+      "fecha": "2026-12-29T16:47:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+      "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+      "fecha": "2026-12-28T22:50:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Russia Frees Beach Soccer Star to Return to Brazil",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+      "fecha": "2026-12-28T20:37:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+      "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+      "fecha": "2026-12-29T10:01:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "Why Trump Ordered Strikes on Cuba",
+      "link": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
+      "fecha": "2026-12-29T17:26:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "fecha": "2026-12-29T16:48:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+      "fecha": "2026-12-29T09:18:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "Cuban Drones Photos Posted by Trump Don’t Indicate Immediate Security Risk, Weapons Experts Say",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+      "fecha": "2026-12-29T07:32:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+      "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+      "fecha": "2026-12-29T03:01:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
+      "fecha": "2026-12-28T19:30:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+      "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+      "fecha": "2026-12-29T15:53:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "fecha": "2026-12-29T18:49:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.",
+      "link": "https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html",
+      "fecha": "2026-12-29T18:44:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "Judge Revokes Citizenship of Ex-Ambassador Convicted of Spying for Cuba",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html",
+      "fecha": "2026-12-29T18:27:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
+      "fecha": "2026-12-29T18:18:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "New York Times",
+      "titulo": "Mark Kelly: Time to Stop This Reckless President",
+      "link": "https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html",
+      "fecha": "2026-12-29T18:17:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "fecha": "2026-12-29T16:58:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+      "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "fecha": "2026-12-29T12:08:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Ukraine on track to connect most renewable energy in almost five years",
+      "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+      "fecha": "2026-12-29T06:00:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+      "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+      "fecha": "2026-12-29T05:34:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+      "fecha": "2026-12-29T16:59:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+      "link": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+      "fecha": "2026-12-29T13:00:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+      "fecha": "2026-12-29T11:09:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "What next for Cuba’s government and could Trump’s attack backfire? What you need to know",
+      "link": "https://www.theguardian.com/world/2026/dec/29/what-next-cuba-government-usa-trump-miguel-diaz-canel",
+      "fecha": "2026-12-29T05:00:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "fecha": "2026-12-29T00:42:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+      "fecha": "2026-12-28T22:24:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+      "fecha": "2026-12-29T11:00:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war",
+      "fecha": "2026-12-29T10:00:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "The Guardian",
+      "titulo": "Man arrested on suspicion of murder of London tennis club chair",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair",
+      "fecha": "2026-12-29T18:35:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "The Guardian",
+      "titulo": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "fecha": "2026-12-29T18:32:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "The Guardian",
+      "titulo": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "link": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "fecha": "2026-12-29T17:22:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "The Guardian",
+      "titulo": "New AI tool spots heart inflammation years before it can cause heart attack",
+      "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "fecha": "2026-12-29T17:00:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "El nuevo Congreso se prepara para pararle los pies a Trump en Cuba e Irán",
+      "link": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-se-prepara-para-pararle-los-pies-a-trump-en-cuba-e-iran.html",
+      "fecha": "2026-12-29T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Finlandia y la OTAN refuerzan la vigilancia tras la segunda entrada de misiles en suelo europeo en apenas un mes",
+      "link": "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html",
+      "fecha": "2026-12-29T09:56:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "La Unión Europea expresa su “preocupación” por el ataque a Cuba pero evita el choque con Trump",
+      "link": "https://elpais.com/internacional/2026-12-29/la-union-europea-expresa-su-preocupacion-por-el-ataque-a-cuba-pero-evita-el-choque-con-trump.html",
+      "fecha": "2026-12-29T18:18:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "La firma china del automóvil BYD visita Sagunto en su búsqueda de posibles ubicaciones para instalar una fábrica en España",
+      "link": "https://elpais.com/espana/comunidad-valenciana/2026-12-29/la-multinacional-china-del-automovil-byd-visita-sagunto-en-su-busqueda-de-posibles-ubicaciones-para-instalar-una-fabrica-en-espana.html",
+      "fecha": "2026-12-29T15:29:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "Is Cuba a threat to US security? How Trump built the case for a military attack on the island",
+      "link": "https://english.elpais.com/international/2026-12-29/is-cuba-a-threat-to-us-security-how-trump-built-the-case-for-a-military-attack-on-the-island.html",
+      "fecha": "2026-12-29T10:35:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Por qué el ataque de Trump a Cuba apenas inquieta a los mercados financieros",
+      "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/por-que-el-ataque-de-trump-a-cuba-apenas-inquieta-a-los-mercados-financieros.html",
+      "fecha": "2026-12-29T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "Del “no iniciaré guerras” a bombardear países en tres continentes: el giro militar de Trump",
+      "link": "https://elpais.com/us/2026-12-29/del-no-iniciare-guerras-a-bombardear-paises-en-tres-continentes-el-giro-militar-de-trump.html",
+      "fecha": "2026-12-29T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "¿Un golpe limitado o un anticipo de una intervención más dura? Qué sigue tras el ataque de Trump a Cuba",
+      "link": "https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html",
+      "fecha": "2026-12-29T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "¿Cuba amenaza la seguridad de Estados Unidos? Cómo Trump ha ido fabricando el pretexto para un ataque militar a la isla",
+      "link": "https://elpais.com/america/2026-12-29/cuba-amenaza-la-seguridad-de-estados-unidos-como-trump-ha-ido-fabricando-el-pretexto-para-un-ataque-militar-a-la-isla.html",
+      "fecha": "2026-12-29T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "Trump intenta abrir la puerta económica en La Habana ante los límites de una transición política",
+      "link": "https://elpais.com/us/2026-12-29/trump-intenta-abrir-la-puerta-economica-en-la-habana-ante-los-limites-de-una-transicion-politica.html",
+      "fecha": "2026-12-29T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "La derecha latinoamericana arropa a Trump en una cena del Escudo de las Américas con ausencias destacadas",
+      "link": "https://elpais.com/america/2026-12-29/la-derecha-latinoamericana-arropa-a-trump-en-una-cena-del-escudo-de-las-americas-con-ausencias-destacadas.html",
+      "fecha": "2026-12-29T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "Cuba: el trofeo que Trump necesita y Rubio no puede perder",
+      "link": "https://elpais.com/us/2026-12-29/cuba-el-trofeo-que-trump-necesita-y-rubio-no-puede-perder.html",
+      "fecha": "2026-12-29T04:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "El País",
+      "titulo": "Así es ‘Max’, el cachorro del Papa",
+      "link": "https://elpais.com/internacional/2026-12-29/asi-es-max-el-cachorro-del-papa.html",
+      "fecha": "2026-12-29T18:46:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F47",
+      "portal": "El País",
+      "titulo": "Ataque de EE UU a Cuba, en vivo | Cuba acusa en la ONU a EE UU de entrar en otra “guerra sin sentido de consecuencias incalculables”",
+      "link": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
+      "fecha": "2026-12-29T18:40:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F48",
+      "portal": "El País",
+      "titulo": "Martín Segurola y otros atletas españoles que buscan mejorar en el extranjero",
+      "link": "https://elpais.com/deportes/2026-12-29/martin-segurola-y-otros-atletas-espanoles-que-buscan-mejorar-en-el-extranjero.html",
+      "fecha": "2026-12-29T18:08:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F49",
+      "portal": "El País",
+      "titulo": "Elon Musk quiere encender internet en la Luna: SpaceX lanza Lunarlink",
+      "link": "https://elpais.com/economia/2026-12-29/elon-musk-quiere-encender-internet-en-la-luna-spacex-lanza-lunarlink.html",
+      "fecha": "2026-12-29T17:39:23+00:00",
+      "resumen": ""
+    }
+  ]
+}

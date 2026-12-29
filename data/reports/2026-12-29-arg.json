@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-29-arg",
+  "fecha": "2026-12-29",
+  "modo": "arg",
+  "version_editorial": 3,
+  "acontecimiento": "La Sala I de la Cámara Federal volvió a rechazar el planteo de la fiscalía anticorrupción (Procuraduría de Investigaciones Administrativas) para intervenir y reabrir la causa $LIBRA contra Javier Milei.",
+  "generado": "2026-12-29T18:54:07.997538+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "La Cámara Federal vuelve a cerrar la vía de la fiscalía anticorrupción en la causa $LIBRA",
+    "bajada": "La Sala I desestimó otra vez el intento de la PIA de intervenir en la causa contra Milei, que ya tenía sobreseimientos firmados en octubre.",
+    "reconstruccion": "Según ambos medios, la Sala I de la Cámara Federal rechazó un planteo de la Procuraduría de Investigaciones Administrativas (PIA), fiscalía anticorrupción, para intervenir en la causa $LIBRA. Clarín precisa que se trató de un recurso de queja y que la PIA pretendía hacerse cargo del expediente. Agrega que la decisión favorece al Presidente, a Karina Milei y a otros nueve investigados, sobreseídos en octubre. Ambos señalan que es un rechazo reiterado.",
+    "lectura_estrategica": "Interpretación: la repetición del rechazo sugiere que la discusión se centra en quién está habilitado para actuar en el expediente, más que en el fondo de la acusación. Para la PIA, cada negativa reduce las vías procesales disponibles. Para el Gobierno, la consecuencia es menor exposición judicial. Hipótesis: si existen instancias superiores, la fiscalía podría recurrir allí, aunque el material no lo indica. La incertidumbre está en los argumentos del tribunal, que los extractos no informan.",
+    "limites": "Solo se dispone de dos titulares con extractos breves, sin el texto del fallo ni sus fundamentos, por lo que no se puede evaluar el razonamiento judicial ni el alcance de las coberturas.",
+    "medios": [
+      {
+        "id": "F5",
+        "encuadre": "Titula con 'volvió a rechazar' y 'reabrir la investigación' contra Milei y su hermana. El extracto detalla el recurso de queja y define el fallo como 'nueva decisión favorable' al Presidente, con los sobreseimientos de octubre como contexto."
+      },
+      {
+        "id": "F22",
+        "encuadre": "Titula que la Cámara 'rechazó' el planteo de la fiscalía para 'asumir la acusación' contra Milei. El extracto, más breve, usa 'volvió a desestimar' y nombra a la PIA con su sigla, sin referencias a sobreseimientos ni a otros imputados."
+      }
+    ],
+    "variables": [
+      "Si la PIA presenta un recurso ante una instancia superior contra la decisión de la Sala I",
+      "Publicación de los fundamentos de la Sala I sobre la legitimación de la PIA",
+      "Pedidos de otras partes o querellantes para reabrir la causa tras los sobreseimientos de octubre"
+    ],
+    "palabras": 346
+  },
+  "fuentes": [
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Caso $LIBRA: la Cámara Federal volvió a rechazar un planteo de la fiscalía anticorrupción para reabrir la investigación contra Milei y su hermana",
+      "link": "https://www.clarin.com/politica/caso-libra-camara-federal-volvio-rechazar-planteo-fiscalia-anticorrupcion-reabrir-investigacion-milei-hermana_0_bwEIWvvOFm.html",
+      "fecha": "2026-12-29T15:02:28+00:00"
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "$LIBRA: la Cámara Federal rechazó un planteo de la fiscalía anticorrupción para asumir la acusación contra Milei",
+      "link": "https://www.lanacion.com.ar/politica/libra-la-camara-federal-rechazo-un-planteo-de-la-fiscalia-anticorrupcion-para-asumir-la-acusacion-nid29122026/",
+      "fecha": "2026-12-29T16:36:41+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.015068,
+    "tokens": {
+      "entrada": 8669,
+      "salida": 1708
+    }
+  }
+}

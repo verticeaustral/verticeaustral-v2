@@ -1,0 +1,367 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"La Sala I de la Cámara Federal volvió a rechazar el planteo de la fiscalía anticorrupción (Procuraduría de Investigaciones Administrativas) para intervenir y reabrir la causa $LIBRA contra Javier Milei.\",\"ids\":[\"F5\",\"F22\"]}",
+  "uso": {
+    "entrada": 6319,
+    "salida": 773
+  },
+  "dia": "2026-12-29",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.001018,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "El dólar volvió a perder contra la inflación: cuál fue la mejor inversión de 2026 y cuánto ganó el que apostó a los pesos",
+      "link": "https://www.clarin.com/economia/dolar-volvio-perder-inflacion-mejor-inversion-2026-gano-aposto-pesos_0_2YVPxtfqM6.html",
+      "fecha": "2026-12-29T14:06:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Escándalo en Misiones: Posadas llevó a la Corte Suprema su reforma para eliminar la Ley de Lemas",
+      "link": "https://www.clarin.com/politica/escandalo-misiones-posadas-llevo-corte-suprema-reforma-eliminar-ley-lemas_0_pgNWl53Rzf.html",
+      "fecha": "2026-12-29T13:06:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "El Gobierno habilitó para 2027 subsidios adicionales de hasta el 25% en las tarifas de luz y gas",
+      "link": "https://www.clarin.com/economia/gobierno-habilito-2027-subsidios-adicionales-25-tarifas-luz-gas_0_c19eEaNP3l.html",
+      "fecha": "2026-12-29T14:18:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Javier Milei llegó a los Estados Unidos para respaldar a Donald Trump tras el ataque a Cuba",
+      "link": "https://www.clarin.com/politica/javier-milei-llego-estados-unidos-respaldar-donald-trump-ataque-cuba_0_l2DtQjpOT7.html",
+      "fecha": "2026-12-29T13:53:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Caso $LIBRA: la Cámara Federal volvió a rechazar un planteo de la fiscalía anticorrupción para reabrir la investigación contra Milei y su hermana",
+      "link": "https://www.clarin.com/politica/caso-libra-camara-federal-volvio-rechazar-planteo-fiscalia-anticorrupcion-reabrir-investigacion-milei-hermana_0_bwEIWvvOFm.html",
+      "fecha": "2026-12-29T15:02:28+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este martes 29 de diciembre",
+      "link": "https://www.clarin.com/economia/dolar-hoy-dolar-blue-vivo-cotizacion-riesgo-pais-ultimas-noticias-martes-29-diciembre_0_SoTteZeLg4.html",
+      "fecha": "2026-12-29T10:39:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "El Gobierno fijó un plazo mínimo de cinco años para volver al Estado para quienes acepten un retiro voluntario",
+      "link": "https://www.clarin.com/economia/gobierno-fijo-plazo-minimo-anos-volver-estado-acepten-retiro-voluntario_0_kX0YPYjpUl.html",
+      "fecha": "2026-12-29T15:32:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "Javier Milei, EN VIVO: Patricia Bullrich destacó “el diciembre más tranquilo en mucho tiempo” y estableció una meta para 2027",
+      "link": "https://www.clarin.com/politica/javier-milei-estados-unidos-vivo-presidente-participa-cena-donald-trump-mar-lago-ataque-cuba_0_d9UG7mVDYl.html",
+      "fecha": "2026-12-29T11:39:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "El Gobierno cambió las condiciones para obtener la ciudadanía argentina mediante inversiones: los nuevos montos y requisitos",
+      "link": "https://www.clarin.com/economia/gobierno-cambio-condiciones-obtener-ciudadania-argentina-mediante-inversiones-nuevos-montos-requisitos_0_Ngs7LFc93S.html",
+      "fecha": "2026-12-29T06:03:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "El drama de una embarazada y su familia, aislados por el agua en Formosa: \"Nos sentimos solos, nadie se acerca\"",
+      "link": "https://www.clarin.com/sociedad/drama-embarazada-familia-aislados-agua-formosa-sentimos-solos-nadie-acerca_0_fGS3H6WADg.html",
+      "fecha": "2026-12-29T09:01:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "A solo 5 kilómetros de Mar Azul, la reserva natural con senderos entre médanos y un faro histórico",
+      "link": "https://www.clarin.com/informacion-general/solo-5-kilometros-mar-azul-reserva-natural-senderos-medanos-faro-historico_0_zn9grxbfOe.html",
+      "fecha": "2026-12-29T17:56:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Google reveló que sufrió un hackeo en Navidad: le robaron el código de sus modelos más recientes de IA",
+      "link": "https://www.clarin.com/tecnologia/google-revelo-sufrio-ciberataque-navidad-robaron-codigo-modelos-recientes-ia_0_dEw2E7wUxk.html",
+      "fecha": "2026-12-29T17:54:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Asesinaron a puñaladas a un artesano rosarino en Colombia: su familia pide ayuda para repatriar el cuerpo",
+      "link": "https://www.clarin.com/policiales/asesinaron-punaladas-artesano-rosarino-colombia-familia-pide-ayuda-repatriar-cuerpo_0_4v3IUGY8dS.html",
+      "fecha": "2026-12-29T17:53:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "Qué es el ASMR: por qué lo llaman “orgasmo cerebral” y qué efectos produce en el cuerpo",
+      "link": "https://www.clarin.com/relaciones/asmr-llaman-orgasmo-cerebral-efectos-produce-cuerpo_0_bL43kidz9O.html",
+      "fecha": "2026-12-29T17:49:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "En julio, una yegua mustang se escapó durante su primer viaje a Yellowstone: pasó cinco meses viviendo entre bisontes",
+      "link": "https://www.clarin.com/estados-unidos/julio-yegua-mustang-escapo-primer-viaje-yellowstone-paso-meses-viviendo-bisontes_0_JmFXotNpbi.html",
+      "fecha": "2026-12-29T17:47:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "La Nación",
+      "titulo": "Vaca Muerta y las vacas vivas: sacar el freno de mano para más inversiones en el campo",
+      "link": "https://www.lanacion.com.ar/economia/campo/vaca-muerta-y-las-vacas-vivas-sacar-el-freno-de-mano-para-mas-inversiones-en-el-campo-nid29122026/",
+      "fecha": "2026-12-29T15:33:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 29 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid29122026/",
+      "fecha": "2026-12-29T18:38:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Sigue creciendo la cobertura frente a un eventual salto del dólar y ya supera las compras de divisas del BCRA",
+      "link": "https://www.lanacion.com.ar/economia/la-busqueda-de-cobertura-frente-a-un-eventual-salto-del-dolar-ya-supera-las-compras-de-divisas-del-nid29122026/",
+      "fecha": "2026-12-29T18:35:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presidente y Trump en Estados Unidos",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-crece-la-expectativa-por-el-encuentro-entre-el-mandatario-y-trump-nid29122026/",
+      "fecha": "2026-12-29T18:35:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "Gesto a la Iglesia: tras el saludo navideño, Milei les envió una carta a los obispos y dijo que valora el llamado al diálogo",
+      "link": "https://www.lanacion.com.ar/politica/gesto-a-la-iglesia-tras-el-saludo-navideno-milei-les-envio-una-carta-a-los-obispos-y-dijo-que-valora-nid29122026/",
+      "fecha": "2026-12-29T17:23:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Milei vs. Villarruel: siete videos que retratan el divorcio entre el Presidente y la vice",
+      "link": "https://www.lanacion.com.ar/politica/milei-vs-villarruel-siete-videos-que-retratan-el-divorcio-entre-el-presidente-y-la-vice-nid29122026/",
+      "fecha": "2026-12-29T16:40:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "$LIBRA: la Cámara Federal rechazó un planteo de la fiscalía anticorrupción para asumir la acusación contra Milei",
+      "link": "https://www.lanacion.com.ar/politica/libra-la-camara-federal-rechazo-un-planteo-de-la-fiscalia-anticorrupcion-para-asumir-la-acusacion-nid29122026/",
+      "fecha": "2026-12-29T16:36:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "“Yo voy en cana y vamos todos en cana”: los audios que muestran cómo fue la maniobra del dólar blue",
+      "link": "https://www.lanacion.com.ar/politica/yo-voy-en-cana-y-vamos-todos-en-cana-los-audios-que-muestran-como-fue-la-maniobra-del-dolar-blue-nid29122026/",
+      "fecha": "2026-12-29T15:38:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "La secundaria bonaerense vuelve a cambiar: habrá un límite de materias pendientes y nuevas evaluaciones",
+      "link": "https://www.lanacion.com.ar/sociedad/se-aprobo-la-reforma-del-sistema-de-aprobacion-del-secundario-en-la-provincia-nid29122026/",
+      "fecha": "2026-12-29T16:40:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Sandra Pettovello recibió por primera vez en tres años a la cúpula de la CGT",
+      "link": "https://www.lanacion.com.ar/politica/sandra-pettovello-recibe-por-primera-vez-en-tres-anos-a-la-cupula-de-la-cgt-nid29122026/",
+      "fecha": "2026-12-29T18:51:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "Mercado Agroganadero: el Índice Novillo subió un 6,81%",
+      "link": "https://www.lanacion.com.ar/economia/campo/mercado-agroganadero-el-indice-novillo-subio-un-681-nid29122026/",
+      "fecha": "2026-12-29T18:51:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Mar del Plata: asesinaron a balazos a un empleado municipal cuando salía de un cajero automático",
+      "link": "https://www.lanacion.com.ar/seguridad/mar-del-plata-asesinaron-a-balazos-a-un-empleado-municipal-cuando-salia-de-un-cajero-automatico-nid29122026/",
+      "fecha": "2026-12-29T18:47:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó a una reunión de emergencia",
+      "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-la-habana-rompio-relaciones-con-washington-y-trump-no-descarto-nid29122026/",
+      "fecha": "2026-12-29T18:47:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "El juez López Biscayart dictó la inhibición general de bienes de Adorni y su mujer y les prohibió salir del país",
+      "link": "https://www.lanacion.com.ar/politica/el-juez-lopez-biscayart-dicto-la-inhibicion-general-de-bienes-de-adorni-y-su-mujer-y-les-prohibio-nid29122026/",
+      "fecha": "2026-12-29T18:47:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "Infobae",
+      "titulo": "Exportadores de Guatemala llevarán cinco prioridades de competitividad a los planes de gobierno para las Elecciones de 2027",
+      "link": "https://www.infobae.com/guatemala/2026/12/29/exportadores-de-guatemala-llevaran-cinco-prioridades-de-competitividad-a-los-planes-de-gobierno-para-las-elecciones-de-2027/",
+      "fecha": "2026-12-29T18:43:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy en Brasil: cotización de apertura del 29 de diciembre",
+      "link": "https://www.infobae.com/noticias/2026/12/29/precio-del-dolar-hoy-en-brasil-cotizacion-de-apertura-del-29-de-diciembre/",
+      "fecha": "2026-12-29T18:17:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy en Brasil: cotización de cierre del 29 de diciembre",
+      "link": "https://www.infobae.com/noticias/2026/12/29/precio-del-dolar-hoy-en-brasil-cotizacion-de-cierre-del-29-de-diciembre/",
+      "fecha": "2026-12-29T18:16:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "Los CEOs de Anthropic, Google, Meta, OpenAI y SpaceX comparecerán en el Congreso de EEUU en febrero",
+      "link": "https://www.infobae.com/america/agencias/2026/12/29/los-ceos-de-anthropic-google-meta-openai-y-spacex-compareceran-en-el-congreso-de-eeuu-en-febrero/",
+      "fecha": "2026-12-29T18:45:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy martes 29 de diciembre en México: peso mexicano busca recuperarse entre tensiones geopolíticas y el cierre de año",
+      "link": "https://www.infobae.com/mexico/2026/12/29/dolar-hoy-en-mexico-cotizacion-de-apertura-del-29-de-diciembre/",
+      "fecha": "2026-12-29T18:27:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy en Uruguay: cotización de cierre del 29 de diciembre",
+      "link": "https://www.infobae.com/noticias/2026/12/29/precio-del-dolar-hoy-en-uruguay-cotizacion-de-cierre-del-29-de-diciembre/",
+      "fecha": "2026-12-29T18:16:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Dólar hoy en Chile: cotización de cierre del 29 de diciembre",
+      "link": "https://www.infobae.com/noticias/2026/12/29/dolar-hoy-en-chile-cotizacion-de-cierre-del-29-de-diciembre/",
+      "fecha": "2026-12-29T18:16:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "El PSOE prevé que Patxi López se encargue de interrogar a Feijóo en las sesiones de control del Congreso",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/29/el-psoe-preve-que-patxi-lopez-se-encargue-de-interrogar-a-feijoo-en-las-sesiones-de-control-del-congreso/",
+      "fecha": "2026-12-29T18:15:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "Moneda, diversificación y perfil de riesgo: lo que debes revisar antes de invertir en bolsa en 2027, ¿será un buen año?",
+      "link": "https://www.infobae.com/peru/2026/12/29/moneda-diversificacion-y-perfil-de-riesgo-que-revisar-antes-de-invertir-en-bolsa-en-2027-sera-un-buen-ano/",
+      "fecha": "2026-12-29T18:32:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "CIDH supervisará cumplimiento de recomendaciones sobre desapariciones en México: priorizan 15 medidas",
+      "link": "https://www.infobae.com/mexico/2026/12/29/cidh-supervisara-cumplimiento-de-recomendaciones-sobre-desapariciones-en-mexico-priorizan-15-medidas/",
+      "fecha": "2026-12-29T18:16:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "Joy Huerta amplía su gira “El Amor de México” y confirma una segunda fecha para febrero en el Auditorio Nacional de la CDMX",
+      "link": "https://www.infobae.com/mexico/2026/12/29/joy-huerta-amplia-su-gira-el-amor-de-mexico-y-confirma-una-segunda-fecha-para-febrero-en-el-auditorio-nacional-de-la-cdmx/",
+      "fecha": "2026-12-29T18:48:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "Fichajes de Alianza Lima 2027 EN VIVO HOY: nuevos jugadores, rumores, renovaciones y salidas confirmadas",
+      "link": "https://www.infobae.com/peru/deportes/2026/12/25/fichajes-de-alianza-lima-2027-en-vivo-hoy-nuevos-jugadores-rumores-renovaciones-y-salidas-confirmadas/",
+      "fecha": "2026-12-29T18:48:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "Infobae",
+      "titulo": "Cuidado con los excesos de alcohol durante la celebración de fin de año: nutricionista explicó por qué tomar Electrolit no disminuye el ‘guayabo’",
+      "link": "https://www.infobae.com/colombia/2026/12/29/cuidado-con-los-excesos-de-alcohol-durante-la-celebracion-de-fin-de-ano-nutricionista-explico-por-que-tomar-electrolit-no-disminuye-el-guayabo/",
+      "fecha": "2026-12-29T18:47:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "Infobae",
+      "titulo": "Internamiento para los dos menores acusados del robo mortal de la pianista de Vilassar",
+      "link": "https://www.infobae.com/espana/agencias/2026/12/29/internamiento-para-los-dos-menores-acusados-del-robo-mortal-de-la-pianista-de-vilassar/",
+      "fecha": "2026-12-29T18:47:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "Infobae",
+      "titulo": "Quienes usan sus vehículos para trabajar en EEUU tendrán una nueva deducción desde enero de 2027",
+      "link": "https://www.infobae.com/estados-unidos/2026/12/29/quienes-usan-sus-vehiculos-para-trabajar-en-eeuu-tendran-una-nueva-deduccion-desde-enero-de-2027/",
+      "fecha": "2026-12-29T18:47:38+00:00",
+      "resumen": ""
+    }
+  ]
+}

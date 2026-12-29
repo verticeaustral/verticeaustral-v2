@@ -1,0 +1,39 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Ataque estadounidense en La Habana: éxito declarado, objetivo incierto y una escalada abierta\",\"bajada\":\"Washington bombardeó instalaciones en Cuba y Trump advirtió que no terminó, pero la prensa registra dudas sobre la meta política y sobre la amenaza que justificaba el golpe.\",\"reconstruccion\":\"Según los tres medios, Estados Unidos realizó un ataque aéreo de madrugada contra una instalación en La Habana que el gobierno de Trump describió como depositaria de armamento ofensivo. Trump lo declaró un éxito, dijo que 'no hemos terminado' y alegó defensa de la seguridad nacional, en un contexto en el que impulsa un cambio de régimen. La Habana afirma que no dudará en defenderse. Expertos y funcionarios cuestionan la amenaza real y qué viene después.\",\"medios\":[{\"id\":\"F8\",\"encuadre\":\"Pone en primer plano la advertencia de Trump ('We're Not Finished') y vincula el ataque con el impulso a un cambio de régimen. Incorpora la duda de expertos sobre el peligro que representaban las armas cubanas.\"},{\"id\":\"F23\",\"encuadre\":\"Contrasta la declaración de éxito de Trump con la falta de claridad sobre el plan y el objetivo de Washington. Titula con la pregunta de qué sigue, apoyada en expertos y funcionarios.\"},{\"id\":\"F41\",\"encuadre\":\"Formula la disyuntiva entre un golpe limitado y el anticipo de una intervención más dura. Registra el argumento de seguridad nacional de Trump y la respuesta de La Habana, que promete defenderse.\"}],\"lectura_estrategica\":\"Interpretación: la combinación de una acción puntual con la advertencia de continuidad y el discurso de cambio de régimen sugiere que Washington usa la fuerza como instrumento de presión, sin fin declarado con claridad. Hipótesis: esa ambigüedad le preserva margen para escalar o negociar, pero reduce la previsibilidad para La Habana, que ya anunció que se defenderá. La distancia entre la justificación de seguridad y las dudas sobre el arsenal es la principal fragilidad del planteo. Una segunda ola de ataques confirmaría la hipótesis de campaña sostenida; su ausencia, la de acción acotada.\",\"variables\":[\"Nuevos ataques estadounidenses o declaraciones oficiales que fijen objetivos concretos y plazos\",\"Respuesta militar o diplomática cubana, en línea con su advertencia de defenderse\",\"Evidencia pública sobre el armamento ofensivo que la administración dice haber atacado\"],\"limites\":\"El análisis se apoya solo en tres titulares y extractos truncados, sin acceso al texto completo ni a fuentes oficiales primarias, por lo que no permite evaluar los hechos más allá de lo que esos fragmentos consignan.\"}",
+  "uso": {
+    "entrada": 2394,
+    "salida": 1027
+  },
+  "dia": "2026-12-29",
+  "modo": "intl",
+  "etapa": "informe",
+  "costo_usd": 0.015058,
+  "corpus": [
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+      "fecha": "2026-12-29T09:18:35+00:00",
+      "resumen": "The predawn strike on a Cuban facility that the Trump administration said contained offensive weaponry came as the president pushed for regime change in the country. But experts questioned the threat "
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+      "link": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+      "fecha": "2026-12-29T13:00:54+00:00",
+      "resumen": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration"
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "¿Un golpe limitado o un anticipo de una intervención más dura? Qué sigue tras el ataque de Trump a Cuba",
+      "link": "https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html",
+      "fecha": "2026-12-29T04:30:00+00:00",
+      "resumen": "El presidente de EE UU ha alegado la defensa de la seguridad nacional para el bombardeo, mientras La Habana asegura que no dudará en defenderse"
+    }
+  ]
+}
