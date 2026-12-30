@@ -1,0 +1,47 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Ataque de Estados Unidos a Cuba: condenas verbales, justificación de seguridad y escasa capacidad de respuesta externa\",\"bajada\":\"Washington justifica el ataque por presuntas armas ofensivas en Cuba, La Habana lo niega y el Consejo de Seguridad debate sin que el material muestre medidas concretas.\",\"reconstruccion\":\"Los cuatro textos describen un ataque militar de Estados Unidos contra Cuba, ordenado por Trump, y su repercusión internacional. La administración estadounidense acusa a La Habana de acumular armas ofensivas y tecnología peligrosa; Cuba sostiene que no representa amenaza. En el Consejo de Seguridad, Guterres lo calificó de violación del derecho internacional y Waltz defendió la decisión. La UE expresó preocupación sin condenar. Trump dijo que Rubio mantiene conversaciones con La Habana.\",\"medios\":[{\"id\":\"F5\",\"encuadre\":\"Pone el foco en la distancia entre la condena y la acción: líderes que critican pero ofrecen a Cuba 'little beyond words'. Presenta la acusación de armas ofensivas de Washington junto al rechazo cubano.\"},{\"id\":\"F19\",\"encuadre\":\"Prioriza la voz de Díaz-Canel, que califica el ataque de 'ridiculous' y promete no rendirse. Cita el desafío de 'kneel before the empire' y remite a los Castro como posibles claves de la crisis.\"},{\"id\":\"F24\",\"encuadre\":\"Recoge la defensa estadounidense en la ONU: Waltz dice que Trump 'did his duty' y protegió el territorio nacional. Atribuye a Cuba el acopio de tecnología peligrosa, en formato de video con encuadre de deber.\"},{\"id\":\"F41\",\"encuadre\":\"Formato de seguimiento con varias líneas: Guterres habla de violación del derecho internacional, Cuba de una 'guerra sin sentido', la UE de 'preocupación' sin condena. Incluye el dato de conversaciones Rubio-La Habana según Trump.\"}],\"lectura_estrategica\":\"Interpretación: Washington parece apostar a que el costo diplomático será bajo, porque el material muestra condenas sin medidas y una UE que evita condenar. Esa asimetría le daría margen para combinar fuerza y negociación, si se toma en serio la mención a conversaciones de Rubio. Hipótesis: el ataque sería una palanca para forzar concesiones, no un paso hacia una campaña prolongada. Cuba, por su parte, tiene incentivos para mostrar firmeza interna sin escalar. La incertidumbre central es si las conversaciones existen tal como las describe Trump y si hay nuevos ataques.\",\"variables\":[\"Nuevos ataques estadounidenses o represalias cubanas en los días siguientes\",\"Confirmación o desmentida cubana de las conversaciones entre Rubio y La Habana\",\"Posición de la UE y otros gobiernos: pasar de la preocupación a sanciones o condena formal\"],\"limites\":\"Solo se dispone de cuatro titulares con extractos truncados, sin detalle del ataque, de las pruebas sobre las armas ni de la reacción de gobiernos latinoamericanos.\"}",
+  "uso": {
+    "entrada": 2691,
+    "salida": 1145
+  },
+  "dia": "2026-12-30",
+  "modo": "intl",
+  "etapa": "informe",
+  "costo_usd": 0.016832,
+  "corpus": [
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+      "fecha": "2026-12-30T13:05:19+00:00",
+      "resumen": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack but offered Cuba little beyond words."
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "fecha": "2026-12-30T19:22:49+00:00",
+      "resumen": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kne"
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN – video",
+      "link": "https://www.theguardian.com/world/video/2026/dec/29/video-mike-waltz-un-cuba-attack-trump",
+      "fecha": "2026-12-30T00:03:19+00:00",
+      "resumen": "At an emergency meeting of the UN security council, the US ambassador to the UN, Mike Waltz, said Donald Trump 'did his duty as commander in chief' and 'acted to protect the American homeland' in orde"
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "Ataque de EE UU a Cuba - 29 de diciembre | Trump asegura que Rubio mantiene “muy buenas conversaciones” con La Habana",
+      "link": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
+      "fecha": "2026-12-30T06:38:06+00:00",
+      "resumen": "Guterres condena la acción militar en la reunión del Consejo de Seguridad: “Constituye una violación del derecho internacional” | Cuba acusa en la ONU a EE UU de entrar en otra “guerra sin sentido de "
+    }
+  ]
+}

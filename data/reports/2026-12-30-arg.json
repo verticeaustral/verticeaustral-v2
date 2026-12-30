@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-30-arg",
+  "fecha": "2026-12-30",
+  "modo": "arg",
+  "version_editorial": 3,
+  "acontecimiento": "Estados Unidos atacó Cuba en una intervención militar ordenada por Donald Trump, con el respaldo del Gobierno argentino y reacciones de la política local.",
+  "generado": "2026-12-30T22:54:25.828289+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Ataque estadounidense a Cuba: respaldo del PRO, cautela de la diáspora y conversaciones que Trump dice sostener",
+    "bajada": "Los tres textos refieren a la intervención militar de Estados Unidos en Cuba y muestran en Argentina un apoyo político explícito junto con reservas sobre el día después.",
+    "reconstruccion": "Según los titulares y extractos, Estados Unidos atacó Cuba en una intervención militar atribuida a Donald Trump, con acciones sobre La Habana. La Nación informa que Trump afirmó que Marco Rubio mantiene “muy buenas conversaciones” con el régimen cubano. Clarín consigna que el PRO respaldó la operación y reclamó el fin de la dictadura y una transición democrática. El título sobre el PRO presenta a ese partido como alineado con el Gobierno argentino. Una cantante cubana radicada en Buenos Aires pide que no se afecte a civiles.",
+    "lectura_estrategica": "Interpretación: el material combina una operación militar con una vía de negociación, ya que Trump habla de conversaciones con el régimen. Esa dualidad sugiere que el objetivo declarado podría ser presión para un acuerdo y no solo el uso de la fuerza. En Argentina, el respaldo del PRO consolida un bloque afín al Gobierno. La referencia a Venezuela introduce una restricción de legitimidad: el apoyo puede depender de que haya un plan posterior a la caída o la negociación. Hipótesis: la distancia entre acción militar y transición política será el principal punto de disputa. Con estos textos no se puede saber el alcance del ataque.",
+    "limites": "La muestra consta de tres piezas, dos de Clarín y una de La Nación, con extractos breves, sin datos sobre el alcance del ataque ni otras voces oficiales o internacionales.",
+    "medios": [
+      {
+        "id": "F27",
+        "encuadre": "Cobertura en vivo, con formato de minuto a minuto, imágenes y videos. Titula con “Estados Unidos atacó Cuba” y la expresión “intervención militar”. Destaca una declaración de Trump sobre “muy buenas conversaciones” de Rubio con el régimen."
+      },
+      {
+        "id": "F7",
+        "encuadre": "Pone el foco en la política argentina: el PRO “se alineó con el Gobierno”. Cita la frase “cero piedad” y habla de “aparato represor” y “dictadura”. Plantea el respaldo a Trump junto con una demanda de transición democrática."
+      },
+      {
+        "id": "F12",
+        "encuadre": "Da voz a una cantante cubana en Buenos Aires, con tono de “cautela y expectativa”. Compara con Venezuela: Estados Unidos “solo sacó a Maduro”. Aparecen el sueño de un país libre y el pedido de no tocar civiles."
+      }
+    ],
+    "variables": [
+      "Contenido y resultado de las conversaciones entre Rubio y representantes del gobierno cubano",
+      "Daños y víctimas civiles confirmados por fuentes verificables tras los ataques en La Habana",
+      "Posicionamientos de otros partidos y sectores políticos argentinos frente al respaldo oficial"
+    ],
+    "palabras": 419
+  },
+  "fuentes": [
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversaciones” con el régimen cubano",
+      "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-trump-afirmo-que-rubio-mantiene-muy-buenas-conversaciones-con-el-nid30122026/",
+      "fecha": "2026-12-30T22:40:00+00:00"
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "El PRO se alineó con el Gobierno por Cuba: \"Con ese aparato represor, cero piedad\"",
+      "link": "https://www.clarin.com/politica/pro-alineo-gobierno-cuba-aparato-represor-cero-piedad_0_KyanO9foxi.html",
+      "fecha": "2026-12-30T19:57:19+00:00"
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "La artista cubana que vive en Argentina y sueña con su país libre: \"Que Trump no haga lo mismo que en Venezuela\"",
+      "link": "https://www.clarin.com/sociedad/artista-cubana-vive-argentina-suena-pais-libre-trump-haga-mismo-venezuela_0_UkBPZcPhF4.html",
+      "fecha": "2026-12-30T09:01:34+00:00"
+    }
+  ],
+  "avisos": [
+    "extensión 419 palabras (objetivo 350); se publica igual"
+  ],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.017332,
+    "tokens": {
+      "entrada": 8791,
+      "salida": 2558
+    }
+  }
+}

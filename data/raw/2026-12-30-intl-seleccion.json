@@ -1,0 +1,399 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Estados Unidos lanzó un ataque militar contra Cuba ordenado por Trump, que generó condenas de líderes mundiales y un debate de emergencia en el Consejo de Seguridad de la ONU.\",\"ids\":[\"F5\",\"F19\",\"F24\",\"F41\"]}",
+  "uso": {
+    "entrada": 6241,
+    "salida": 702
+  },
+  "dia": "2026-12-30",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.000975,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+      "fecha": "2026-12-30T01:13:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+      "link": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+      "fecha": "2026-12-30T21:11:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Trump Threatens to Ban U.S. Remittances to Somalia",
+      "link": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+      "fecha": "2026-12-30T21:42:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Behind Trump’s Western Hemisphere Power Play",
+      "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+      "fecha": "2026-12-30T20:39:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+      "fecha": "2026-12-30T13:05:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "fecha": "2026-12-30T10:17:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+      "fecha": "2026-12-30T03:55:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+      "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+      "fecha": "2026-12-30T10:18:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "Trump’s Effort to Link U.S. Protesters to Cuba Reflects Broader Anti-Left Drive",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html",
+      "fecha": "2026-12-30T00:09:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+      "fecha": "2026-12-30T21:07:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Ripple Effects From the Cuba Strikes",
+      "link": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+      "fecha": "2026-12-30T06:26:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
+      "fecha": "2026-12-30T01:58:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "A.I. Threatens Encryption Standards in Wide Use by Businesses, N.S.A. Warns",
+      "link": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+      "fecha": "2026-12-30T22:45:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+      "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+      "fecha": "2026-12-30T22:31:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
+      "link": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
+      "fecha": "2026-12-30T21:59:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
+      "link": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
+      "fecha": "2026-12-30T21:49:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+      "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+      "fecha": "2026-12-30T08:00:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "fecha": "2026-12-30T16:02:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "fecha": "2026-12-30T19:22:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Trump designates site of Tulsa race massacre as a national monument",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+      "fecha": "2026-12-30T18:24:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+      "fecha": "2026-12-30T16:48:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+      "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+      "fecha": "2026-12-30T05:40:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "China nearing completion of new military runway in disputed South China Sea",
+      "link": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "fecha": "2026-12-30T04:00:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN – video",
+      "link": "https://www.theguardian.com/world/video/2026/dec/29/video-mike-waltz-un-cuba-attack-trump",
+      "fecha": "2026-12-30T00:03:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "fecha": "2026-12-30T22:27:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "Nicola Jennings on Donald Trump and the attack on Cuba – cartoon",
+      "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/30/nicola-jennings-donald-trump-attack-cuba-cartoon",
+      "fecha": "2026-12-30T15:56:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters",
+      "link": "https://www.theguardian.com/world/2026/dec/30/russia-war-ukraine-military-foreign-fighters-recuitment-trafficking",
+      "fecha": "2026-12-30T05:00:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+      "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+      "fecha": "2026-12-30T22:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
+      "fecha": "2026-12-30T22:30:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "The Guardian",
+      "titulo": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
+      "fecha": "2026-12-30T22:11:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "The Guardian",
+      "titulo": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "fecha": "2026-12-30T21:20:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Europa busca retomar la cooperación con las juntas militares del Sahel ante el avance de Rusia y China en África",
+      "link": "https://elpais.com/internacional/2026-12-30/europa-busca-retomar-la-cooperacion-con-las-juntas-militares-del-sahel-ante-el-avance-de-rusia-y-china-en-africa.html",
+      "fecha": "2026-12-30T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "Trump necesita una victoria; el régimen cubano, sobrevivir",
+      "link": "https://elpais.com/america/2026-12-30/trump-necesita-una-victoria-el-regimen-cubano-sobrevivir.html",
+      "fecha": "2026-12-30T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "La crisis de Cuba reabre la incertidumbre sobre Taiwán, gran centro global de fabricación de chips para la IA",
+      "link": "https://elpais.com/economia/2026-12-30/la-crisis-de-cuba-reabre-la-incertidumbre-sobre-taiwan-gran-centro-global-de-fabricacion-de-chips-para-la-ia.html",
+      "fecha": "2026-12-30T04:15:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "Una jueza despeja el camino para una votación clave que transformará Washington con los proyectos urbanísticos de Trump",
+      "link": "https://elpais.com/us/2026-12-30/una-jueza-decidira-el-futuro-urbanistico-de-washington-ante-la-presion-de-trump-para-aprobar-sus-proyectos-antes-de-final-de-ano.html",
+      "fecha": "2026-12-30T17:49:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "‘An attack aimed at Washington’: Trump asserts his authority and uses Cuba to challenge Democrats",
+      "link": "https://english.elpais.com/usa/2026-12-30/an-attack-aimed-at-washington-trump-asserts-his-authority-and-uses-cuba-to-challenge-democrats.html",
+      "fecha": "2026-12-30T12:03:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "Trump’s next battle is in Congress as he seeks to block War Powers Resolution",
+      "link": "https://english.elpais.com/usa/2026-12-30/trumps-next-battle-is-in-congress-as-he-seeks-to-block-war-powers-resolution.html",
+      "fecha": "2026-12-30T11:40:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
+      "link": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
+      "fecha": "2026-12-30T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "“Un ataque dirigido a Washington”: Trump reafirma su autoridad y usa Cuba como órdago a los demócratas",
+      "link": "https://elpais.com/america/2026-12-30/un-ataque-dirigido-a-washington-trump-reafirma-su-autoridad-y-usa-cuba-como-ordago-a-los-democratas.html",
+      "fecha": "2026-12-30T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+      "link": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
+      "fecha": "2026-12-30T06:51:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "Ataque de EE UU a Cuba - 29 de diciembre | Trump asegura que Rubio mantiene “muy buenas conversaciones” con La Habana",
+      "link": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
+      "fecha": "2026-12-30T06:38:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "Bodhana Sivanandan, el nuevo portento del ajedrez, subcampeona del mundo a los 11 años de la modalidad relámpago",
+      "link": "https://elpais.com/ajedrez/actualidad/2026-12-30/bodhana-sivanandan-el-nuevo-portento-del-ajedrez-subcampeona-del-mundo-a-los-11-anos-de-la-modalidad-relampago.html",
+      "fecha": "2026-12-30T19:39:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "Las actas de la Reserva Federal revelan que la mayoría de gobernadores auguran más subidas de los tipos de interés en 2027",
+      "link": "https://elpais.com/us/2026-12-30/las-actas-de-la-reserva-federal-revelan-que-la-mayoria-de-gobernadores-auguran-mas-subidas-de-los-tipos-de-interes-en-2027.html",
+      "fecha": "2026-12-30T19:30:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "Arteta coloca a Arbeloa al borde del despido",
+      "link": "https://elpais.com/deportes/futbol/2026-12-30/arteta-coloca-a-arbeloa-al-borde-del-despido.html",
+      "fecha": "2026-12-30T22:37:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "El gran pelotazo de Musetti: un extra de ritmo y un cheque de 5,6 millones",
+      "link": "https://elpais.com/deportes/tenis/2026-12-30/musetti-un-extra-de-ritmo-y-un-cheque-de-56-millones.html",
+      "fecha": "2026-12-30T22:28:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "El País",
+      "titulo": "Una explosión en una vivienda de Madrid deja nueve intoxicados por humo y una mujer hospitalizada",
+      "link": "https://elpais.com/espana/madrid/2026-12-30/una-explosion-en-una-vivienda-de-madrid-deja-nueve-intoxicados-por-humo-y-una-mujer-hospitalizada.html",
+      "fecha": "2026-12-30T22:11:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F47",
+      "portal": "El País",
+      "titulo": "Italia envía a juicio a un represor de la dictadura argentina prófugo desde hace 15 años",
+      "link": "https://elpais.com/argentina/2026-12-30/italia-envia-a-juicio-a-un-represor-de-la-dictadura-argentina-profugo-desde-hace-15-anos.html",
+      "fecha": "2026-12-30T21:54:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F48",
+      "portal": "El País",
+      "titulo": "Carlsen cierra con el oro en el Mundial Relámpago el año menos brillante de su carrera",
+      "link": "https://elpais.com/ajedrez/actualidad/2026-12-30/carlsen-cierra-con-el-oro-en-el-mundial-relampago-el-ano-menos-brillante-de-su-carrera.html",
+      "fecha": "2026-12-30T21:36:35+00:00",
+      "resumen": ""
+    }
+  ]
+}
