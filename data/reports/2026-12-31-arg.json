@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-31-arg",
+  "fecha": "2026-12-31",
+  "modo": "arg",
+  "version_editorial": 3,
+  "acontecimiento": "El diario uruguayo El País publicó los resultados de su encuesta a periodistas de América sobre el mejor futbolista de 2026, en la que Leandro Paredes quedó primero con el 28% de los votos, Lionel Messi terminó cuarto y Jhon Arias fue…",
+  "generado": "2026-12-31T13:26:58.024837+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Paredes, Messi y Arias en la encuesta continental de El País sobre 2026",
+    "bajada": "Clarín e Infobae leen la misma votación de periodistas americanos desde dos ángulos, el mejor jugador y el once ideal, con Messi como referencia común.",
+    "reconstruccion": "El diario uruguayo El País difundió los resultados de su tradicional encuesta a periodistas de América sobre 2026. Según Clarín, Leandro Paredes, capitán de Boca, quedó primero con el 28% de los votos y Lionel Messi terminó cuarto. Según Infobae, el colombiano Jhon Arias integró el once ideal del continente y superó a Messi, mientras que el paraguayo Gustavo Gómez lideró la votación con 219 apoyos. El material no precisa la metodología ni cuántos periodistas votaron.",
+    "lectura_estrategica": "Interpretación: ambos titulares usan a Messi como vara de comparación, aunque el material no dice en qué lugar quedó en el once ideal. Hipótesis: su posición vale más como noticia que el resultado general, por el peso de su figura en la audiencia argentina y regional. Además, el ranking de mejor jugador y el once ideal parecen ser votaciones distintas, y compararlas puede ser engañoso. Lectura alternativa: los dos medios solo reproducen distintos tramos de una misma encuesta. Su peso real depende de la cantidad y la composición de los votantes, que no figuran.",
+    "limites": "El análisis se apoya solo en dos titulares y extractos de medios argentinos, sin acceso a la encuesta original ni a su metodología.",
+    "medios": [
+      {
+        "id": "F10",
+        "encuadre": "Clarín destaca el premio individual y a un jugador de Boca. Califica de «inesperado» el cuarto puesto de Messi, con lo que lo presenta como sorpresa. El extracto llama «tradicional» a la encuesta y cita el 28% de Paredes."
+      },
+      {
+        "id": "F35",
+        "encuadre": "Infobae pone el foco en el once ideal y en Arias, con una fórmula comparativa: «le ganó a Lionel Messi». El extracto agrega el respaldo de periodistas y los 219 apoyos de Gómez, un jugador paraguayo."
+      }
+    ],
+    "variables": [
+      "Publicación completa de El País con ranking, cantidad de votantes y votos por jugador",
+      "Posición de Messi en cada categoría de la encuesta, incluido el once ideal",
+      "Titulares de medios de Colombia, Paraguay y Uruguay sobre el mismo resultado"
+    ],
+    "palabras": 345
+  },
+  "fuentes": [
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Leandro Paredes fue elegido como el mejor futbolista de América en 2026: el inesperado lugar en el que quedó Messi",
+      "link": "https://www.clarin.com/deportes/leandro-paredes-elegido-mejor-futbolista-america-2026-inesperado-lugar-quedo-messi_0_Cl2ZVDoXZ4.html",
+      "fecha": "2026-12-31T12:42:02+00:00"
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "El colombiano Jhon Arias fue incluido en el once ideal de América de 2026, según El País de Uruguay: le ganó a Lionel Messi",
+      "link": "https://www.infobae.com/colombia/deportes/2026/12/31/el-colombiano-jhon-arias-fue-incluido-en-el-once-ideal-de-america-de-2026-segun-el-pais-de-uruguay-le-gano-a-lionel-messi/",
+      "fecha": "2026-12-31T13:22:55+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [
+    "acontecimiento truncado a 240 caracteres"
+  ],
+  "uso": {
+    "usd": 0.03379,
+    "tokens": {
+      "entrada": 8001,
+      "salida": 3906
+    }
+  }
+}

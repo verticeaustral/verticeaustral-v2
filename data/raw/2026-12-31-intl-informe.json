@@ -1,0 +1,39 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Washington sopesa retomar los ataques y Teherán exhibe preparación militar antes de cualquier decisión\",\"bajada\":\"Los tres medios coinciden en que Trump deliberó con su equipo sobre una nueva ofensiva contra Irán y en que Teherán respondió con una advertencia pública.\",\"reconstruccion\":\"Según los tres textos, funcionarios de la administración Trump se reunieron para analizar opciones de un nuevo ataque de gran escala contra Irán, y las fuerzas israelíes estaban en alerta máxima. El New York Times consigna que no hay decisión final ni definición de momento o magnitud. El canciller iraní afirmó que sus fuerzas están más preparadas que en cualquier momento desde que comenzó el conflicto, en febrero. The Guardian añade que el objetivo del ataque sería forzar a Teherán a volver a negociar.\",\"medios\":[{\"id\":\"F1\",\"encuadre\":\"Presenta el episodio como deliberación en curso: usa «weighs» y subraya que Trump no decidió y que el momento y la escala son inciertos. Menciona la alerta del ejército israelí. No incluye la respuesta iraní en el extracto.\"},{\"id\":\"F16\",\"encuadre\":\"Pone en primer plano la voz iraní con la expresión «locked and loaded» y la compara con todo el conflicto desde febrero. El ataque aparece como plan «reportado» destinado a forzar a Teherán a negociar en términos que el extracto deja truncos.\"},{\"id\":\"F32\",\"encuadre\":\"Titula con la advertencia de Irán, «más preparado que nunca», y en el extracto describe a Trump reunido con responsables de seguridad nacional para sopesar la «reanudación de los combates», lo que presenta el cuadro como retorno a una guerra ya iniciada.\"}],\"lectura_estrategica\":\"Interpretación: la filtración de las deliberaciones y la respuesta iraní casi simultánea sugieren una disputa por la negociación, donde la amenaza de fuerza busca mejorar la posición de Washington y la exhibición de preparación busca encarecer esa opción. Hipótesis: ambos lados pueden preferir presionar antes que ejecutar, aunque la alerta israelí agrega un actor con margen propio. La incertidumbre central es si hay canal negociador activo, porque sin él la advertencia pierde función de señal y aumenta el riesgo de escalada por cálculo erróneo.\",\"variables\":[\"Anuncio de una decisión formal de Trump sobre el momento y la escala de un ataque\",\"Movimientos militares visibles de Israel y de Estados Unidos en la región\",\"Señales de reapertura o ruptura de contactos negociadores entre Washington y Teherán\"],\"limites\":\"El análisis se apoya en tres titulares y extractos, dos de ellos truncos, sin cuerpo completo de las notas, sin fuentes primarias y sin cobertura de medios de la región ni de Israel.\"}",
+  "uso": {
+    "entrada": 2353,
+    "salida": 1030
+  },
+  "dia": "2026-12-31",
+  "modo": "intl",
+  "etapa": "informe",
+  "costo_usd": 0.015006,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Trump Weighs New Round of Major Strikes Against Iran",
+      "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+      "fecha": "2026-12-31T03:13:00+00:00",
+      "resumen": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear."
+    },
+    {
+      "id": "F16",
+      "portal": "The Guardian",
+      "titulo": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "fecha": "2026-12-31T11:43:09+00:00",
+      "resumen": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahea"
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Irán advierte a Trump de que está “más preparado que nunca” para la guerra",
+      "link": "https://elpais.com/internacional/2026-12-31/iran-advierte-a-trump-de-que-esta-mas-preparado-que-nunca-para-la-guerra.html",
+      "fecha": "2026-12-31T11:58:28+00:00",
+      "resumen": "El presidente de Estados Unidos se ha reunido con responsables de seguridad nacional para sopesar la reanudación de los combates"
+    }
+  ]
+}

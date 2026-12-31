@@ -1,0 +1,327 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"El diario uruguayo El País publicó los resultados de su encuesta a periodistas de América sobre el mejor futbolista de 2026, en la que Leandro Paredes quedó primero con el 28% de los votos, Lionel Messi terminó cuarto y Jhon Arias fue incluido en el once ideal.\",\"ids\":[\"F10\",\"F35\"]}",
+  "uso": {
+    "entrada": 5656,
+    "salida": 1108
+  },
+  "dia": "2026-12-31",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.00112,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "\"Le escribo a Santilli y ni me responde\": la mano derecha de Axel Kicillof cruzó al Gobierno de Milei tras los crímenes en Provincia",
+      "link": "https://www.clarin.com/politica/escribo-santilli-responde-mano-derecha-axel-kicillof-cruzo-gobierno-milei-crimenes-provincia_0_KbotYOSpMj.html",
+      "fecha": "2026-12-31T03:43:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Rulo con el dólar: el fiscal apunta ahora a una red de complicidades en el Banco Central K",
+      "link": "https://www.clarin.com/politica/rulo-dolar-fiscal-apunta-ahora-red-complicidades-banco-central-k_0_GYQ1whlHCl.html",
+      "fecha": "2026-12-30T21:20:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "Javier Milei, EN VIVO: La Cámpora presentó un proyecto para derogar la ciudadanía argentina por inversión",
+      "link": "https://www.clarin.com/politica/javier-milei-vivo-campora-presento-proyecto-derogar-ciudadania-argentina-inversion_0_PaY21xjyxC.html",
+      "fecha": "2026-12-31T11:04:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Una nueva encuesta enfrentó a Milei en un balotaje contra Kicillof y Massa: diferencias de 5 y 8 puntos",
+      "link": "https://www.clarin.com/politica/nueva-encuesta-enfrento-milei-balotaje-kicillof-massa-diferencias-5-8-puntos_0_41Ge9MIJea.html",
+      "fecha": "2026-12-31T09:01:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Tras el escándalo en el PAMI, el Gobierno quiere bajar al candidato libertario en Santa Cruz para apoyar la reelección de Claudio Vidal",
+      "link": "https://www.clarin.com/politica/escandalo-pami-gobierno-quiere-bajar-candidato-libertario-santa-cruz-apoyar-reeleccion-claudio-vidal_0_tU1TtAzmdH.html",
+      "fecha": "2026-12-30T21:40:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Victoria Villarruel, su relación con el peronismo, las conversaciones con los intendentes y la defensa de lo nacional",
+      "link": "https://www.clarin.com/politica/victoria-villarruel-relacion-peronismo-conversaciones-intendentes-defensa-nacional_0_CkbIe1NYtZ.html",
+      "fecha": "2026-12-31T10:01:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "Un senador de La Libertad Avanza denunció a Gildo Insfrán por crímenes de lesa humanidad",
+      "link": "https://www.clarin.com/politica/senador-libertad-avanza-denuncio-gildo-insfran-crimenes-lesa-humanidad_0_W4dlLzPIbw.html",
+      "fecha": "2026-12-31T00:43:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "Victoria Villarruel habló por primera vez sobre una posible candidatura: \"Hago las críticas que el Ejecutivo no quiere escuchar\"",
+      "link": "https://www.clarin.com/politica/victoria-villarruel-hablo-primera-vez-posible-candidatura-hago-criticas-ejecutivo-quiere-escuchar_0_Vl52sm9KiM.html",
+      "fecha": "2026-12-30T23:53:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Mi deseo de Año Nuevo: que el agotador proyecto de estar bien no te impida estar bien",
+      "link": "https://www.clarin.com/opinion/deseo-ano-nuevo-agotador-proyecto-bien-impida-bien_0_Fzo6NRlvqi.html",
+      "fecha": "2026-12-31T12:48:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Leandro Paredes fue elegido como el mejor futbolista de América en 2026: el inesperado lugar en el que quedó Messi",
+      "link": "https://www.clarin.com/deportes/leandro-paredes-elegido-mejor-futbolista-america-2026-inesperado-lugar-quedo-messi_0_Cl2ZVDoXZ4.html",
+      "fecha": "2026-12-31T12:42:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "Fiebre aftosa: se inicia la vinculación de veterinarios privados acreditados con los depósitos de frío",
+      "link": "https://www.clarin.com/rural/fiebre-aftosa-inicia-vinculacion-veterinarios-privados-acreditados-depositos-frio_0_5D0RV0VLKo.html",
+      "fecha": "2026-12-31T12:41:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Google celebra el Fin de Año 2026 con un Doodle especial: el buscador despide diciembre y recibe 2027",
+      "link": "https://www.clarin.com/internacional/google-celebra-fin-ano-2026-doodle-especial-buscador-despide-diciembre-recibe-2027_0_kTn191h1SK.html",
+      "fecha": "2026-12-31T12:40:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Sara Navarrete, psicóloga, analiza la reflexión de Marc Márquez: \"Son palabras muy bonitas con una enseñanza muy importante\"",
+      "link": "https://www.clarin.com/internacional/sara-navarrete-psicologa-analiza-reflexion-marc-marquez-palabras-bonitas-ensenanza-importante_0_Ckn9UoKGTr.html",
+      "fecha": "2026-12-31T12:29:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "La Nación",
+      "titulo": "El Gobierno cierra su mejor año en el Congreso; bajó la morosidad bancaria de las familias en noviembre",
+      "link": "https://www.lanacion.com.ar/sociedad/el-gobierno-cierra-su-mejor-ano-en-el-congreso-bajo-la-morosidad-bancaria-de-las-familias-en-nid31122026/",
+      "fecha": "2026-12-31T13:14:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "La Nación",
+      "titulo": "Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto a Cuba”, dijo el Presidente",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid31122026/",
+      "fecha": "2026-12-31T13:07:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 31 de diciembre",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid31122026/",
+      "fecha": "2026-12-31T12:50:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "La reforma de una antigua casa derivó en un diseño en L, con el jardín y la pileta al frente",
+      "link": "https://www.lanacion.com.ar/revista-living/la-reforma-de-una-antigua-casa-derivo-en-un-diseno-en-l-con-el-jardin-y-la-pileta-al-frente-nid31122026/",
+      "fecha": "2026-12-31T10:42:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Previo a Año Nuevo: ¿el 31 de diciembre es feriado o día no laborable en la Argentina?",
+      "link": "https://www.lanacion.com.ar/feriados/2026/previo-a-ano-nuevo-el-31-de-diciembre-es-feriado-o-dia-no-laborable-en-la-argentina-nid27122026/",
+      "fecha": "2026-12-31T13:12:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "¿Hay bancos hoy, 31 de diciembre, en la Argentina?",
+      "link": "https://www.lanacion.com.ar/feriados/2026/hay-bancos-manana-31-de-diciembre-en-la-argentina-nid30122026/",
+      "fecha": "2026-12-31T13:11:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "Horóscopo chino 2027: qué le depara a cada signo en el año de la Cabra de Fuego",
+      "link": "https://www.lanacion.com.ar/horoscopo/horoscopo-chino-2027/horoscopo-chino-2027-que-le-depara-a-cada-signo-en-el-ano-de-la-cabra-de-fuego-nid23122026/",
+      "fecha": "2026-12-31T13:10:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de Donald Trump",
+      "link": "https://www.lanacion.com.ar/el-mundo/que-paso-en-cuba-hoy-las-ultimas-noticias-tras-el-ataque-de-estados-unidos-y-el-mensaje-de-donald-nid28122026/",
+      "fecha": "2026-12-31T12:57:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Muchas turbulencias y pocas alegrías: la crónica de otro año negro para San Lorenzo",
+      "link": "https://www.lanacion.com.ar/deportes/futbol/san-lorenzo/muchas-turbulencias-y-pocas-alegrias-la-cronica-de-otro-ano-negro-para-san-lorenzo-nid31122026/",
+      "fecha": "2026-12-31T12:41:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "Javier López Biscayart: el juez que inhibió a Adorni fue el primero que investigó al kirchnerismo y ningún presidente lo quiso ascender",
+      "link": "https://www.lanacion.com.ar/politica/javier-lopez-biscayart-el-juez-que-inhibio-a-adorni-fue-el-primero-que-investigo-al-kirchnerismo-y-nid31122026/",
+      "fecha": "2026-12-31T12:10:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "“New Year’s Eve 2026”: así es el doodle de Google que celebra la llegada del 2027",
+      "link": "https://www.lanacion.com.ar/tecnologia/new-years-eve-2026-asi-es-el-doodle-de-google-que-celebra-la-llegada-del-2027-nid31122026/",
+      "fecha": "2026-12-31T13:17:58+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1° de enero",
+      "link": "https://www.lanacion.com.ar/el-mundo/ano-nuevo-2027-en-vivo-los-festejos-en-la-argentina-y-en-el-mundo-del-31-de-diciembre-y-1-de-enero-nid31122026/",
+      "fecha": "2026-12-31T13:13:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "Cuándo es el Año Nuevo Chino 2027: el animal y su significado",
+      "link": "https://www.lanacion.com.ar/horoscopo/horoscopo-chino-2026/cuando-es-el-ano-nuevo-chino-2027-el-animal-y-su-significado-nid12112026/",
+      "fecha": "2026-12-31T13:12:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "¿Es feriado? Cuándo cae el día de los Reyes Magos en la Argentina 2027",
+      "link": "https://www.lanacion.com.ar/feriados/es-feriado-cuando-cae-reyes-en-la-argentina-2027-nid10122026/",
+      "fecha": "2026-12-31T13:12:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy en Panamá: cotización de apertura del 31 de diciembre",
+      "link": "https://www.infobae.com/noticias/2026/12/31/precio-del-dolar-hoy-en-panama-cotizacion-de-apertura-del-31-de-diciembre/",
+      "fecha": "2026-12-31T13:01:09+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "Infobae",
+      "titulo": "Dólar hoy en Cuba: cotización de apertura del 31 de diciembre",
+      "link": "https://www.infobae.com/noticias/2026/12/31/dolar-hoy-en-cuba-cotizacion-de-apertura-del-31-de-diciembre/",
+      "fecha": "2026-12-31T13:17:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "Infobae",
+      "titulo": "Dólar hoy en Colombia: cotización de apertura del 31 de diciembre",
+      "link": "https://www.infobae.com/colombia/2026/12/31/dolar-hoy-en-colombia-cotizacion-de-apertura-del-31-de-diciembre/",
+      "fecha": "2026-12-31T13:16:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "Infobae",
+      "titulo": "Gobierno suspende uso obligatorio de ternos, corbatas y uniformes en entidades públicas por las altas temperaturas",
+      "link": "https://www.infobae.com/peru/2026/12/31/gobierno-suspende-uso-obligatorio-de-ternos-corbatas-y-uniformes-en-entidades-publicas-por-las-altas-temperaturas/",
+      "fecha": "2026-12-31T13:03:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "Bélgica despide 2026 en plena crisis de Gobierno y al borde de unas elecciones anticipadas",
+      "link": "https://www.infobae.com/america/agencias/2026/12/31/belgica-despide-2026-en-plena-crisis-de-gobierno-y-al-borde-de-unas-elecciones-anticipadas/",
+      "fecha": "2026-12-31T12:45:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "El ministro de Defensa de Israel acusa al anterior Gobierno de dejar abiertos \"todos los frentes de guerra\"",
+      "link": "https://www.infobae.com/america/agencias/2026/12/31/el-ministro-de-defensa-de-israel-acusa-al-anterior-gobierno-de-dejar-abiertos-todos-los-frentes-de-guerra/",
+      "fecha": "2026-12-31T12:45:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "Tarifa de la luz en España este 1 de enero",
+      "link": "https://www.infobae.com/espana/2026/12/31/tarifa-de-la-luz-en-espana-este-1-de-enero/",
+      "fecha": "2026-12-31T13:01:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "El colombiano Jhon Arias fue incluido en el once ideal de América de 2026, según El País de Uruguay: le ganó a Lionel Messi",
+      "link": "https://www.infobae.com/colombia/deportes/2026/12/31/el-colombiano-jhon-arias-fue-incluido-en-el-once-ideal-de-america-de-2026-segun-el-pais-de-uruguay-le-gano-a-lionel-messi/",
+      "fecha": "2026-12-31T13:22:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Un juez rechazó el pedido de Google, Meta y TikTok para bloquear la ley de redes sociales para menores en California",
+      "link": "https://www.infobae.com/estados-unidos/2026/12/31/un-juez-rechazo-el-pedido-de-google-meta-y-tiktok-para-bloquear-la-ley-de-redes-sociales-para-menores-en-california/",
+      "fecha": "2026-12-31T13:22:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "Canal TV exclusivo que transmitirá los partidos de Alianza Lima en la Serie Río de la Plata 2027",
+      "link": "https://www.infobae.com/peru/deportes/2026/12/31/canal-tv-exclusivo-que-transmitira-los-partidos-de-alianza-lima-en-la-serie-rio-de-la-plata-2027/",
+      "fecha": "2026-12-31T13:22:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "EN VIVO | Año Nuevo en el mundo: el imponente show de fuegos artificiales en la bahía de Sídney, Australia",
+      "link": "https://www.infobae.com/america/mundo/2026/12/31/en-vivo-ano-nuevo-2027-en-el-mundo/",
+      "fecha": "2026-12-31T13:19:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Las inundaciones en el Litoral argentino alteran los corredores logísticos y el comercio exterior",
+      "link": "https://www.infobae.com/movant/2026/12/29/las-inundaciones-en-el-litoral-argentino-alteran-los-corredores-logisticos-y-el-comercio-exterior/",
+      "fecha": "2026-12-31T13:17:50+00:00",
+      "resumen": ""
+    }
+  ]
+}
