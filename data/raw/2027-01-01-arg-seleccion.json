@@ -1,0 +1,367 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"En un streaming de Año Nuevo conducido por el diputado Sergio Figliuolo, Milei descartó un 'plan platita' para el año electoral y proyectó un 2027 con menor inflación y crecimiento económico.\",\"ids\":[\"F1\",\"F17\"]}",
+  "uso": {
+    "entrada": 6332,
+    "salida": 730
+  },
+  "dia": "2027-01-01",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.000998,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "Milei habló en un streaming tras el brindis de Año Nuevo y aseguró: \"Vamos a ganar las elecciones sin tener que hacer un Plan Platita\"",
+      "link": "https://www.clarin.com/politica/milei-hablo-streaming-brindis-ano-nuevo-aseguro-vamos-ganar-elecciones-tener-hacer-plan-platita_0_Uyrq0gE6E3.html",
+      "fecha": "2027-01-01T13:49:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "El dilema del radicalismo para 2027: entre Milei, los gobernadores y un acercamiento al peronismo",
+      "link": "https://www.clarin.com/politica/dilema-radicalismo-2027-milei-gobernadores-acercamiento-peronismo_0_OjWCCxwtVa.html",
+      "fecha": "2027-01-01T10:00:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "El mensaje de Año Nuevo de Milei: dijo que millones aún esperan “que la recuperación llegue a su casa” y que en 2027 Argentina dará el gran salto hacia el futuro",
+      "link": "https://www.clarin.com/politica/mensaje-ano-nuevo-milei-dijo-millones-esperan-recuperacion-llegue-casa-2027-argentina-dara-gran-salto-futuro_0_j9RcwLG5HT.html",
+      "fecha": "2027-01-01T00:42:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Milei, EN VIVO: \"Dejar atrás el pasado decadente\", el mensaje del Presidente a los jóvenes por Año Nuevo y el pedido de reelección",
+      "link": "https://www.clarin.com/politica/milei-vivo-dejar-pasado-decadente-mensaje-presidente-jovenes-ano-nuevo-pedido-reeleccion_0_Alk7uKcFbe.html",
+      "fecha": "2027-01-01T12:27:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Problemas para Santilli y Pareja en el armado bonaerense: procesan al candidato de Javier Milei en La Plata por vender lotes para construir countries",
+      "link": "https://www.clarin.com/politica/problemas-santilli-pareja-armado-bonaerense-procesan-candidato-libertario-plata-vender-lotes-construir-countries_0_bAR24FUqkO.html",
+      "fecha": "2026-12-31T19:33:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "¡Se casan! La China Suárez y Mauro Icardi sorprendieron con el anuncio de su boda",
+      "link": "https://www.clarin.com/fama/casan-china-suarez-mauro-icardi-sorprendieron-anuncio-boda_0_kF8AveP8JF.html",
+      "fecha": "2027-01-01T17:35:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "Pocos lo limpian: el rincón del lavarropas que acumula suciedad y puede provocar malos olores",
+      "link": "https://www.clarin.com/informacion-general/pocos-limpian-rincon-lavarropas-acumula-suciedad-puede-provocar-malos-olores_0_sm4wDlQvjD.html",
+      "fecha": "2027-01-01T17:30:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "A los 7 años cultivaba hongos en el sótano de su casa y a los 12 ya había creado una huerta solidaria: \"Todos los niños deberían tener suficiente comida para aprender y crecer\"",
+      "link": "https://www.clarin.com/estados-unidos/7-anos-cultivaba-hongos-sotano-casa-12-creado-huerta-solidaria-ninos-deberian-tener-suficiente-comida-aprender-crecer_0_4rbtdhmeRQ.html",
+      "fecha": "2027-01-01T17:00:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Murió António Damásio, neurocientífico portugués y premio Príncipe de Asturias, a los 82 años: revolucionó la comprensión de las emociones y el cerebro",
+      "link": "https://www.clarin.com/internacional/murio-antonio-damasio-neurocientifico-portugues-premio-principe-asturias-82-anos-revoluciono-comprension-emociones-cerebro_0_g3yJM7z321.html",
+      "fecha": "2027-01-01T16:49:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Otra tragedia en el fútbol: murió Arthur Sales, el jugador del Mamelodi subcampeón de la Copa Intercontinental que se golpeó la cabeza en una práctica",
+      "link": "https://www.clarin.com/deportes/tragedia-futbol-murio-arthur-sales-jugador-mamelodi-subcampeon-copa-intercontinental-golpeo-cabeza-practica_0_fmThzE0is6.html",
+      "fecha": "2027-01-01T16:33:32+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "Claire Jeannerat, pastora de 800 animales hace 12 años en Suiza: \"No es realmente un trabajo, es un modo de vida donde no hay días libres. Estoy profundamente agradecida por las valiosas lecciones de vida que les brinda a nuestros hijos\"",
+      "link": "https://www.clarin.com/internacional/claire-jeannerat-pastora-800-animales-hace-12-anos-suiza-realmente-trabajo-modo-vida-dias-libres-profundamente-agradecida-valiosas-lecciones-vida-brinda-hijos_0_TmvBoj5gJW.html",
+      "fecha": "2027-01-01T16:29:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "Mar del Plata recibió el Año Nuevo con brindis en la playa y buen pronóstico para la temporada 2027",
+      "link": "https://www.clarin.com/sociedad/mar-plata-recibio-ano-nuevo-brindis-playa-buen-pronostico-temporada-2027_0_5kx8vMRFNg.html",
+      "fecha": "2027-01-01T15:55:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 1 de enero",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid01012027/",
+      "fecha": "2027-01-01T17:58:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "La Nación",
+      "titulo": "Congreso demócrata, Casa Blanca más dura: qué pueden esperar los latinos que planean emigrar a EE.UU.",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/congreso-democrata-casa-blanca-mas-dura-que-pueden-esperar-los-latinos-que-planean-emigrar-a-eeuu-nid01012027/",
+      "fecha": "2027-01-01T14:14:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "La Nación",
+      "titulo": "Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”, dijo el Presidente",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/",
+      "fecha": "2027-01-01T18:28:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "La Nación",
+      "titulo": "Sin nombrarla, Milei volvió a acusar a Victoria Villarruel de golpista, después del mensaje que ella publicó por Año Nuevo",
+      "link": "https://www.lanacion.com.ar/politica/sin-nombrarla-milei-volvio-a-acusar-a-victoria-villarruel-de-golpista-despues-del-mensaje-que-ella-nid01012027/",
+      "fecha": "2027-01-01T16:29:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "Milei descartó un “plan platita” para el año electoral y afirmó que la economía podría crecer entre un 7% y un 8% anual",
+      "link": "https://www.lanacion.com.ar/politica/milei-descarto-un-plan-platita-para-el-ano-electoral-y-afirmo-que-la-economia-podria-crecer-entre-un-nid01012027/",
+      "fecha": "2027-01-01T13:37:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Dólar blue: indagarán a los “facilitadores profesionales” que buscaron darle apariencia legal al rulo de los US$343 millones",
+      "link": "https://www.lanacion.com.ar/politica/dolar-blue-indagaran-a-facilitadores-profesionales-por-darle-apariencia-legal-a-un-rulo-de-us343-nid01012027/",
+      "fecha": "2027-01-01T13:34:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "El Gobierno comienza a bajar las retenciones al campo: cuánto dejará de pagar el sector hasta 2028",
+      "link": "https://www.lanacion.com.ar/economia/campo/el-gobierno-comienza-a-bajar-las-retenciones-al-campo-cuanto-dejara-de-pagar-el-sector-hasta-2028-nid01012027/",
+      "fecha": "2027-01-01T12:23:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "Las elecciones, el evento de 2027 para los mercados: por qué preocupa el bolsillo",
+      "link": "https://www.lanacion.com.ar/economia/las-elecciones-el-evento-de-2027-para-los-mercados-por-que-preocupa-el-bolsillo-nid01012027/",
+      "fecha": "2027-01-01T18:05:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Los aumentos establecidos para enero del 2027: qué servicios actualizan su valor este mes",
+      "link": "https://www.lanacion.com.ar/economia/los-aumentos-establecidos-para-enero-del-2027-que-servicios-actualizan-su-valor-este-mes-nid01012027/",
+      "fecha": "2027-01-01T15:08:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "La ley propuesta en Estados Unidos que ayudaría a migrantes que fueron elegibles para el TPS",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/la-ley-propuesta-en-estados-unidos-que-ayudaria-a-migrantes-que-fueron-elegibles-para-el-tps-nid31122026/",
+      "fecha": "2027-01-01T14:34:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "Las provincias afrontan 2027 con menos recursos, cuentas ajustadas y presión para gastar en un año electoral",
+      "link": "https://www.lanacion.com.ar/politica/las-provincias-afrontan-2027-con-menos-recursos-cuentas-ajustadas-y-presion-para-gastar-en-un-ano-nid01012027/",
+      "fecha": "2027-01-01T18:43:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "Citaron a indagatoria al exintendente de La Plata Julio Garro por loteos ilegales",
+      "link": "https://www.lanacion.com.ar/politica/citaron-a-indagatoria-al-exintendente-de-la-plata-julio-garro-por-loteos-ilegales-nid01012027/",
+      "fecha": "2027-01-01T18:41:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "Cuándo asume Gina Hinojosa como gobernadora de Texas tras derrotar a Greg Abbott",
+      "link": "https://www.lanacion.com.ar/estados-unidos/texas/cuando-asume-gina-hinojosa-como-gobernadora-de-texas-tras-derrotar-a-greg-abbott-nid13112026/",
+      "fecha": "2027-01-01T18:41:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "Mirtha recibió el año en Mar del Plata: de la sugestiva visita de Suar a las condiciones de la diva para ir al teatro",
+      "link": "https://www.lanacion.com.ar/espectaculos/personajes/mirtha-recibio-el-ano-en-mar-del-plata-de-la-sugestiva-visita-de-suar-a-las-condiciones-de-la-diva-nid01012027/",
+      "fecha": "2027-01-01T18:41:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en la instalación bombardeada",
+      "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-raul-castro-envio-un-mensaje-al-pueblo-cubano-y-aseguro-que-nid01012027/",
+      "fecha": "2027-01-01T18:40:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy en Brasil: cotización de cierre del 1 de enero",
+      "link": "https://www.infobae.com/noticias/2027/01/01/precio-del-dolar-hoy-en-brasil-cotizacion-de-cierre-del-1-de-enero/",
+      "fecha": "2027-01-01T18:16:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "Infobae",
+      "titulo": "Acuerdo Mercosur-Unión Europea: qué productos argentinos pagan menos arancel a partir de hoy",
+      "link": "https://www.infobae.com/movant/2027/01/01/acuerdo-mercosur-union-europea-que-productos-argentinos-pagan-menos-arancel-a-partir-de-hoy/",
+      "fecha": "2027-01-01T17:45:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "Infobae",
+      "titulo": "EN VIVO | Bloqueos, accidentes y cierres viales hoy viernes 1 de enero: continúa cerrada la circulación en Paseo de la Reforma",
+      "link": "https://www.infobae.com/mexico/2027/01/01/en-vivo-bloqueos-accidentes-y-cierres-viales-hoy-viernes-1-de-enero/",
+      "fecha": "2027-01-01T18:33:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "Infobae",
+      "titulo": "Gobierno de México inicia Servicio Universal de Salud: estos son los servicios disponibles a partir de hoy en 24 estados",
+      "link": "https://www.infobae.com/mexico/2027/01/01/gobierno-de-mexico-inicia-servicio-universal-de-salud-estos-son-los-servicios-disponibles-a-partir-de-hoy-en-24-estados/",
+      "fecha": "2027-01-01T18:32:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "Al menos 29 presuntos paramilitares mueren en bombardeo del Gobierno colombiano",
+      "link": "https://www.infobae.com/america/agencias/2027/01/01/al-menos-29-presuntos-paramilitares-mueren-en-bombardeo-del-gobierno-colombiano/",
+      "fecha": "2027-01-01T18:31:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
+      "link": "https://www.infobae.com/america/agencias/2027/01/01/al-menos-29-presuntos-paramilitares-mueren-en-un-bombardeo-del-gobierno-colombiano/",
+      "fecha": "2027-01-01T18:30:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy en Brasil: cotización de apertura del 1 de enero",
+      "link": "https://www.infobae.com/noticias/2027/01/01/precio-del-dolar-hoy-en-brasil-cotizacion-de-apertura-del-1-de-enero/",
+      "fecha": "2027-01-01T18:17:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy en Uruguay: cotización de cierre del 1 de enero",
+      "link": "https://www.infobae.com/noticias/2027/01/01/precio-del-dolar-hoy-en-uruguay-cotizacion-de-cierre-del-1-de-enero/",
+      "fecha": "2027-01-01T18:16:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Dólar hoy en Chile: cotización de cierre del 1 de enero",
+      "link": "https://www.infobae.com/noticias/2027/01/01/dolar-hoy-en-chile-cotizacion-de-cierre-del-1-de-enero/",
+      "fecha": "2027-01-01T18:16:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "Precio del dólar hoy viernes 1 de enero: peso mexicano recibe el 2027 con una ligera tregua tras un año de pérdidas",
+      "link": "https://www.infobae.com/mexico/2027/01/01/dolar-hoy-en-mexico-cotizacion-de-apertura-del-1-de-enero/",
+      "fecha": "2027-01-01T17:54:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "“Trump o Bukele, tomen el control” : El relato de una madre cubana entre la esperanza política y el miedo a un conflicto",
+      "link": "https://www.infobae.com/cuba/2027/01/01/trump-o-bukele-tomen-el-control-el-relato-de-una-madre-cubana-entre-la-esperanza-politica-y-el-miedo-a-un-conflicto/",
+      "fecha": "2027-01-01T18:34:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Estos son los terroristas por quienes ofrecen las mayores recompensas en Colombia: ‘Iván Márquez’ encabeza la lista de los 17 más buscados, ofrecen $10 mil millones",
+      "link": "https://www.infobae.com/colombia/2027/01/01/estos-son-los-terroristas-por-quienes-ofrecen-las-mayores-recompensas-en-colombia-ivan-marquez-encabeza-la-lista-de-los-17-mas-buscados-ofrecen-10-mil-millones/",
+      "fecha": "2027-01-01T18:32:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "De Londres a Hong Kong: las fotos que muestran la historia de amor entre Majo López-Dóriga y Marino Moro",
+      "link": "https://www.infobae.com/mexico/2027/01/01/de-londres-a-hong-kong-las-fotos-que-muestran-la-historia-de-amor-entre-majo-lopez-doriga-y-marino-moro/",
+      "fecha": "2027-01-01T18:51:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "“¿Sos narco, vos?”: la hilarante anécdota de un ex Independiente con el Tolo Gallego como entrenador",
+      "link": "https://www.infobae.com/deportes/2027/01/01/sos-narco-vos-la-hilarante-anecdota-de-un-ex-independiente-con-el-tolo-gallego-como-entrenador/",
+      "fecha": "2027-01-01T18:51:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "Infobae",
+      "titulo": "Penélope Cruz anuncia la fecha de lanzamiento del nuevo disco de Tainy",
+      "link": "https://www.infobae.com/entretenimiento/2027/01/01/penelope-cruz-anuncia-la-fecha-de-lanzamiento-del-nuevo-disco-de-tainy/",
+      "fecha": "2027-01-01T18:50:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "Infobae",
+      "titulo": "¿Qué está pasando en el Metro y Metrobús hoy 1 de enero? Horario especial por Año Nuevo",
+      "link": "https://www.infobae.com/mexico/2027/01/01/que-esta-pasando-en-el-metro-y-metrobus-hoy-1-de-enero-horario-especial-por-ano-nuevo/",
+      "fecha": "2027-01-01T18:50:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "Infobae",
+      "titulo": "Movilidad en Bogotá este 1 de enero en vivo: accidentes de tránsito afectan la movilidad en la vía Bogotá-Girardot",
+      "link": "https://www.infobae.com/colombia/2027/01/01/movilidad-en-bogota-este-1-de-enero-en-vivo-accidentes-de-transito-afectan-la-movilidad-en-la-via-bogota-girardot/",
+      "fecha": "2027-01-01T18:49:25+00:00",
+      "resumen": ""
+    }
+  ]
+}

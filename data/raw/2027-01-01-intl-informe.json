@@ -1,0 +1,39 @@
+{
+  "modelo": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"coherente\":true,\"titulo\":\"Tras el ataque estadounidense a La Habana, la incógnita es la resistencia interna del gobierno cubano\",\"bajada\":\"Los tres textos parten de los bombardeos de Estados Unidos y se centran en la reacción cubana, el precedente histórico y la incertidumbre de la población.\",\"reconstruccion\":\"Según el material, Estados Unidos lanzó esta semana ataques militares sobre La Habana, incluido un bombardeo, en un contexto en que Donald Trump dijo que quiere \\\"take over\\\" Cuba. El extracto de El País menciona un despliegue militar en la capital cubana. Los tres textos, publicados el 1 de enero de 2027, ponen el foco en cómo reciben el episodio los cubanos y en el marco histórico, no en el detalle operativo de los ataques.\",\"medios\":[{\"id\":\"F12\",\"encuadre\":\"El titular y el extracto privilegian la voz de los cubanos y la duda sobre que sus líderes cedan. Se describe a un gobierno comunista que no parece al borde del colapso, con una cita sobre que Cuba no se doblega.\"},{\"id\":\"F23\",\"encuadre\":\"Enmarca el hecho como repetición histórica: de Jefferson a Kennedy, una \\\"obsession\\\" de Washington con controlar la isla. Presenta a Trump como un eslabón más de esa continuidad y usa la cita \\\"history repeating\\\".\"},{\"id\":\"F39\",\"encuadre\":\"Conecta el 68.º aniversario de la Revolución con la amenaza de Trump y el despliegue militar. Usa un léxico de \\\"fin de año aciago\\\", miedo, hartazgo e incertidumbre, con la cita \\\"¡Merecemos vivir mejor!\\\".\"}],\"lectura_estrategica\":\"Interpretación: el material sugiere que el golpe militar no generó, por sí solo, una percepción de quiebra inmediata del gobierno cubano. Hipótesis: si el objetivo de Washington es forzar una concesión política, la combinación de miedo y hartazgo descrita por El País puede coexistir con una reticencia a ceder, como indica el extracto del Times, y eso encarecería una escalada sin señales de resultado. El encuadre histórico del Guardian sugiere que la presión sobre la isla tiene antecedentes, aunque no permite prever la respuesta actual. La incertidumbre central es qué busca Washington tras los bombardeos y qué margen tiene La Habana para resistir.\",\"variables\":[\"Nuevos ataques estadounidenses o retiro del despliegue militar en La Habana\",\"Declaraciones oficiales de La Habana y Washington sobre negociación o condiciones\",\"Señales de protesta o de cohesión interna en Cuba tras los bombardeos\"],\"limites\":\"La muestra consta de tres textos de un solo día, con titulares y extractos parciales, sin detalle de los ataques ni voces oficiales de ambos gobiernos.\"}",
+  "uso": {
+    "entrada": 2441,
+    "salida": 1018
+  },
+  "dia": "2027-01-01",
+  "modo": "intl",
+  "etapa": "informe",
+  "costo_usd": 0.015062,
+  "corpus": [
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+      "fecha": "2027-01-01T10:02:06+00:00",
+      "resumen": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said."
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "‘It’s history repeating’: Donald Trump is not the first US president to want to control Cuba",
+      "link": "https://www.theguardian.com/world/2027/jan/01/its-history-repeating-donald-trump-is-not-the-first-us-president-to-want-to-control-cuba",
+      "fecha": "2027-01-01T12:00:20+00:00",
+      "resumen": "From Thomas Jefferson to JFK, Washington has had an obsession with conquering the Caribbean island Donald Trump has vowed to “take over” Cuba and this week launched military strikes on Havana to bring"
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+      "link": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+      "fecha": "2027-01-01T17:44:51+00:00",
+      "resumen": "El despliegue militar en La Habana tras el bombardeo de Estados Unidos marca un fin de año aciago en el que el miedo se mezcla con el hartazgo entre los habitantes de la isla"
+    }
+  ]
+}

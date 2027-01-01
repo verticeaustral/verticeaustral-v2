@@ -1,0 +1,75 @@
+{
+  "id": "2027-01-01-intl",
+  "fecha": "2027-01-01",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "Ataque militar de Estados Unidos contra objetivos en Cuba, incluido el bombardeo de una base militar y operaciones en La Habana, ordenado por el gobierno de Trump.",
+  "generado": "2027-01-01T18:53:35.179057+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Tras el ataque estadounidense a La Habana, la incógnita es la resistencia interna del gobierno cubano",
+    "bajada": "Los tres textos parten de los bombardeos de Estados Unidos y se centran en la reacción cubana, el precedente histórico y la incertidumbre de la población.",
+    "reconstruccion": "Según el material, Estados Unidos lanzó esta semana ataques militares sobre La Habana, incluido un bombardeo, en un contexto en que Donald Trump dijo que quiere \"take over\" Cuba. El extracto de El País menciona un despliegue militar en la capital cubana.",
+    "lectura_estrategica": "Interpretación: el material sugiere que el golpe militar no generó, por sí solo, una percepción de quiebra inmediata del gobierno cubano. Hipótesis: si el objetivo de Washington es forzar una concesión política, la combinación de miedo y hartazgo descrita por El País puede coexistir con una reticencia a ceder, como indica el extracto del Times, y eso encarecería una escalada sin señales de resultado. El encuadre histórico del Guardian sugiere que la presión sobre la isla tiene antecedentes, aunque no permite prever la respuesta actual. La incertidumbre central es qué busca Washington tras los bombardeos y qué margen tiene La Habana para resistir.",
+    "limites": "La muestra consta de tres textos de un solo día, con titulares y extractos parciales, sin detalle de los ataques ni voces oficiales de ambos gobiernos.",
+    "medios": [
+      {
+        "id": "F12",
+        "encuadre": "El titular y el extracto privilegian la voz de los cubanos y la duda sobre que sus líderes cedan. Se describe a un gobierno comunista que no parece al borde del colapso, con una cita sobre que Cuba no se doblega."
+      },
+      {
+        "id": "F23",
+        "encuadre": "Enmarca el hecho como repetición histórica: de Jefferson a Kennedy, una \"obsession\" de Washington con controlar la isla. Presenta a Trump como un eslabón más de esa continuidad y usa la cita \"history repeating\"."
+      },
+      {
+        "id": "F39",
+        "encuadre": "Conecta el 68.º aniversario de la Revolución con la amenaza de Trump y el despliegue militar. Usa un léxico de \"fin de año aciago\", miedo, hartazgo e incertidumbre, con la cita \"¡Merecemos vivir mejor!\"."
+      }
+    ],
+    "variables": [
+      "Nuevos ataques estadounidenses o retiro del despliegue militar en La Habana",
+      "Declaraciones oficiales de La Habana y Washington sobre negociación o condiciones",
+      "Señales de protesta o de cohesión interna en Cuba tras los bombardeos"
+    ],
+    "palabras": 356
+  },
+  "fuentes": [
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+      "fecha": "2027-01-01T10:02:06+00:00"
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "‘It’s history repeating’: Donald Trump is not the first US president to want to control Cuba",
+      "link": "https://www.theguardian.com/world/2027/jan/01/its-history-repeating-donald-trump-is-not-the-first-us-president-to-want-to-control-cuba",
+      "fecha": "2027-01-01T12:00:20+00:00"
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+      "link": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+      "fecha": "2027-01-01T17:44:51+00:00"
+    }
+  ],
+  "avisos": [
+    "extensión 356 palabras (objetivo 350); se publica igual"
+  ],
+  "reparaciones": [
+    "reconstruccion: oración eliminada por cifra sin respaldo en el material"
+  ],
+  "uso": {
+    "usd": 0.016316,
+    "tokens": {
+      "entrada": 8789,
+      "salida": 2256
+    }
+  }
+}

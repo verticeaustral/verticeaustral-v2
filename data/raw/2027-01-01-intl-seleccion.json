@@ -1,0 +1,415 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Ataque militar de Estados Unidos contra objetivos en Cuba, incluido el bombardeo de una base militar y operaciones en La Habana, ordenado por el gobierno de Trump.\",\"ids\":[\"F12\",\"F23\",\"F39\"]}",
+  "uso": {
+    "entrada": 6348,
+    "salida": 1238
+  },
+  "dia": "2027-01-01",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.001254,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+      "fecha": "2027-01-01T18:14:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+      "fecha": "2027-01-01T02:10:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+      "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+      "fecha": "2027-01-01T00:21:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+      "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+      "fecha": "2026-12-31T21:06:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+      "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+      "fecha": "2027-01-01T02:39:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+      "fecha": "2026-12-31T20:51:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+      "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+      "fecha": "2027-01-01T14:22:17+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+      "fecha": "2027-01-01T03:51:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+      "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+      "fecha": "2027-01-01T18:18:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+      "fecha": "2027-01-01T18:04:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+      "fecha": "2027-01-01T10:07:39+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+      "fecha": "2027-01-01T10:02:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "Kevin McCarthy: My Advice to Hakeem Jeffries",
+      "link": "https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries.html",
+      "fecha": "2027-01-01T18:53:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "2026 Was a Year of Gold-Fueled Chaos",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
+      "fecha": "2027-01-01T18:50:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "New York Times",
+      "titulo": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
+      "link": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+      "fecha": "2027-01-01T18:46:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "New York Times",
+      "titulo": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+      "link": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
+      "fecha": "2027-01-01T18:45:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "New York Times",
+      "titulo": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "fecha": "2027-01-01T18:40:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "Russia violated new year ceasefire killing six people, says Ukraine",
+      "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+      "fecha": "2027-01-01T13:26:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "fecha": "2026-12-31T23:20:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield",
+      "link": "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage",
+      "fecha": "2027-01-01T16:00:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Israeli strikes in Gaza kill at least 18 Palestinians",
+      "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "fecha": "2027-01-01T15:56:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "fecha": "2027-01-01T14:11:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "‘It’s history repeating’: Donald Trump is not the first US president to want to control Cuba",
+      "link": "https://www.theguardian.com/world/2027/jan/01/its-history-repeating-donald-trump-is-not-the-first-us-president-to-want-to-control-cuba",
+      "fecha": "2027-01-01T12:00:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "Venezuela one year on: hopes of a swift return to democracy after Maduro’s downfall remain unfulfilled",
+      "link": "https://www.theguardian.com/world/2027/jan/01/venezuela-one-year-on-democracy-nicolas-maduro",
+      "fecha": "2027-01-01T11:00:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "fecha": "2027-01-01T01:02:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+      "fecha": "2026-12-31T20:27:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "The Guardian",
+      "titulo": "Outcry after Trump seeks use of cold war-era anti-communist law",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
+      "fecha": "2027-01-01T16:36:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "The Guardian",
+      "titulo": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+      "link": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+      "fecha": "2027-01-01T08:00:13+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "The Guardian",
+      "titulo": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+      "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+      "fecha": "2027-01-01T13:24:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "The Guardian",
+      "titulo": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+      "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "fecha": "2027-01-01T18:28:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "The Guardian",
+      "titulo": "California starts new year drenched by powerful winter storm",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+      "fecha": "2027-01-01T18:12:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "The Guardian",
+      "titulo": "Virginia governor declares state of emergency to tackle cyber threats",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+      "fecha": "2027-01-01T17:41:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "The Guardian",
+      "titulo": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+      "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+      "fecha": "2027-01-01T17:06:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "The Guardian",
+      "titulo": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+      "link": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+      "fecha": "2027-01-01T17:05:16+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "El presidente taiwanés responde a Trump: “Taiwán es Taiwán y China es China”",
+      "link": "https://elpais.com/internacional/2027-01-01/el-presidente-taiwanes-responde-a-trump-taiwan-es-taiwan-y-china-es-china.html",
+      "fecha": "2027-01-01T10:15:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "Trump asegura que no hay “nada inminente” contra Irán pero que se están “portando mal”",
+      "link": "https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html",
+      "fecha": "2027-01-01T08:54:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "Europa dice adiós a las importaciones de gas natural licuado procedentes de Rusia",
+      "link": "https://cincodias.elpais.com/companias/2027-01-01/europa-dice-adios-a-las-importaciones-de-gas-natural-licuado-procedentes-de-rusia.html",
+      "fecha": "2027-01-01T12:42:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "Trump nombra a un embajador interino ante la ONU en plena tensión internacional por el ataque en Cuba",
+      "link": "https://elpais.com/us/2026-12-31/trump-nombra-a-un-embajador-interino-ante-la-onu-en-plena-tension-internacional-por-el-ataque-en-cuba.html",
+      "fecha": "2026-12-31T22:43:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+      "link": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+      "fecha": "2027-01-01T17:44:51+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "Varios ataques de Israel matan al menos a 20 gazatíes, entre ellos siete miembros de una misma familia",
+      "link": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+      "fecha": "2027-01-01T12:26:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "2026: el año “perro” que vivimos en Venezuela",
+      "link": "https://elpais.com/america/2027-01-01/2026-el-ano-perro-que-vivimos-en-venezuela.html",
+      "fecha": "2027-01-01T09:30:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "Jenniffer González Colón, gobernadora de Puerto Rico: “Trump acaba de darle una luz de esperanza grande al pueblo cubano”",
+      "link": "https://elpais.com/us/2026-12-31/jenniffer-gonzalez-colon-gobernadora-de-puerto-rico-trump-acaba-de-darle-una-luz-de-esperanza-grande-al-pueblo-cubano.html",
+      "fecha": "2027-01-01T08:57:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F43",
+      "portal": "El País",
+      "titulo": "China responderá con “contramedidas” al cierre del mercado estadounidense a sus coches",
+      "link": "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html",
+      "fecha": "2027-01-01T07:40:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F44",
+      "portal": "El País",
+      "titulo": "Zohran Mamdani, el alcalde que revolucionó Nueva York, arrasó en las redes y sorprendió por su buena relación con Trump",
+      "link": "https://elpais.com/us/2027-01-01/ubicuo-en-las-redes-y-una-sorprendente-sintonia-con-trump-el-ano-en-el-que-zohran-mamdani-revoluciono-nueva-york.html",
+      "fecha": "2027-01-01T04:45:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F45",
+      "portal": "El País",
+      "titulo": "Muerte sin fin en Gaza: ¿nos limitaremos a mirar en 2027?",
+      "link": "https://elpais.com/internacional/2027-01-01/nos-limitaremos-a-mirar-en-2027.html",
+      "fecha": "2027-01-01T04:30:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F46",
+      "portal": "El País",
+      "titulo": "Trump logra una nueva victoria en su carrera para transformar Washington a su gusto",
+      "link": "https://elpais.com/us/2027-01-01/trump-logra-una-nueva-victoria-en-su-carrera-para-transformar-washington-a-su-gusto.html",
+      "fecha": "2027-01-01T02:05:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F47",
+      "portal": "El País",
+      "titulo": "Comprobar Cupón Extra de Navidad de la ONCE: consulte los números premiados del 1 de enero 2027",
+      "link": "https://elpais.com/sorteos/2027-01-01/sorteo-extra-de-navidad-de-la-once.html",
+      "fecha": "2027-01-01T18:40:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F48",
+      "portal": "El País",
+      "titulo": "El Barça de baloncesto despide a Aleksander Sekulic y contrata a Paolo Galbiati hasta 2029",
+      "link": "https://elpais.com/deportes/baloncesto/2027-01-01/el-barca-de-baloncesto-despide-a-aleksander-sekulic-y-contrata-a-paolo-galbiati-hasta-2029.html",
+      "fecha": "2027-01-01T17:45:21+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F49",
+      "portal": "El País",
+      "titulo": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
+      "link": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html",
+      "fecha": "2027-01-01T17:32:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F50",
+      "portal": "El País",
+      "titulo": "Una niña y una anciana mueren en el primer atentado de 2027 en Colombia",
+      "link": "https://elpais.com/america-colombia/2027-01-01/una-nina-y-una-anciana-mueren-en-el-primer-atentado-de-2027-en-colombia.html",
+      "fecha": "2027-01-01T17:16:33+00:00",
+      "resumen": ""
+    }
+  ]
+}

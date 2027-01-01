@@ -1,0 +1,60 @@
+{
+  "id": "2027-01-01-arg",
+  "fecha": "2027-01-01",
+  "modo": "arg",
+  "version_editorial": 3,
+  "acontecimiento": "En un streaming de Año Nuevo conducido por el diputado Sergio Figliuolo, Milei descartó un 'plan platita' para el año electoral y proyectó un 2027 con menor inflación y crecimiento económico.",
+  "generado": "2027-01-01T18:53:35.179057+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Milei promete ganar sin plan platita y proyecta un 2027 de crecimiento e inflación a la baja",
+    "bajada": "En un streaming de Año Nuevo, el Presidente descartó medidas de estímulo electoral y anticipó mejoras económicas, con cifras de crecimiento que solo uno de los titulares destaca.",
+    "reconstruccion": "Durante la madrugada del 1 de enero de 2027, Javier Milei participó en un streaming de Año Nuevo conducido por el diputado libertario Sergio Figliuolo, poco después de la medianoche. Según ambos medios, descartó un \"plan platita\" para el año electoral. Clarín recoge que pronosticó menor inflación, recuperación salarial y crecimiento. La Nación agrega que la economía podría crecer entre un 7% y un 8% anual. Se trata de declaraciones y proyecciones del Presidente, no de datos verificados.",
+    "lectura_estrategica": "Interpretación: descartar el \"plan platita\" a la vez que se promete recuperación salarial y crecimiento alto sirve para atar la expectativa electoral al desempeño macroeconómico y no a transferencias o estímulos de corto plazo. Hipótesis: si las proyecciones no se cumplen, la promesa puede volverse un costo político, porque fija un criterio de evaluación público. El material no permite saber cómo se sostendría esa trayectoria ni cómo responderían la oposición o los votantes. Tampoco aclara qué entiende el Presidente por \"plan platita\".",
+    "limites": "La muestra son dos titulares con extractos breves del mismo día, sin el contenido completo de la entrevista ni contexto sobre la base de las proyecciones.",
+    "medios": [
+      {
+        "id": "F1",
+        "encuadre": "Titula con la cita textual sobre ganar las elecciones sin Plan Platita. El extracto califica la entrevista de \"inesperada\" y enumera lo que el Presidente \"vaticinó\": menor inflación, recuperación salarial y crecimiento."
+      },
+      {
+        "id": "F17",
+        "encuadre": "Titula con el descarte del \"plan platita\" y pone la cifra de crecimiento, 7% a 8% anual, en condicional (\"podría\"). El extracto precisa el contexto: madrugada, streaming y conductor libertario."
+      }
+    ],
+    "variables": [
+      "Evolución mensual de la inflación y del salario real durante el primer semestre de 2027",
+      "Estimaciones privadas y oficiales de crecimiento del PIB frente al 7%-8% mencionado",
+      "Anuncios de gasto, transferencias o alivios fiscales antes de las elecciones"
+    ],
+    "palabras": 331
+  },
+  "fuentes": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "Milei habló en un streaming tras el brindis de Año Nuevo y aseguró: \"Vamos a ganar las elecciones sin tener que hacer un Plan Platita\"",
+      "link": "https://www.clarin.com/politica/milei-hablo-streaming-brindis-ano-nuevo-aseguro-vamos-ganar-elecciones-tener-hacer-plan-platita_0_Uyrq0gE6E3.html",
+      "fecha": "2027-01-01T13:49:12+00:00"
+    },
+    {
+      "id": "F17",
+      "portal": "La Nación",
+      "titulo": "Milei descartó un “plan platita” para el año electoral y afirmó que la economía podría crecer entre un 7% y un 8% anual",
+      "link": "https://www.lanacion.com.ar/politica/milei-descarto-un-plan-platita-para-el-ano-electoral-y-afirmo-que-la-economia-podria-crecer-entre-un-nid01012027/",
+      "fecha": "2027-01-01T13:37:10+00:00"
+    }
+  ],
+  "avisos": [],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.014776,
+    "tokens": {
+      "entrada": 8636,
+      "salida": 1647
+    }
+  }
+}
