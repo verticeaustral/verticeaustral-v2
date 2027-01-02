@@ -1,0 +1,343 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Estados Unidos e Israel atacaron a Irán, en una escalada militar en Medio Oriente que continuó con ataques sostenidos.\",\"ids\":[\"F5\",\"F27\",\"F29\"]}",
+  "uso": {
+    "entrada": 6041,
+    "salida": 861
+  },
+  "dia": "2027-01-02",
+  "modo": "arg",
+  "etapa": "seleccion",
+  "costo_usd": 0.001035,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "Clarín",
+      "titulo": "Martín Menem dijo que \"la inflación está casi acribillada contra la pared\" y habló de la reelección de Javier Milei",
+      "link": "https://www.clarin.com/politica/martin-menem-dijo-inflacion-acribillada-pared-hablo-reeleccion-javier-milei_0_bRZN07afie.html",
+      "fecha": "2027-01-02T13:57:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "Clarín",
+      "titulo": "Inflación 2027: anticipan que bajaría al 24%, con menos presión de la carne y el petróleo y la incógnita del dólar",
+      "link": "https://www.clarin.com/economia/inflacion-2027-anticipan-bajaria-24-presion-carne-petroleo-incognita-dolar_0_FhbQUuea9F.html",
+      "fecha": "2027-01-02T13:32:44+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "Clarín",
+      "titulo": "José Luis Manzano le puso un 9 al Gobierno de Milei y destacó la velocidad del ajuste: \"Nunca se vio esta disciplina fiscal y monetaria\"",
+      "link": "https://www.clarin.com/politica/jose-luis-manzano-puso-9-gobierno-milei-destaco-velocidad-ajuste-vio-disciplina-fiscal-monetaria_0_Mxch8FfkpV.html",
+      "fecha": "2027-01-01T22:12:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "Clarín",
+      "titulo": "Entre Davos, Jesús María, el Congreso y los acuerdos de Karina: los primeros pasos del plan para la reelección de Milei",
+      "link": "https://www.clarin.com/politica/plan-milei-ganar-primera-vuelta-acuerdos-karina-pelea-kicillof_0_CRPTml4GlB.html",
+      "fecha": "2027-01-01T20:47:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Con guerras aquí y allá, Donald Trump construye un mundo en caos para recibir al nuevo liderazgo demócrata en el Congreso",
+      "link": "https://www.clarin.com/mundo/guerras-alla-donald-trump-construye-mundo-caos-recibir-nuevo-liderazgo-democrata-congreso_0_SQppcc2iFl.html",
+      "fecha": "2027-01-02T15:25:18+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "Clarín",
+      "titulo": "Sin Milei, el peronismo tendrá su primera oportunidad de mostrar una foto de unidad en la asunción de Lula",
+      "link": "https://www.clarin.com/politica/milei-peronismo-primera-oportunidad-mostrar-foto-unidad-asuncion-lula_0_KstFiGzgIL.html",
+      "fecha": "2027-01-02T09:00:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "Clarín",
+      "titulo": "Canal 7 suspendió toda la programación de su streaming y el Gobierno evalúa su cierre definitivo",
+      "link": "https://www.clarin.com/politica/canal-7-suspendio-toda-programacion-streaming-gobierno-evalua-cierre-definitivo_0_Cjo1AgV2NE.html",
+      "fecha": "2027-01-02T09:00:23+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "Clarín",
+      "titulo": "Milei redobló sus acusaciones contra Villarruel tras el mensaje que la vice publicó por Año Nuevo con foco en la crisis laboral: \"Había una cómplice adentro\"",
+      "link": "https://www.clarin.com/politica/milei-redoblo-acusaciones-villarruel-mensaje-vice-publico-ano-nuevo-foco-crisis-laboral-complice-adentro_0_IzHxfjtczq.html",
+      "fecha": "2027-01-01T20:03:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "Clarín",
+      "titulo": "Javier Milei, EN VIVO: en medio de la cautela oficial, el Presidente respaldó a Israel y cuestionó a Irán",
+      "link": "https://www.clarin.com/politica/javier-milei-vivo-medio-cautela-oficial-presidente-respaldo-israel-cuestiono-iran-pueda-tener-bomba-nuclear_0_q1iJVwgA8R.html",
+      "fecha": "2027-01-02T11:55:29+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "Clarín",
+      "titulo": "Una nueva encuesta enfrentó a Milei contra Kicillof en un balotaje y hubo diferencia de 5,1 puntos",
+      "link": "https://www.clarin.com/politica/nueva-encuesta-enfrento-milei-kicillof-balotaje-diferencia-51-puntos_0_FcfJotIoJg.html",
+      "fecha": "2027-01-02T09:00:22+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "Clarín",
+      "titulo": "La pelea por la comunicación alteró al mundo peronista y dos demandas acechan a Milei",
+      "link": "https://www.clarin.com/politica/pelea-comunicacion-altero-mundo-peronista-demandas-acechan-milei_0_4hlYyPwKzn.html",
+      "fecha": "2027-01-01T21:34:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "Clarín",
+      "titulo": "\"Tengo mi propio tuit firmado por Trump\": la anécdota que contó Milei en un streaming de Año Nuevo sobre su mensaje en defensa de los cubanos",
+      "link": "https://www.clarin.com/politica/propio-tuit-firmado-trump-anecdota-conto-milei-streaming-ano-nuevo-mensaje-defensa-cubanos_0_PGsZl5D4z6.html",
+      "fecha": "2027-01-01T21:06:02+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "Clarín",
+      "titulo": "Mateo Pellegrino anotó su primer hat-trick para la goleada de Fiorentina sobre Lazio y Mastantuono fue al banco",
+      "link": "https://www.clarin.com/deportes/mateo-pellegrino-anoto-primer-hat-trick-goleada-fiorentina-lazio-mastantuono-banco_0_qDA76aSxTk.html",
+      "fecha": "2027-01-02T16:30:30+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "Clarín",
+      "titulo": "Día Mundial del Introvertido: por qué disfrutar de la soledad no significa estar solo ni ser antisocial",
+      "link": "https://www.clarin.com/internacional/dia-mundial-introvertido-disfrutar-soledad-significa-solo-antisocial_0_MdUAV7yBqo.html",
+      "fecha": "2027-01-02T16:22:52+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "Clarín",
+      "titulo": "La venta de autos usados cayó menos que la de 0 kilómetro: el ranking de los más elegidos en 2026",
+      "link": "https://www.clarin.com/economia/venta-autos-usados-cayo-0-kilometro-vendidos-2026_0_2rLcDVIZ7k.html",
+      "fecha": "2027-01-02T16:01:56+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "Clarín",
+      "titulo": "Cristian Medina rescindió su contrato con Botafogo y podría convertirse en compañero de Lionel Messi",
+      "link": "https://www.clarin.com/deportes/cristian-medina-rescindio-contrato-botafogo-podria-convertirse-companero-lionel-messi_0_WMmCK352jc.html",
+      "fecha": "2027-01-02T15:59:38+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "Clarín",
+      "titulo": "Murió Circe Maia, una de las grandes poetas uruguayas, a los 94 años",
+      "link": "https://www.clarin.com/cultura/murio-circe-maia-grandes-poetas-uruguayas-94-anos_0_sT5hxGWIaj.html",
+      "fecha": "2027-01-02T15:59:14+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "La Nación",
+      "titulo": "Congreso demócrata, Casa Blanca más dura: qué pueden esperar los latinos que planean emigrar a EE.UU.",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/congreso-democrata-casa-blanca-mas-dura-que-pueden-esperar-los-latinos-que-planean-emigrar-a-eeuu-nid01012027/",
+      "fecha": "2027-01-02T08:40:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "La Nación",
+      "titulo": "A cuánto abre el dólar el lunes 4 de enero",
+      "link": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-lunes-4-de-enero-nid02012027/",
+      "fecha": "2027-01-02T17:21:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "La Nación",
+      "titulo": "El Gobierno refuerza los controles en todo el país tras los ataques de EE.UU. e Israel a Irán",
+      "link": "https://www.lanacion.com.ar/politica/el-gobierno-refuerza-los-controles-en-todo-el-pais-tras-los-ataques-de-eeuu-e-israel-a-iran-nid02012027/",
+      "fecha": "2027-01-02T16:51:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "La Nación",
+      "titulo": "Actualización de la banda cambiaria: a cuánto puede llegar el dólar en enero sin intervención del BCRA",
+      "link": "https://www.lanacion.com.ar/economia/actualizacion-de-la-banda-cambiaria-a-cuanto-puede-llegar-el-dolar-en-enero-sin-intervencion-del-nid02012027/",
+      "fecha": "2027-01-02T13:32:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "La Nación",
+      "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 2 de enero",
+      "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-sabado-2-de-enero-nid02012027/",
+      "fecha": "2027-01-02T10:01:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "La Nación",
+      "titulo": "De bonos CER a acciones energéticas: el ranking de las inversiones que más ganaron en 2026",
+      "link": "https://www.lanacion.com.ar/economia/de-bonos-cer-a-acciones-energeticas-el-ranking-de-las-inversiones-que-mas-ganaron-en-2026-nid02012027/",
+      "fecha": "2027-01-02T16:15:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "La Nación",
+      "titulo": "La ley propuesta en Estados Unidos que ayudaría a migrantes que fueron elegibles para el TPS",
+      "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/la-ley-propuesta-en-estados-unidos-que-ayudaria-a-migrantes-que-fueron-elegibles-para-el-tps-nid31122026/",
+      "fecha": "2027-01-02T13:42:01+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "La Nación",
+      "titulo": "El campo, ante un año marcado por las elecciones",
+      "link": "https://www.lanacion.com.ar/economia/campo/el-campo-ante-un-ano-marcado-por-las-elecciones-nid02012027/",
+      "fecha": "2027-01-02T08:45:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "La Nación",
+      "titulo": "Revelaron los detalles de cómo estaba el cuerpo del arquero del Santos que murió ahogado en Buzios",
+      "link": "https://www.lanacion.com.ar/deportes/revelaron-los-detalles-de-como-estaba-el-cuerpo-del-arquero-del-santos-que-murio-ahogado-en-buzios-nid02012027/",
+      "fecha": "2027-01-02T17:21:25+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y las últimas noticias de la guerra",
+      "link": "https://www.lanacion.com.ar/el-mundo/ataque-de-estados-unidos-e-israel-a-iran-en-vivo-reporte-de-explosiones-en-plena-tension-y-las-nid01012027/",
+      "fecha": "2027-01-02T17:15:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "La Nación",
+      "titulo": "Dra. Polo de Caso Cerrado: “Soy latina y tengo miedo de vivir en EE.UU.”",
+      "link": "https://www.lanacion.com.ar/estados-unidos/famosos/dra-polo-de-caso-cerrado-soy-latina-y-tengo-miedo-de-vivir-en-eeuu-nid02012027/",
+      "fecha": "2027-01-02T17:02:24+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "Trump aseguró que los ataques continuarán “hasta la destrucción de la maquinaria de guerra de Irán”",
+      "link": "https://www.lanacion.com.ar/el-mundo/trump-destaco-el-ataque-contra-iran-y-aseguro-que-el-regimen-perdio-fuerza-nid02012027/",
+      "fecha": "2027-01-02T17:00:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "Infobae",
+      "titulo": "El Gobierno enfrenta en 2027 un desafío fiscal más exigente para sostener el superávit pactado con el FMI",
+      "link": "https://www.infobae.com/economia/2027/01/02/el-gobierno-enfrenta-en-2027-un-desafio-fiscal-mas-exigente-para-sostener-el-superavit-pactado-con-el-fmi/",
+      "fecha": "2027-01-02T17:17:34+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "Infobae",
+      "titulo": "Unos 63.000 turistas permanecen en Israel, según cifras del Gobierno",
+      "link": "https://www.infobae.com/america/agencias/2027/01/02/unos-63000-turistas-permanecen-en-israel-segun-cifras-del-gobierno/",
+      "fecha": "2027-01-02T17:02:08+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "Infobae",
+      "titulo": "“No son un show”: Gobierno responde a críticas por operativos en Bucaramanga y Cali y detalla balances judiciales",
+      "link": "https://www.infobae.com/colombia/2027/01/02/no-son-un-show-gobierno-responde-a-criticas-por-operativos-en-bucaramanga-y-cali-y-detalla-balances-judiciales/",
+      "fecha": "2027-01-02T16:33:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "Infobae",
+      "titulo": "Bombardeo en La Guajira contra Los Pachencas: 31 muertos y 2 presuntos cabecillas entre los abatidos",
+      "link": "https://www.infobae.com/colombia/2027/01/02/bombardeo-en-la-guajira-contra-los-pachencas-31-muertos-y-2-presuntos-cabecillas-entre-los-abatidos/",
+      "fecha": "2027-01-02T17:21:57+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "Infobae",
+      "titulo": "Tesla volvió a crecer en 2026: entregó un récord de 1,84 millones de autos tras dos años de caída",
+      "link": "https://www.infobae.com/tecno/2027/01/02/tesla-volvio-a-crecer-en-2026-entrego-un-record-de-184-millones-de-autos-tras-dos-anos-de-caida/",
+      "fecha": "2027-01-02T16:29:11+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "Infobae",
+      "titulo": "Gia Meier, hija de Christian Meier y Marisol Aguirre, oficializó su romance con Nicolás Cabieses",
+      "link": "https://www.infobae.com/peru/2027/01/02/gia-meier-hija-de-christian-meier-y-marisol-aguirre-oficializo-su-romance-con-nicolas-cabieses-en-visperas-de-ano-nuevo/",
+      "fecha": "2027-01-02T17:23:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "Infobae",
+      "titulo": "Verificación Vehicular 2027 en CDMX: calendario por engomado, fechas y costo del trámite",
+      "link": "https://www.infobae.com/mexico/2027/01/02/verificacion-vehicular-2027-en-cdmx-calendario-por-engomado-fechas-y-costo-del-tramite/",
+      "fecha": "2027-01-02T17:23:15+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "Infobae",
+      "titulo": "Las vacaciones de Nicki Nicole con su novio luego de blanquear el romance: “¿Sos mi bebito o no?“",
+      "link": "https://www.infobae.com/teleshow/2027/01/02/las-vacaciones-de-nicki-nicole-con-su-nuevo-novio-luego-de-blanquear-el-romance-sos-mi-bebito-o-no/",
+      "fecha": "2027-01-02T17:22:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "Infobae",
+      "titulo": "Melissa Klug recuerda a su fallecida madre y se aferra a su hermano tras un duro 2026: “Que nunca nos falten las fuerzas”",
+      "link": "https://www.infobae.com/peru/2027/01/02/melissa-klug-recuerda-a-su-fallecida-madre-y-se-aferra-a-su-hermano-tras-un-duro-2026-que-nunca-nos-falten-las-fuerzas/",
+      "fecha": "2027-01-02T17:22:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "Infobae",
+      "titulo": "Mercado de fichajes de la Liga BetPlay - EN VIVO: siga el minuto a minuto de la bolsa de jugadores el 2 de enero",
+      "link": "https://www.infobae.com/colombia/deportes/2027/01/02/mercado-de-fichajes-de-la-liga-betplay-en-vivo-siga-el-minuto-a-minuto-de-la-bolsa-de-jugadores-el-2-de-enero/",
+      "fecha": "2027-01-02T17:21:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "Infobae",
+      "titulo": "Este será el calendario deportivo de los atletas colombianos en 2027: comienza el ciclo olímpico con miras a Los Ángeles 2028",
+      "link": "https://www.infobae.com/colombia/deportes/2027/01/02/este-sera-el-calendario-deportivo-de-los-atletas-colombianos-en-2027-comienza-el-ciclo-olimpico-con-miras-a-los-angeles-2028/",
+      "fecha": "2027-01-02T17:18:37+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "Infobae",
+      "titulo": "Obispos de Argentina y Chile piden a sus Gobiernos diálogo ante las tensiones bilaterales",
+      "link": "https://www.infobae.com/america/agencias/2027/01/02/obispos-de-argentina-y-chile-piden-a-sus-gobiernos-dialogo-ante-las-tensiones-bilaterales/",
+      "fecha": "2027-01-02T17:17:07+00:00",
+      "resumen": ""
+    }
+  ]
+}

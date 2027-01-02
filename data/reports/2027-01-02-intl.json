@@ -1,0 +1,75 @@
+{
+  "id": "2027-01-02-intl",
+  "fecha": "2027-01-02",
+  "modo": "intl",
+  "version_editorial": 3,
+  "acontecimiento": "Estados Unidos e Israel lanzan una nueva ola de ataques aéreos contra Irán, y Teherán responde con misiles contra Israel y países de la región.",
+  "generado": "2027-01-02T17:26:26.373387+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Nueva ofensiva de Estados Unidos e Israel sobre Irán reabre una guerra de diez meses",
+    "bajada": "Los tres medios describen la misma ola de ataques y la respuesta iraní contra Israel y países de la región; difieren en qué ponen en primer plano.",
+    "reconstruccion": "Trump anunció un ataque con misiles, aviones y drones. El País indica que los bombardeos apuntan al líder supremo Mojtaba Jameneí y a otros altos cargos. Irán respondió con misiles contra Israel y, según The Guardian y el NYT, contra aliados del Golfo y otros países de la región. Israel cerró su espacio aéreo.",
+    "lectura_estrategica": "Interpretación: si los bombardeos alcanzan a la cúpula iraní, como indica El País, el objetivo excede lo militar e incluye la continuidad del régimen, lo que reduce los incentivos de Teherán a contener su respuesta. Que Irán golpee a aliados del Golfo amplía el conflicto a Estados con intereses en la circulación marítima y energética. Hipótesis: esa ampliación presionaría a los países del Golfo a pedir una desescalada a Washington. La incertidumbre central es la capacidad real de ambos bandos para sostener un intercambio prolongado.",
+    "limites": "La muestra son tres titulares con extractos parciales, sin datos sobre daños, bajas ni la postura de los gobiernos involucrados más allá de lo citado.",
+    "medios": [
+      {
+        "id": "F9",
+        "encuadre": "Formato explicativo (\"What to Know\"). Sitúa los ataques en el marco de una guerra iniciada unos diez meses antes y señala que Irán atacó a países de toda la región, con lenguaje descriptivo y sin adjetivación."
+      },
+      {
+        "id": "F15",
+        "encuadre": "Atribuye la iniciativa a Trump con el verbo \"reignites\" y habla de reanudación de operaciones militares mayores. Cita su anuncio de ataque con misiles, aviones y drones y subraya que Irán apunta a Israel y a aliados del Golfo."
+      },
+      {
+        "id": "F28",
+        "encuadre": "Destaca el blanco: el líder supremo Mojtaba Jameneí y otros altos cargos, presentado como decisión de Trump. Incluye la respuesta iraní con misiles y el cierre del espacio aéreo israelí como efecto inmediato."
+      }
+    ],
+    "variables": [
+      "Confirmación oficial sobre el destino de Jameneí y de otros altos cargos iraníes",
+      "Países del Golfo alcanzados por misiles iraníes y su respuesta diplomática o militar",
+      "Duración del cierre del espacio aéreo israelí y efectos sobre el tráfico aéreo regional"
+    ],
+    "palabras": 354
+  },
+  "fuentes": [
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "What to Know About the New U.S.-Israeli Attacks on Iran",
+      "link": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+      "fecha": "2027-01-02T15:25:03+00:00"
+    },
+    {
+      "id": "F15",
+      "portal": "The Guardian",
+      "titulo": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "fecha": "2027-01-02T02:14:50+00:00"
+    },
+    {
+      "id": "F28",
+      "portal": "El País",
+      "titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
+      "link": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
+      "fecha": "2027-01-02T02:41:36+00:00"
+    }
+  ],
+  "avisos": [
+    "extensión 354 palabras (objetivo 350); se publica igual"
+  ],
+  "reparaciones": [
+    "reconstruccion: oración eliminada por cifra sin respaldo en el material"
+  ],
+  "uso": {
+    "usd": 0.015878,
+    "tokens": {
+      "entrada": 7961,
+      "salida": 1501
+    }
+  }
+}

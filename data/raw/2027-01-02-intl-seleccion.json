@@ -1,0 +1,351 @@
+{
+  "modelo": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "texto": "{\"comparable\":true,\"acontecimiento\":\"Estados Unidos e Israel lanzan una nueva ola de ataques aéreos contra Irán, y Teherán responde con misiles contra Israel y países de la región.\",\"ids\":[\"F9\",\"F15\",\"F28\"]}",
+  "uso": {
+    "entrada": 5573,
+    "salida": 470
+  },
+  "dia": "2027-01-02",
+  "modo": "intl",
+  "etapa": "seleccion",
+  "costo_usd": 0.000792,
+  "corpus": [
+    {
+      "id": "F1",
+      "portal": "New York Times",
+      "titulo": "Massive Strikes in Iran and Trump’s Unclear End Game",
+      "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+      "fecha": "2027-01-02T05:03:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F2",
+      "portal": "New York Times",
+      "titulo": "Trump Accuses Iran of Assassination Plots but Provides Few Specifics",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-plot-intelligence.html",
+      "fecha": "2027-01-02T17:17:12+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F3",
+      "portal": "New York Times",
+      "titulo": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+      "fecha": "2027-01-02T06:14:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F4",
+      "portal": "New York Times",
+      "titulo": "Trump and Eisenkot Agreed Iran Strikes at Mar-a-Lago Talks, Israeli Official Says",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/trump-eisenkot-iran-strikes-mar-a-lago.html",
+      "fecha": "2027-01-02T16:10:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F5",
+      "portal": "New York Times",
+      "titulo": "What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
+      "fecha": "2027-01-02T07:26:00+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F6",
+      "portal": "New York Times",
+      "titulo": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+      "fecha": "2027-01-01T20:11:27+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F7",
+      "portal": "New York Times",
+      "titulo": "Live Updates: Trump Vows to Keep Up Large-Scale Strikes on Iran, Citing Increased Threats",
+      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+      "fecha": "2027-01-02T17:22:07+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F8",
+      "portal": "New York Times",
+      "titulo": "Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html",
+      "fecha": "2027-01-02T17:22:05+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F9",
+      "portal": "New York Times",
+      "titulo": "What to Know About the New U.S.-Israeli Attacks on Iran",
+      "link": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+      "fecha": "2027-01-02T15:25:03+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F10",
+      "portal": "New York Times",
+      "titulo": "Trump Declassifies Sensitive Intelligence on Iran",
+      "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+      "fecha": "2027-01-02T14:55:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F11",
+      "portal": "New York Times",
+      "titulo": "Trump’s War With Iran Has Weakened America",
+      "link": "https://www.nytimes.com/2026/04/12/opinion/trump-iran-war-incompetence-america.html",
+      "fecha": "2027-01-01T23:57:55+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F12",
+      "portal": "New York Times",
+      "titulo": "Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+      "fecha": "2027-01-02T15:43:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F13",
+      "portal": "New York Times",
+      "titulo": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+      "fecha": "2027-01-02T17:18:53+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F14",
+      "portal": "New York Times",
+      "titulo": "Targets of Recent Strikes Include Nuclear Complexes and Embassies",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+      "fecha": "2027-01-02T17:13:42+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F15",
+      "portal": "The Guardian",
+      "titulo": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "fecha": "2027-01-02T02:14:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F16",
+      "portal": "The Guardian",
+      "titulo": "Trump says US will ‘continue until we have destroyed Iran’s war machine’ as he rails against Democrats and his predecessors – live",
+      "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "fecha": "2027-01-02T17:17:10+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F17",
+      "portal": "The Guardian",
+      "titulo": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+      "link": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+      "fecha": "2027-01-02T16:57:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F18",
+      "portal": "The Guardian",
+      "titulo": "World leaders urge US, Israel and Iran to return to diplomacy as conflict spirals",
+      "link": "https://www.theguardian.com/world/2027/jan/02/world-leaders-urge-us-israel-and-iran-to-return-to-diplomacy-as-conflict-spirals",
+      "fecha": "2027-01-02T16:53:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F19",
+      "portal": "The Guardian",
+      "titulo": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+      "link": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "fecha": "2027-01-02T09:01:35+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F20",
+      "portal": "The Guardian",
+      "titulo": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+      "link": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+      "fecha": "2027-01-02T17:07:59+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F21",
+      "portal": "The Guardian",
+      "titulo": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+      "link": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+      "fecha": "2027-01-02T17:03:41+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F22",
+      "portal": "The Guardian",
+      "titulo": "UK does not support Iran strikes, says Burnham after urging Trump to consider ‘alternatives’",
+      "link": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+      "fecha": "2027-01-02T15:06:31+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F23",
+      "portal": "The Guardian",
+      "titulo": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "fecha": "2027-01-02T02:24:40+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F24",
+      "portal": "The Guardian",
+      "titulo": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
+      "link": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
+      "fecha": "2027-01-02T12:00:48+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F25",
+      "portal": "The Guardian",
+      "titulo": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+      "link": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+      "fecha": "2027-01-02T03:52:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F26",
+      "portal": "The Guardian",
+      "titulo": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+      "link": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+      "fecha": "2027-01-02T11:00:47+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F27",
+      "portal": "El País",
+      "titulo": "Última hora del ataque de EE UU e Israel contra Irán, en directo | Trump promete continuar los ataques hasta cumplir “todos los objetivos militares” y lograr una “victoria total”",
+      "link": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html",
+      "fecha": "2027-01-02T17:25:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F28",
+      "portal": "El País",
+      "titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
+      "link": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
+      "fecha": "2027-01-02T02:41:36+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F29",
+      "portal": "El País",
+      "titulo": "Trump incendia Oriente Próximo con su nueva ofensiva contra Irán",
+      "link": "https://elpais.com/us/2027-01-02/trump-incendia-oriente-proximo-con-su-nueva-ofensiva-contra-iran.html",
+      "fecha": "2027-01-02T13:54:46+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F30",
+      "portal": "El País",
+      "titulo": "Los mapas de la nueva oleada de ataques de EE UU e Israel y la respuesta de Irán",
+      "link": "https://elpais.com/internacional/2027-01-02/los-mapas-de-la-nueva-oleada-de-ataques-de-ee-uu-e-israel-y-la-respuesta-de-iran.html",
+      "fecha": "2027-01-02T12:49:49+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F31",
+      "portal": "El País",
+      "titulo": "La UE pide “romper el ciclo de violencia” en la guerra contra Irán, pero evita el reproche a Trump",
+      "link": "https://elpais.com/internacional/2027-01-02/la-ue-pide-romper-el-ciclo-de-violencia-en-la-guerra-contra-iran-pero-evita-el-reproche-a-trump.html",
+      "fecha": "2027-01-02T16:12:04+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F32",
+      "portal": "El País",
+      "titulo": "Decenas de muertos y heridos en los países de la región atrapados por el intercambio de misiles entre Estados Unidos, Israel e Irán",
+      "link": "https://elpais.com/internacional/2027-01-02/decenas-de-muertos-y-heridos-en-los-paises-de-la-region-atrapados-por-el-intercambio-de-misiles-entre-estados-unidos-israel-e-iran.html",
+      "fecha": "2027-01-02T13:51:33+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F33",
+      "portal": "El País",
+      "titulo": "El presidente de Irán advierte de que la respuesta a los ataques de EE UU e Israel será “aplastante”",
+      "link": "https://elpais.com/internacional/2027-01-02/el-presidente-de-iran-advierte-de-que-la-respuesta-a-los-ataques-de-ee-uu-e-israel-sera-aplastante.html",
+      "fecha": "2027-01-02T09:29:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F34",
+      "portal": "El País",
+      "titulo": "Así ha sido la nueva oleada de bombardeos de Estados Unidos contra Irán",
+      "link": "https://elpais.com/videos/2027-01-02/asi-ha-sido-la-nueva-oleada-de-bombardeos-de-estados-unidos-contra-iran.html",
+      "fecha": "2027-01-02T08:16:43+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F35",
+      "portal": "El País",
+      "titulo": "“No estamos buscando un acuerdo”: un Trump desatado reaviva el conflicto de Irán en vísperas de perder el control del Congreso",
+      "link": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html",
+      "fecha": "2027-01-02T05:09:45+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F36",
+      "portal": "El País",
+      "titulo": "Trump justifica el ataque y acusa a Irán de desarrollar armas químicas",
+      "link": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html",
+      "fecha": "2027-01-02T02:35:20+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F37",
+      "portal": "El País",
+      "titulo": "Los demócratas plantean abrir un juicio político a Trump tras el nuevo ataque a Irán",
+      "link": "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html",
+      "fecha": "2027-01-02T01:31:06+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F38",
+      "portal": "El País",
+      "titulo": "El líder supremo iraní, Mojtaba Jameneí, era el objetivo principal del ataque de EE UU contra Irán",
+      "link": "https://elpais.com/internacional/2027-01-02/el-lider-supremo-irani-mojtaba-jamenei-era-el-objetivo-del-nuevo-ataque-de-ee-uu-contra-iran.html",
+      "fecha": "2027-01-02T10:17:50+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F39",
+      "portal": "El País",
+      "titulo": "El programa nuclear iraní, otra vez en la diana de Estados Unidos e Israel",
+      "link": "https://elpais.com/internacional/2027-01-02/el-programa-nuclear-irani-otra-vez-en-la-diana-de-estados-unidos-e-israel.html",
+      "fecha": "2027-01-02T17:02:19+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F40",
+      "portal": "El País",
+      "titulo": "Miedo y hartazgo en Teherán: “Los cambios tienen que venir de dentro, no con guerras impuestas”",
+      "link": "https://elpais.com/internacional/2027-01-02/miedo-y-hartazgo-en-teheran-los-cambios-tienen-que-venir-de-dentro-no-con-guerras-impuestas.html",
+      "fecha": "2027-01-02T16:49:54+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F41",
+      "portal": "El País",
+      "titulo": "Paul Mescal y Gracie Abrams anuncian compromiso tras más de dos años de relación",
+      "link": "https://elpais.com/gente/2027-01-02/paul-mescal-y-gracie-abrams-anuncian-compromiso-tras-mas-de-dos-anos-de-relacion.html",
+      "fecha": "2027-01-02T16:36:26+00:00",
+      "resumen": ""
+    },
+    {
+      "id": "F42",
+      "portal": "El País",
+      "titulo": "Raúl Cimas, un oso en el bosque de la Alcarria",
+      "link": "https://elpais.com/cultura/2027-01-02/raul-cimas-un-oso-en-el-bosque-de-la-alcarria.html",
+      "fecha": "2027-01-02T16:35:34+00:00",
+      "resumen": ""
+    }
+  ]
+}

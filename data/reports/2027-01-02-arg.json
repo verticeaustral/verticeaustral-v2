@@ -1,0 +1,73 @@
+{
+  "id": "2027-01-02-arg",
+  "fecha": "2027-01-02",
+  "modo": "arg",
+  "version_editorial": 3,
+  "acontecimiento": "Estados Unidos e Israel atacaron a Irán, en una escalada militar en Medio Oriente que continuó con ataques sostenidos.",
+  "generado": "2027-01-02T17:26:26.373387+00:00",
+  "modelos": {
+    "seleccion": "claude-haiku-5-5",
+    "informe": "claude-sonnet-5-5"
+  },
+  "analisis": {
+    "titulo": "Ataque de Estados Unidos e Israel a Irán: guerra abierta, objetivos declarados y lectura sobre el frente interno",
+    "bajada": "Los tres textos refieren a la ofensiva sobre Irán; difieren en si la tratan como hecho militar en curso o como jugada de política doméstica de Trump.",
+    "reconstruccion": "Estados Unidos e Israel atacaron a Irán y, según los textos, los ataques continúan. Trump afirmó que seguirán hasta destruir la maquinaria de guerra iraní, calificó la operación de éxito y dijo que la República Islámica quedó considerablemente dañada. Se reportaron explosiones, el régimen atacó a vecinos de Medio Oriente y se desconoce el paradero del ayatollah. Clarín menciona además ataques contra Cuba y la llegada de un nuevo Congreso con liderazgo demócrata.",
+    "lectura_estrategica": "Hipótesis: el objetivo declarado, destruir la capacidad militar iraní, no fija un punto de llegada verificable, de modo que la duración depende de cómo se mida el daño y de la respuesta de Teherán. Si Irán sigue golpeando a vecinos, la guerra puede ampliarse a terceros con intereses propios. La lectura de Clarín sobre el Congreso es una interpretación plausible, pero el material no permite confirmarla ni descartar que pesen factores estratégicos y de seguridad regional.",
+    "limites": "La muestra son tres textos, con titulares y extractos breves, sin cuerpo completo de las notas, sin fuentes oficiales ni cobertura de otros medios o países.",
+    "medios": [
+      {
+        "id": "F5",
+        "encuadre": "Titular y extracto interpretan la guerra en clave de política interna: hablan de un “mundo en caos” y sostienen que Trump busca que el nuevo Congreso reaccione y postergue revisiones de su presidencia, con lenguaje de fuerte carga crítica."
+      },
+      {
+        "id": "F27",
+        "encuadre": "Formato de cobertura en vivo: “EN VIVO”, “explosiones”, “tensión”, “escalada”. El extracto promete minuto a minuto, declaraciones de funcionarios e imágenes. Presenta el hecho como crisis en desarrollo, sin atribuir propósitos."
+      },
+      {
+        "id": "F29",
+        "encuadre": "Centra el titular en la palabra de Trump y cita textualmente su meta de destruir la “maquinaria de guerra”. Suma su evaluación de “éxito”, el daño a Irán, los ataques iraníes a vecinos y la incógnita sobre el ayatollah."
+      }
+    ],
+    "variables": [
+      "Continuidad, intensidad y alcance geográfico de los ataques iraníes contra países vecinos de Medio Oriente",
+      "Confirmación del paradero o la situación del ayatollah y cambios en la conducción iraní",
+      "Reacción del nuevo Congreso estadounidense ante la operación: debates, pedidos de informes o límites a la guerra"
+    ],
+    "palabras": 375
+  },
+  "fuentes": [
+    {
+      "id": "F5",
+      "portal": "Clarín",
+      "titulo": "Con guerras aquí y allá, Donald Trump construye un mundo en caos para recibir al nuevo liderazgo demócrata en el Congreso",
+      "link": "https://www.clarin.com/mundo/guerras-alla-donald-trump-construye-mundo-caos-recibir-nuevo-liderazgo-democrata-congreso_0_SQppcc2iFl.html",
+      "fecha": "2027-01-02T15:25:18+00:00"
+    },
+    {
+      "id": "F27",
+      "portal": "La Nación",
+      "titulo": "Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y las últimas noticias de la guerra",
+      "link": "https://www.lanacion.com.ar/el-mundo/ataque-de-estados-unidos-e-israel-a-iran-en-vivo-reporte-de-explosiones-en-plena-tension-y-las-nid01012027/",
+      "fecha": "2027-01-02T17:15:00+00:00"
+    },
+    {
+      "id": "F29",
+      "portal": "La Nación",
+      "titulo": "Trump aseguró que los ataques continuarán “hasta la destrucción de la maquinaria de guerra de Irán”",
+      "link": "https://www.lanacion.com.ar/el-mundo/trump-destaco-el-ataque-contra-iran-y-aseguro-que-el-regimen-perdio-fuerza-nid02012027/",
+      "fecha": "2027-01-02T17:00:33+00:00"
+    }
+  ],
+  "avisos": [
+    "extensión 375 palabras (objetivo 350); se publica igual"
+  ],
+  "reparaciones": [],
+  "uso": {
+    "usd": 0.016437,
+    "tokens": {
+      "entrada": 8517,
+      "salida": 1906
+    }
+  }
+}
